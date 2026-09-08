@@ -6,12 +6,12 @@
     <meta charset="UTF-8" />
     <title>Verdant | Santhosh Ratnam</title>
     <meta
-        content="Verdant is a crafting economy and restoration progression prototype in Unreal Engine 5. Data-driven resource chain, vitality-gated progression, procedural node placement, and an economy tuned against a simulation that shares its data tables with the build."
+        content="Verdant is a crafting economy and restoration progression prototype in Unreal Engine 5. Data-driven resource chain, restoration-gated progression, a passive refinery, and a legibility pass that made the loop readable without changing a balance number."
         name="description" />
     <meta content="Verdant | Santhosh Ratnam" property="og:title" />
     <meta content="width=device-width, initial-scale=1, maximum-scale=5.0, minimum-scale=1.0" name="viewport" />
     <meta name="keywords"
-        content="Verdant, Crafting Economy, Economy Design, Systems Design, Progression Design, Game Balance, Procedural Generation, Unreal Engine 5, Game Design, Santhosh Ratnam, ShanmugaRatnam, Shanmuga Ratnam, Sivakumar, Game Designer, Systems Designer" />
+        content="Verdant, Crafting Economy, Economy Design, Systems Design, Progression Design, Game Balance, UX for Systems, Unreal Engine 5, Game Design, Santhosh Ratnam, ShanmugaRatnam, Shanmuga Ratnam, Sivakumar, Game Designer, Systems Designer" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -184,15 +184,15 @@
                                     <div style="overflow-x: auto;">
                                         <pre style="color: #4ade80; font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; font-size: 0.95em; line-height: 1.6; margin: 0; white-space: pre;">   &#9484;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9488;
    &#9660;                                                  &#9474;
-GATHER &#9472;&#9472;&#9658; REFINE &#9472;&#9472;&#9658; CRAFT &#9472;&#9472;&#9658; RESTORE &#9472;&#9472;&#9658; VITALITY &#9472;&#9496;
- raw        tier 1     tier 2    a project     rises
- nodes      goods      goods     is built        &#9474;
+GATHER &#9472;&#9472;&#9658; REFINERY &#9472;&#9472;&#9658; RESTORE &#9472;&#9472;&#9658; VITALITY &#9472;&#9496;
+ raw        runs by      hold E at     rises
+ nodes      itself       a project       &#9474;
                                                  &#9660;
                                     denser nodes &#183; richer nodes
                                     new recipes &#183; new node types</pre>
                                     </div>
                                     <p style="color: rgba(255,255,255,0.65); font-size: 0.98em; line-height: 1.7; margin: 22px 0 0 0;">
-                                        Vitality (0 to 100) is the only meta-stat in the game. No player XP, no levels, no skill tree. Restoring the zone <em>is</em> the progression system. Crossing a tier threshold raises node density, node richness and respawn rate, and unlocks new node types and recipes. Density leads on purpose: it is the lever the player reads as the grove coming back, rather than as the numbers getting bigger.
+                                        Vitality (0 to 100) is the only meta-stat in the game. No player XP, no levels, no skill tree. Restoring the zone <em>is</em> the progression system. Each restored project wakes a new node type and unlocks a recipe, and crossing a tier threshold raises node density, node richness and respawn rate. Density leads on purpose: it is the lever the player reads as the grove coming back, rather than as the numbers getting bigger.
                                     </p>
                                 </div>
                             </div>
@@ -293,36 +293,44 @@ GATHER &#9472;&#9472;&#9658; REFINE &#9472;&#9472;&#9658; CRAFT &#9472;&#9472;&#
                                 </div>
                             </div>
 
-                            <!-- ========= PROCEDURAL ========= -->
+                            <!-- ========= LEGIBILITY ========= -->
                             <div class="project-modal-section">
                                 <div style="background: rgba(0,0,0,0.25); padding: 36px; border-radius: 20px; border: 1px solid rgba(22, 163, 74, 0.25); margin-bottom: 40px;">
                                     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
                                         <div style="width: 4px; height: 40px; background: linear-gradient(180deg, #16a34a, transparent); border-radius: 2px;"></div>
-                                        <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">Procedural node placement</h3>
+                                        <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">The second finding: it worked, and nobody could play it</h3>
                                     </div>
-                                    <p style="color: rgba(255,255,255,0.75); line-height: 1.7; margin: 0 0 22px 0;">
-                                        Not procedural <em>content</em>, procedural <em>placement</em>. The designer authors rules, the machine applies them. It exists so that scarcity is a property I can tune rather than a side effect of where somebody happened to drop rocks. Weighted random with a minimum-separation pass, driven from a stored seed.
+                                    <p style="color: rgba(255,255,255,0.78); line-height: 1.7; margin: 0 0 18px 0;">
+                                        The loop closed in engine. Gather, refine, restore, the barrel grew, vitality went up. Then I sat down to play it and could not tell what to do next. If the designer cannot read the system, the system is not designed yet. So I tore down how six cozy games teach the same loop: Stardew Valley, Animal Crossing, Terra Nil, Spiritfarer, My Time at Portia, Dinkum. Every one of them does three things Verdant did not.
+                                    </p>
+                                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 22px;">
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">One goal, with a price</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Stardew&#39;s bundle note: greyed items, have/need, the reward drawn under it.</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">A machine with a body</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Spiritfarer&#39;s oven counts down on the object and shows &quot;done&quot; outside.</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">The world changes when you spend</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Terra Nil flips tiles within a second of paying.</div></div>
+                                    </div>
+                                    <p style="color: rgba(255,255,255,0.78); line-height: 1.7; margin: 0 0 18px 0;">
+                                        The diagnosis had five lines. The only UI showed what you <em>had</em>, never what you <em>needed</em>. The refinery had no body, so Fiber went down and Cord appeared in a text line. Spending was silent when it failed and automatic when it worked, so there was no moment of choice. Everything was a number and nothing was a place. And the tier ladder was invisible.
+                                    </p>
+                                    <p style="color: rgba(255,255,255,0.78); line-height: 1.7; margin: 0 0 22px 0;">
+                                        <strong>The fix changed zero balance numbers.</strong> Every cost, yield and timer stayed in the tables. I drew the tables on the world instead: a commission card that always names the next project and its price in raw material, a label on every node saying what it gives and what that becomes, a refinery board with a row per slot and an amber &quot;waiting for Fiber (Cord took 3)&quot; when one recipe starves another, project cards that shake red with &quot;need 2 more Cord&quot; and then read &quot;READY, hold E&quot;, and a restore beat: the mesh grows, the banner says what changed, reeds appear, a dormant node wakes. Only one project is open at a time. The rest say what unlocks them.
                                     </p>
                                     <div style="overflow-x: auto;">
-                                        <table style="width: 100%; border-collapse: collapse; font-size: 0.95em; color: rgba(255,255,255,0.85);">
-                                            <tr style="background: rgba(22,163,74,0.18);">
-                                                <th style="text-align: left; padding: 10px 14px; border-bottom: 1px solid rgba(22,163,74,0.35);">Parameter</th>
-                                                <th style="text-align: left; padding: 10px 14px; border-bottom: 1px solid rgba(22,163,74,0.35);">Design question it answers</th>
-                                            </tr>
-                                            <tr><td style="padding: 9px 14px;">Seed</td><td style="padding: 9px 14px;">Can I reproduce a playtest exactly?</td></tr>
-                                            <tr><td style="padding: 9px 14px;">Per-type weight</td><td style="padding: 9px 14px;">Which resource feels abundant?</td></tr>
-                                            <tr><td style="padding: 9px 14px;">Minimum spacing</td><td style="padding: 9px 14px;">Does the player travel, or is it a buffet?</td></tr>
-                                            <tr><td style="padding: 9px 14px;">Density &times; Vitality tier</td><td style="padding: 9px 14px;">Does restoration visibly pay off?</td></tr>
-                                            <tr><td style="padding: 9px 14px;">Tier gate per node type</td><td style="padding: 9px 14px;">Can I lock a resource behind progress?</td></tr>
+                                        <table style="width: 100%; border-collapse: collapse; color: rgba(255,255,255,0.8); font-size: 0.95em;">
+                                            <thead><tr style="border-bottom: 1px solid rgba(22,163,74,0.3);"><th style="text-align:left; padding: 10px 12px; color:#4ade80;">Before</th><th style="text-align:left; padding: 10px 12px; color:#4ade80;">After</th></tr></thead>
+                                            <tbody>
+                                                <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 10px 12px;">&quot;Fiber: 12 | Cord: 3&quot;</td><td style="padding: 10px 12px;">&quot;REED FILTER. Cord 9/12. Ingot 4/4. = 36 Fiber (27) + 16 Scrap (16)&quot;</td></tr>
+                                                <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 10px 12px;">Cord appears in a line</td><td style="padding: 10px 12px;">&quot;LOOM  3 Fiber -&gt; Cord  [=====    ]  2.1s&quot;</td></tr>
+                                                <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 10px 12px;">Walk into a project: nothing, or it builds itself</td><td style="padding: 10px 12px;">Red shake, &quot;Not yet, 2 more Cord&quot;. Then &quot;READY, hold E to restore&quot;</td></tr>
+                                                <tr><td style="padding: 10px 12px;">Four projects, no order</td><td style="padding: 10px 12px;">One open, three reading &quot;Locked, needs Reed Filter&quot;</td></tr>
+                                            </tbody>
                                         </table>
                                     </div>
-                                    <p style="color: rgba(255,255,255,0.75); line-height: 1.7; margin: 22px 0 0 0;">
-                                        The seed is the part that matters most in a review. Saying a zone felt grindy is an opinion. Saying it felt grindy on seed 7, here is seed 7, walk it yourself, is a reproducible report somebody else can act on.
+                                    <p style="color: rgba(255,255,255,0.65); font-size: 0.98em; line-height: 1.7; margin: 22px 0 0 0;">
+                                        The refinery board also turned a bug into a design lever. Recipes run in table order, Cord is row one, Compost is row three, and both eat Fiber. So Cord always wins and Compost starves. Before, that was a mystery in the output log. Now the board says it on screen, and the fix is a priority column, not a code change.
                                     </p>
                                 </div>
                             </div>
 
-                            <!-- ========= DATA-DRIVEN ========= -->
                             <div class="project-modal-section">
                                 <div style="background: rgba(0,0,0,0.25); padding: 36px; border-radius: 20px; border: 1px solid rgba(22, 163, 74, 0.25); margin-bottom: 40px;">
                                     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
@@ -330,20 +338,20 @@ GATHER &#9472;&#9472;&#9658; REFINE &#9472;&#9472;&#9658; CRAFT &#9472;&#9472;&#
                                         <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">Everything is a knob</h3>
                                     </div>
                                     <p style="color: rgba(255,255,255,0.75); line-height: 1.7; margin: 0 0 22px 0;">
-                                        No balance value lives in Blueprint. The whole economy is six data tables plus curve assets, so a designer with no engine access can rebalance the game from spreadsheets and re-run the simulation to see what it did to session length, before the build is even opened.
+                                        No balance value lives in Blueprint. The whole economy is six data tables plus a string table for every line of on-screen text, so a designer with no engine access can rebalance the game from spreadsheets and re-run the simulation to see what it did to session length, before the build is even opened.
                                     </p>
                                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Resource</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Tier, stack size, base value</div></div>
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Node</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Yield range, gather time, respawn, weight, tier gate</div></div>
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Recipe</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Inputs, output, craft time, station tier</div></div>
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Project</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Costs, vitality gain, prerequisites, unlocks</div></div>
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Tool</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Upgrade costs, yield and speed multipliers</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Tool</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Upgrade costs, yield and speed multipliers. Designed, not in this build</div></div>
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_VitalityTier</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Thresholds, density / yield / respawn multipliers</div></div>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- ========= GALLERY: drop screenshots into assets/portfolio-images/verdant/ and add <img> rows here ========= -->
+                            <!-- ========= GALLERY: stills in assets/portfolio-images/verdant/ ========= -->
                             <div class="project-modal-section">
                                 <div style="background: rgba(0,0,0,0.25); padding: 36px; border-radius: 20px; border: 1px solid rgba(22, 163, 74, 0.25); margin-bottom: 40px;">
                                     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
@@ -351,12 +359,13 @@ GATHER &#9472;&#9472;&#9658; REFINE &#9472;&#9472;&#9658; CRAFT &#9472;&#9472;&#
                                         <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">In engine</h3>
                                     </div>
                                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                                        <div style="aspect-ratio: 16/10; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Tuning HUD: stocks, income per minute, time to next tier</div>
-                                        <div style="aspect-ratio: 16/10; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Procedural node distribution, two seeds</div>
-                                        <div style="aspect-ratio: 16/10; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Restoration project, before and after</div>
-                                        <div style="aspect-ratio: 16/10; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Data tables driving the economy</div>
+                                        <!-- SLOT spawn --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Spawn: the commission card, the labelled reeds, the beacon</div>
+                                        <!-- SLOT refinery --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Refinery board: a loom row filling, one recipe starving</div>
+                                        <!-- SLOT fail --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Project card: &quot;need 2 more Cord&quot;, then READY</div>
+                                        <!-- SLOT restore --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Restore beat: the barrel grows, the banner, the reeds come back</div>
+                                        <!-- SLOT tables --><img src="../assets/portfolio-images/verdant/data-tables.png" loading="lazy" alt="The recipe, project and node data tables that drive the Verdant economy" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35);" />
                                     </div>
-                                    <p style="color: rgba(255,255,255,0.4); font-size: 0.9em; margin: 18px 0 0 0; font-style: italic;">Captures going up as the build lands.</p>
+                                    <p style="color: rgba(255,255,255,0.4); font-size: 0.9em; margin: 18px 0 0 0; font-style: italic;">Gameplay stills going up with the walkthrough video.</p>
                                 </div>
                             </div>
 
@@ -368,6 +377,7 @@ GATHER &#9472;&#9472;&#9658; REFINE &#9472;&#9472;&#9658; CRAFT &#9472;&#9472;&#
                                         <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">What I'd do next</h3>
                                     </div>
                                     <ul style="color: rgba(255,255,255,0.78); line-height: 1.8; margin: 0; padding-left: 20px;">
+                                        <li><strong>Update V1, the Keeper&#39;s Farm.</strong> Designed and costed: plots, water, a store, coins, land you buy and clear, a lodge you upgrade, day and night, rain and drought, birds and rats. Four sinks on one wallet, with the rule that coins buy comfort and only the forest buys progress. Building it in slices.</li>
                                         <li><strong>Validate the tool crossover.</strong> Tools and restoration draw on the same resources, so buying a sickle slows this project down to speed every future one up. That is the only place a player can actually be wrong. The simulation never buys one, so the crossover point is designed and <em>unmeasured</em>. If it lands after the final project, the tool tree is decoration and should be cut or made cheaper.</li>
                                         <li><strong>Resolve the flat second step.</strong> The cost curve runs 1.0, 1.1, 2.2, 4.4. Project two is nearly free. Either that is a deliberate teaching beat or the ramp stalls. Playtest decides.</li>
                                         <li><strong>A second zone with different weights.</strong> Does the same chain read differently when Scrap is the abundant resource instead of Fiber? If not, zones are wallpaper.</li>
