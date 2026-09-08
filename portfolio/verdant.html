@@ -339,12 +339,12 @@ GATHER &#9472;&#9472;&#9658; REFINERY &#9472;&#9472;&#9658; RESTORE &#9472;&#947
                                         No balance value lives in Blueprint. The whole economy is six data tables plus a string table for every line of on-screen text, so a designer with no engine access can rebalance the game from spreadsheets and re-run the simulation to see what it did to session length, before the build is even opened.
                                     </p>
                                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Resource</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Tier, stack size, base value</div></div>
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Node</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Yield range, gather time, respawn, weight, tier gate</div></div>
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Recipe</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Inputs, output, craft time, station tier</div></div>
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Project</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Costs, vitality gain, prerequisites, unlocks</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Resource</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Display name, tier, stack size, base value</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Node</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Yield range, gather time, respawn, and which project wakes it</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Recipe</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Inputs, output, craft time, and the stock level it stops at</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Project</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Costs, vitality gain, prerequisites, unlocks, and the lines it prints on screen</div></div>
                                         <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_Tool</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Upgrade costs, yield and speed multipliers. Designed, not in this build</div></div>
-                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_VitalityTier</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Thresholds, density / yield / respawn multipliers</div></div>
+                                        <div style="background: rgba(22,163,74,0.1); border: 1px solid rgba(22,163,74,0.25); border-radius: 10px; padding: 14px 16px;"><div style="color:#4ade80; font-weight:600; font-size:0.95em;">DT_VitalityTier</div><div style="color:rgba(255,255,255,0.6); font-size:0.9em; margin-top:4px;">Thresholds, density / yield / respawn multipliers, tier banner text</div></div>
                                     </div>
                                 </div>
                             </div>
@@ -368,6 +368,24 @@ GATHER &#9472;&#9472;&#9658; REFINERY &#9472;&#9472;&#9658; RESTORE &#9472;&#947
                                         <img src="../assets/portfolio-images/verdant/data-tables.png" loading="lazy" alt="The recipe, project and node data tables that drive the Verdant economy" style="width: 100%; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" />
                                         <p style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">Everything above comes from here.</strong> The same CSV files are imported as Unreal DataTables and read by the tuning simulation, so the model and the build cannot drift apart.</p>
                                     </div>
+                                </div>
+                            </div>
+
+                            <div class="project-modal-section">
+                                <div style="background: rgba(0,0,0,0.25); padding: 36px; border-radius: 20px; border: 1px solid rgba(22, 163, 74, 0.25); margin-bottom: 40px;">
+                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+                                        <div style="width: 4px; height: 40px; background: linear-gradient(180deg, #16a34a, transparent); border-radius: 2px;"></div>
+                                        <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">What is not in this build</h3>
+                                    </div>
+                                    <p style="color: rgba(255,255,255,0.78); line-height: 1.7; margin: 0 0 16px 0;">
+                                        This is a prototype, not a game, and the gaps are deliberate.
+                                    </p>
+                                    <ul style="color: rgba(255,255,255,0.78); line-height: 1.8; margin: 0; padding-left: 20px;">
+                                        <li><strong>The tool sink is in the tables and not in the build.</strong> A second place to spend, with no purchase screen, is a decision the player cannot see.</li>
+                                        <li><strong>Tier 3 is unreachable.</strong> The four projects total 80 Vitality against a 100 threshold. It is drawn on the bar in grey rather than quietly rebalanced, because the gap is real and worth naming.</li>
+                                        <li><strong>No audio.</strong> Five sound hooks exist and are empty.</li>
+                                        <li><strong>Node placement is hand authored.</strong> A seeded spawner was designed and cut. Density is pre placed and revealed per project, which is what the player reads as growth anyway.</li>
+                                    </ul>
                                 </div>
                             </div>
 
