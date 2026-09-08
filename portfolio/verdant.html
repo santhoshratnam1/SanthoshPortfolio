@@ -143,17 +143,15 @@
                                 </p>
                             </div>
 
-                            <!-- ========= VIDEO: paste the YouTube embed URL into src when the capture is up ========= -->
+                            <!-- ========= VIDEO ========= -->
                             <div style="margin: 50px 0; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); border: 1px solid rgba(22, 163, 74, 0.3);">
-                                <div style="position: relative; padding-bottom: 56.25%; height: 0; background: linear-gradient(135deg, rgba(22,163,74,0.15) 0%, rgba(132,204,22,0.08) 100%);">
-                                    <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;">
-                                        <div style="width: 60px; height: 60px; border-radius: 50%; border: 2px solid rgba(74, 222, 128, 0.5); display: flex; align-items: center; justify-content: center;">
-                                            <div style="width: 0; height: 0; border-left: 18px solid rgba(74, 222, 128, 0.8); border-top: 11px solid transparent; border-bottom: 11px solid transparent; margin-left: 5px;"></div>
-                                        </div>
-                                        <div style="color: rgba(255,255,255,0.55); font-size: 0.95em;">Loop walkthrough. Capture in progress.</div>
-                                    </div>
-                                </div>
+                                <video controls preload="metadata" playsinline poster="../assets/portfolio-images/verdant/poster.jpg" style="width: 100%; display: block; background: #0b0f0c;">
+                                    <source src="../assets/portfolio-images/verdant/verdant-walkthrough.mp4" type="video/mp4" />
+                                </video>
                             </div>
+                            <p style="color: rgba(255,255,255,0.45); font-size: 0.9em; margin: -34px 0 44px 0; text-align: center;">
+                                72 seconds, captured in engine. Gather, refine, restore, and the grove pays it back.
+                            </p>
 
                             <!-- ========= PREMISE ========= -->
                             <div class="project-modal-section">
@@ -351,21 +349,25 @@ GATHER &#9472;&#9472;&#9658; REFINERY &#9472;&#9472;&#9658; RESTORE &#9472;&#947
                                 </div>
                             </div>
 
-                            <!-- ========= GALLERY: stills in assets/portfolio-images/verdant/ ========= -->
+                            <!-- ========= GALLERY ========= -->
                             <div class="project-modal-section">
                                 <div style="background: rgba(0,0,0,0.25); padding: 36px; border-radius: 20px; border: 1px solid rgba(22, 163, 74, 0.25); margin-bottom: 40px;">
                                     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
                                         <div style="width: 4px; height: 40px; background: linear-gradient(180deg, #16a34a, transparent); border-radius: 2px;"></div>
                                         <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">In engine</h3>
                                     </div>
-                                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
-                                        <!-- SLOT spawn --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Spawn: the commission card, the labelled reeds, the beacon</div>
-                                        <!-- SLOT refinery --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Refinery board: a loom row filling, one recipe starving</div>
-                                        <!-- SLOT fail --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Project card: &quot;need 2 more Cord&quot;, then READY</div>
-                                        <!-- SLOT restore --><div style="aspect-ratio: 16/9; border-radius: 12px; border: 1px dashed rgba(22,163,74,0.35); background: rgba(22,163,74,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.92em; text-align: center; padding: 12px;">Restore beat: the barrel grows, the banner, the reeds come back</div>
-                                        <!-- SLOT tables --><img src="../assets/portfolio-images/verdant/data-tables.png" loading="lazy" alt="The recipe, project and node data tables that drive the Verdant economy" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35);" />
+                                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 26px;">
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/spawn.jpg" loading="lazy" alt="Minute zero" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">Minute zero.</strong> One goal, its price in raw material, and every node labelled with what it becomes.</figcaption></figure>
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/near-card.jpg" loading="lazy" alt="The shortfall, in things you can go and find" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">The shortfall, in things you can go and find.</strong> Walk close and the project card does the maths: 8 more Cord is 24 Fiber.</figcaption></figure>
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/refinery.jpg" loading="lazy" alt="The refinery has a body" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">The refinery has a body.</strong> Three slots, a recipe and a timer per row, running while the player keeps walking.</figcaption></figure>
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/starved.jpg" loading="lazy" alt="Contention, on screen" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">Contention, on screen.</strong> Cord and Compost both eat Fiber. The board names who lost and what took it.</figcaption></figure>
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/restore.jpg" loading="lazy" alt="The spend is the reward" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">The spend is the reward.</strong> The filter is built, vitality moves, three reeds appear, and the next project opens.</figcaption></figure>
+                                        <figure style="margin: 0;"><img src="../assets/portfolio-images/verdant/wake.jpg" loading="lazy" alt="Progress is a new resource" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" /><figcaption style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">Progress is a new resource.</strong> The silt bank was grey since minute zero. Building the filter woke it.</figcaption></figure>
                                     </div>
-                                    <p style="color: rgba(255,255,255,0.4); font-size: 0.9em; margin: 18px 0 0 0; font-style: italic;">Gameplay stills going up with the walkthrough video.</p>
+                                    <div style="margin-top: 30px;">
+                                        <img src="../assets/portfolio-images/verdant/data-tables.png" loading="lazy" alt="The recipe, project and node data tables that drive the Verdant economy" style="width: 100%; border-radius: 12px; border: 1px solid rgba(22,163,74,0.35); display: block;" />
+                                        <p style="color: rgba(255,255,255,0.7); font-size: 0.92em; margin-top: 10px; line-height: 1.5;"><strong style="color:#4ade80;">Everything above comes from here.</strong> The same CSV files are imported as Unreal DataTables and read by the tuning simulation, so the model and the build cannot drift apart.</p>
+                                    </div>
                                 </div>
                             </div>
 
