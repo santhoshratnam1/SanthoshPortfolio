@@ -133,8 +133,8 @@
       {
         "@type": "CreativeWork",
         "position": 11,
-        "name": "Showreel",
-        "description": "A reel of mini projects, prototypes, and experiments",
+        "name": "Technical Design & POCs",
+        "description": "Unreal Blueprint interactions, enemy behavior and procedural tools, with a breakdown of contributions",
         "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/showreel.html"
       }
     ]
@@ -145,6 +145,7 @@
   }
 }
 </script>
+<link rel="stylesheet" href="./assets/css/work-review.css">
 </head>
 
 <body>
@@ -170,7 +171,7 @@
             </a>
             <div class="person-info">
               <div class="medium-s">Santhosh Ratnam</div>
-              <div class="medium-s color-white-opacity-50">Game Designer / Level Designer</div>
+              <div class="medium-s color-white-opacity-50">Technical &amp; Game Designer</div>
             </div>
           </div>
           <div class="menu-items-wrapper">
@@ -234,6 +235,16 @@
               </div>
             </section>
 
+            <section class="review-path">
+              <p class="eyebrow">Portfolio</p>
+              <h2>Selected work</h2>
+              <p>Explore gameplay recordings, design breakdowns and implementation samples.</p>
+              <nav class="work-links" aria-label="Recommended projects">
+                <a href="portfolio/mechanical-fury.html">Mechanical Fury — combat, levels &amp; tools</a>
+                <a href="portfolio/showreel.html#laser-system-test">Technical Design &amp; POCs — Blueprint systems</a>
+                <a href="portfolio/showreel.html">Gameplay reel</a>
+              </nav>
+            </section>
             <!-- Portfolio Navigation Tabs -->
             <div class="portfolio-nav-wrapper">
               <div class="portfolio-nav">
@@ -245,17 +256,6 @@
 
             <div class="collection-list-wrapper">
               <div role="list" class="collection-list">
-                <div role="listitem" class="collection-item" data-category="game-project">
-                  <a href="portfolio/verdant.html" class="portfolio-item">
-                    <img src="./assets/portfolio-images/verdant-portrait.webp" loading="lazy" alt="Verdant" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
-                    <div class="portfolio-item-info">
-                      <div class="medium-s">Verdant</div>
-                      <div class="medium-xs color-white-opacity-50">Systems &amp; Economy Design</div>
-                    </div>
-                  </a>
-                  <div style="background: linear-gradient(135deg, #16a34a 0%, #4d7c0f 100%);" class="portfolio-item-bg">
-                  </div>
-                </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
                   <a href="portfolio/mechanical-fury.html" class="portfolio-item">
                     <picture>
@@ -271,22 +271,29 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Mechanical Fury</div>
-                      <div class="medium-xs color-white-opacity-50">Level Designer</div>
+                      <div class="medium-xs color-white-opacity-50">Game &amp; Technical Design</div>
                     </div>
                   </a>
                   <div style="background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);" class="portfolio-item-bg">
                   </div>
                 </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
-                  <a href="portfolio/showreel.html" class="portfolio-item" aria-label="Showreel: mini projects video">
-                    <img src="./assets/portfolio-images/showreel-portrait.webp" loading="lazy" alt="Showreel" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
+                  <a href="portfolio/showreel.html#laser-system-test" class="portfolio-item" aria-label="Technical Design &amp; POCs: gameplay systems and Blueprint prototypes">
+                    <div class="portfolio-item-cover technical-prototype-cover">
+                      <div class="prototype-cover-heading"><span>Unreal Engine · Blueprints</span><strong>Technical design<br>&amp; prototypes</strong></div>
+                      <div class="prototype-cover-graph"><img src="./assets/laser-system-test/damage-handling.png" loading="lazy" decoding="async" alt="Blueprint damage-handling prototype with health checks and an invulnerability timer" width="1919" height="1006" /></div>
+                      <div class="prototype-cover-caption">Health &amp; damage systems<br>Hazards &amp; targeting</div>
+                    </div>
                     <div class="portfolio-item-info">
-                      <div class="medium-s">Showreel</div>
-                      <div class="medium-xs color-white-opacity-50">Mini Projects · Video</div>
+                      <div class="medium-s">Technical Design &amp; POCs</div>
+                      <div class="medium-xs color-white-opacity-50">Blueprint systems · Gameplay prototypes</div>
                     </div>
                   </a>
                   <div style="background: linear-gradient(135deg, #e63946 0%, #8b1e2b 100%);" class="portfolio-item-bg">
                   </div>
+                </div>
+                <div role="listitem" class="collection-item" data-category="game-project">
+                  <a href="portfolio/verdant.html" class="portfolio-item"><img src="./assets/portfolio-images/verdant-portrait.webp" loading="lazy" alt="Verdant" class="portfolio-item-cover" width="1000" height="1200"><div class="portfolio-item-info"><div class="medium-s">Verdant</div><div class="medium-xs color-white-opacity-50">Systems &amp; Economy Design</div></div></a>
                 </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
                   <a href="portfolio/frenemies.html" class="portfolio-item">

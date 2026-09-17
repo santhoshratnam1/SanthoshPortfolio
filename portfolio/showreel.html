@@ -4,17 +4,17 @@
 <head>
 
     <meta charset="UTF-8" />
-    <title>Showreel: Santhosh Ratnam</title>
+    <title>Technical Design &amp; POCs | Santhosh Ratnam</title>
     <meta
-        content="A short reel of mini projects and experiments by Santhosh Ratnam | gameplay prototypes, level design, mechanics, and VFX work built in Unreal Engine and Unity."
+        content="Gameplay implementation by Santhosh Ratnam: Unreal Blueprint interactions, territorial enemy AI, procedural level tools and systems prototypes. Includes a timestamped breakdown of contributions."
         name="description" />
-    <meta content="Showreel: Santhosh Ratnam" property="og:title" />
+    <meta content="Technical Design &amp; POCs | Santhosh Ratnam" property="og:title" />
     <meta
-        content="A short reel of mini projects and experiments by Santhosh Ratnam | gameplay prototypes, level design, mechanics, and VFX work."
+        content="Unreal Blueprint interactions, territorial enemy AI, procedural level tools and systems prototypes, with a breakdown of my contributions."
         property="og:description" />
-    <meta content="Showreel: Santhosh Ratnam" property="twitter:title" />
+    <meta content="Technical Design &amp; POCs | Santhosh Ratnam" property="twitter:title" />
     <meta
-        content="A short reel of mini projects and experiments by Santhosh Ratnam | gameplay prototypes, level design, mechanics, and VFX work."
+        content="Unreal Blueprint interactions, territorial enemy AI, procedural level tools and systems prototypes, with a breakdown of my contributions."
         property="twitter:description" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/showreel.html" />
@@ -23,7 +23,7 @@
     <meta content="summary_large_image" name="twitter:card" />
     <meta content="width=device-width, initial-scale=1, maximum-scale=5.0, minimum-scale=1.0" name="viewport" />
     <meta name="keywords"
-        content="Showreel, Demo Reel, Mini Projects, Game Design, Level Design, Unreal Engine, Unity, VFX, Santhosh Ratnam, Shanmuga Ratnam, Game Designer, Level Designer" />
+        content="Technical Design, Systems Design, Blueprints, Enemy AI, Procedural Tools, Gameplay Implementation, Unreal Engine, Unity, Santhosh Ratnam, Shanmuga Ratnam" />
     <meta name="author" content="Santhosh Ratnam" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#0a0a0a" />
@@ -48,13 +48,30 @@
             -moz-font-smoothing: antialiased;
             -o-font-smoothing: antialiased;
         }
+        .reel-breakdown { display: grid; gap: 18px; margin: 32px 0; }
+        .reel-entry { padding: 24px; border: 1px solid rgba(255,255,255,.15); border-radius: 14px; background: rgba(255,255,255,.035); }
+        .reel-entry h2 { font-size: 1.25rem; line-height: 1.4; margin: 0 0 10px; color: #fff; }
+        .reel-entry p { color: rgba(255,255,255,.8); line-height: 1.7; margin: 10px 0 0; }
+        .reel-entry a, .reel-jump { color: #ffb3bb; text-decoration: underline; text-underline-offset: 4px; }
+        .reel-entry a:focus-visible, .reel-jump:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+        .reel-entry .reel-role { color: rgba(255,255,255,.6); font-size: .9rem; }
+        .laser-study { margin: 32px 0; scroll-margin-top: 24px; }
+        .laser-study h3 { color: #fff; font-size: 1.1rem; margin: 28px 0 10px; }
+        .laser-study video { display: block; width: 100%; height: auto; margin-top: 22px; border-radius: 10px; background: #111; }
+        .laser-study figure { margin: 18px 0 24px; }
+        .laser-study img { display: block; width: 100%; height: auto; border: 1px solid rgba(255,255,255,.18); border-radius: 8px; }
+        .laser-study figcaption { color: rgba(255,255,255,.65); font-size: .9rem; line-height: 1.6; margin-top: 9px; }
+        .laser-study summary { cursor: pointer; color: #ffb3bb; padding: 12px 0; }
+        .laser-study summary:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+        @media (max-width: 640px) { .project-modal-content.reel-content { padding: 24px 18px !important; } .reel-entry { padding: 18px; } }
     </style>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "Showreel: Santhosh Ratnam",
-  "description": "A short reel of mini projects and experiments, gameplay prototypes, level design, mechanics, and VFX work built in Unreal Engine and Unity.",
+  "name": "Technical Design & POCs: Santhosh Ratnam",
+  "description": "Gameplay demonstrations of territorial enemy AI, a Blueprint-and-Timeline claw puzzle, procedural level tools and supporting prototypes. Contributions are explained alongside the reel.",
+  "duration": "PT4M15S",
   "thumbnailUrl": "https://i.ytimg.com/vi/yg3L5Djh7TY/maxresdefault.jpg",
   "uploadDate": "2026-06-02",
   "embedUrl": "https://www.youtube-nocookie.com/embed/yg3L5Djh7TY",
@@ -62,6 +79,7 @@
   "author": { "@type": "Person", "name": "Santhosh Ratnam" }
 }
 </script>
+<link rel="stylesheet" href="../assets/css/work-review.css">
 </head>
 
 <body>
@@ -85,7 +103,7 @@
                         </a>
                         <div class="person-info">
                             <div class="medium-s">Santhosh Ratnam</div>
-                            <div class="medium-s color-white-opacity-50">Game Designer / Level Designer</div>
+                            <div class="medium-s color-white-opacity-50">Technical &amp; Game Designer</div>
                         </div>
                     </div>
                     <div class="menu-items-wrapper">
@@ -150,7 +168,7 @@
                                     <div class="chips-wrapper">
                                         <div class="chips"
                                             style="border-color: rgba(230, 57, 70, 0.3); background-color: rgba(230, 57, 70, 0.1); color: #ff6b78;">
-                                            <div class="medium-xs">Showreel</div>
+                                            <div class="medium-xs">Technical Design</div>
                                         </div>
                                         <div class="chips"
                                             style="border-color: rgba(230, 57, 70, 0.3); background-color: rgba(230, 57, 70, 0.1); color: #ff6b78;">
@@ -158,26 +176,33 @@
                                         </div>
                                         <div class="chips"
                                             style="border-color: rgba(230, 57, 70, 0.3); background-color: rgba(230, 57, 70, 0.1); color: #ff6b78;">
-                                            <div class="medium-xs">Unity</div>
+                                            <div class="medium-xs">Systems &amp; Tools</div>
                                         </div>
                                     </div>
                                     <div class="cms-item-name-and-description">
-                                        <h1 class="h1">Showreel</h1>
-                                        <p class="medium-s color-white-opacity-50">A short reel of mini projects,
-                                            prototypes, and experiments, gameplay, level design, mechanics, and VFX.</p>
+                                        <h1 class="h1">Technical Design &amp; POCs</h1>
+                                        <p class="medium-s color-white-opacity-50">Gameplay systems and proofs of concept in Unreal Engine.
+                                            Explore the reel, Mechanical Fury examples, hazard prototype and supporting projects.</p>
                                     </div>
                                 </div>
                             </div>
                         </section>
 
-                        <div class="project-modal-content" style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                        <div class="project-modal-content reel-content" style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                            <nav class="work-links" aria-label="Showreel sections">
+                                <a href="#mechanical-fury-showcase">Mechanical Fury gameplay</a>
+                                <a href="mechanical-fury.html">Full Mechanical Fury case study</a>
+                                <a href="mechanical-fury.html#production-tools">Procedural tools</a>
+                                <a href="#laser-system-test">Hazards and targeting</a>
+                                <a href="../contact.html">Contact</a>
+                            </nav>
                             <div class="project-modal-section">
                                 <div style="position: relative; margin-bottom: 30px;">
                                     <div class="project-modal-media showreel-media"
                                         style="border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); border: 1px solid rgba(230, 57, 70, 0.3);">
                                         <iframe class="project-modal-video"
                                             src="https://www.youtube-nocookie.com/embed/yg3L5Djh7TY?rel=0"
-                                            title="Showreel: Santhosh Ratnam"
+                                            title="Technical and Systems Design Reel: Santhosh Ratnam"
                                             loading="lazy"
                                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                                             allowfullscreen
@@ -185,8 +210,7 @@
                                     </div>
                                     <p class="project-modal-media-caption"
                                         style="text-align: center; margin-top: 15px; font-size: 1em; color: rgba(255, 255, 255, 0.7); font-style: italic;">
-                                        Mini projects reel, a quick look at gameplay prototypes, level work, and
-                                        mechanics built across Unreal Engine and Unity.</p>
+                                        4:15 of gameplay and editor demonstrations. The breakdown below separates my implementation work from team contributions.</p>
                                 </div>
                             </div>
 
@@ -195,12 +219,150 @@
                                     style="background: rgba(230, 57, 70, 0.06); padding: 25px; border-radius: 16px; border-left: 3px solid rgba(230, 57, 70, 0.6);">
                                     <p class="project-modal-text"
                                         style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.85);">
-                                        This reel collects smaller projects and experiments I've built while sharpening
-                                        my craft, quick gameplay prototypes, level blockouts, mechanic tests, and VFX
-                                        studies. Each one was a chance to try an idea fast and learn from how it played.
+                                        I build the logic behind interactions and tools, then test the result in play.
+                                        For a quick look at my Unreal work, start with the
+                                        <a class="reel-jump" href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=32s" target="_blank" rel="noopener">territorial spider</a>,
+                                        the <a class="reel-jump" href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=85s" target="_blank" rel="noopener">claw puzzle</a>,
+                                        or the <a class="reel-jump" href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=140s" target="_blank" rel="noopener">procedural tools</a>.
+                                        These clips show the systems running and their editor controls, rather than a node-by-node Blueprint walkthrough.
+                                        For gameplay and Blueprint samples, see the <a class="reel-jump" href="#laser-system-test">Technical Design &amp; POCs</a> below.
+                                        <a class="reel-jump" href="#mechanical-fury-showcase">Mechanical Fury footage</a> covers my combat, level, and interaction work.
                                     </p>
                                 </div>
                             </div>
+
+                            <section id="mechanical-fury-showcase" class="reel-entry laser-study" aria-labelledby="mf-title">
+                                <p class="reel-role">Mechanical Fury · Unreal Engine · Gameplay, combat &amp; technical design</p>
+                                <p><a href="mechanical-fury.html">View the complete project: level design, VFX, materials, encounters, tools and development process.</a></p>
+                                <h2 id="mf-title">Mechanical Fury: gameplay systems</h2>
+                                <p>These recordings show my work on Mechanical Fury: a claw-machine interaction prototype, a complete level built using Blueprints, and an arena encounter with enemy AI and a boss. I designed and implemented the featured gameplay systems, level behavior, and combat. The modelling was created by other team members.</p>
+                                <p><strong>Confidentiality:</strong> Blueprint graphs and visual-scripting screenshots are not shared due to NDA. The footage demonstrates the resulting gameplay rather than the underlying implementation.</p>
+
+                                <h3>Combat, enemy AI, arena and boss</h3>
+                                <p>I designed and implemented the combat gameplay, enemy AI, arena, and boss encounter shown here. The arena combines ramps, raised platforms, open floor space, and obstacles with ground and airborne enemies. The recording follows the player through the fight and into the boss encounter, showing how the combat systems and level layout work together.</p>
+                                <video controls playsinline preload="metadata" aria-label="Mechanical Fury arena combat and boss development footage, without audio">
+                                    <source src="../assets/mechanical-fury-showcase/combat-and-boss.mp4" type="video/mp4">
+                                    <a href="../assets/mechanical-fury-showcase/combat-and-boss.mp4">Download the combat demonstration</a>.
+                                </video>
+                                <p class="reel-role">3:38 · Recording 3 · Arena combat and enemy behavior, followed by the boss encounter in the latter part of the clip.</p>
+
+                                <h3>A complete level built using Blueprints</h3>
+                                <p>I built the level shown in this recording and implemented its systems using Blueprints, working with models made by the art team. My work covers the level setup and gameplay interactions. The walkthrough moves through illuminated corridors into an interactive chamber, where use prompts and a dialogue sequence connect the space to the player experience.</p>
+                                <video controls playsinline preload="metadata" aria-label="Mechanical Fury Blueprint-built level and interaction walkthrough, without audio">
+                                    <source src="../assets/mechanical-fury-showcase/level-and-interactions.mp4" type="video/mp4">
+                                    <a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4">Download the level walkthrough</a>.
+                                </video>
+                                <p class="reel-role">1:34 · Recording 2 · Level walkthrough, environmental interactions and on-screen dialogue. This shows the playable result, not the level-construction process.</p>
+
+                                <h3>Claw-machine interaction prototype</h3>
+                                <p>I built the Blueprint-and-Timeline logic linking directional floor buttons to a movable claw. The prototype brings together player input, movement, button feedback, and object pickup. This test-space recording shows the controls in use and the claw moving a container before the player explores the surrounding setup.</p>
+                                <video controls playsinline preload="metadata" aria-label="Mechanical Fury claw-machine interaction prototype, without audio">
+                                    <source src="../assets/mechanical-fury-showcase/claw-prototype.mp4" type="video/mp4">
+                                    <a href="../assets/mechanical-fury-showcase/claw-prototype.mp4">Download the interaction prototype</a>.
+                                </video>
+                                <p class="reel-role">1:33 · Recording 1 · Directional controls, claw movement and pickup in a test environment.</p>
+                                <p class="reel-role">Development footage recorded in Unreal Editor, with debug messages visible. Web copies are presented without audio. These examples describe my contributions within a team project, not sole authorship of the entire game or its art.</p>
+                            </section>
+
+                            <section id="laser-system-test" class="reel-entry laser-study" aria-labelledby="laser-title">
+                                <p class="reel-role">Unreal Engine 5 · Blueprint gameplay systems</p>
+                                <h2 id="laser-title">Hazard and targeting prototype</h2>
+                                <p>I built this prototype in four days for a technical assessment for a games company, unnamed here. I implemented the gameplay systems and assembled a test environment using Unreal's third-person template: laser hazards, a targeting turret, health and damage handling, and visual feedback.</p>
+                                <p>The design focus was making hazards readable and configurable. The test space brings together timed laser gates, moving and rotating obstacles, healing areas, and cover around a turret, so I could try the systems together rather than only in isolation.</p>
+                                <video controls playsinline preload="metadata" aria-label="Hazard and targeting prototype gameplay, without audio">
+                                    <source src="../assets/laser-system-test/gameplay.mp4" type="video/mp4">
+                                    <a href="../assets/laser-system-test/gameplay.mp4">Download the gameplay demonstration</a>.
+                                </video>
+                                <p class="reel-role">1:53 gameplay capture · No audio. Laser variants and the obstacle route appear first, followed by the turret and cover area. The ending shows a client view with two characters; this is a prototype demonstration, not a comprehensive multiplayer test.</p>
+
+                                <h3>Health and damage as a reusable component</h3>
+                                <p>I separated health handling from individual hazards. The damage function checks whether the owner is alive and can take damage, clamps the new health value between zero and maximum health, and notifies listeners. A configurable invulnerability timer prevents immediate repeated hits.</p>
+                                <figure>
+                                    <a href="../assets/laser-system-test/damage-handling.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/damage-handling.png" loading="lazy" alt="Health component Blueprint showing damage guards, clamped health, a health-changed event and an invulnerability timer"></a>
+                                    <figcaption>Damage handling: validation, health update, notification, and temporary damage protection. Open the image for the original resolution.</figcaption>
+                                </figure>
+
+                                <h3>Laser timing and state changes</h3>
+                                <p>The master laser groups its behavior into states, with timer-driven transitions controlling the cycle. Server-authority checks separate gameplay decisions from visual updates. This gives the hazard a defined rhythm that can be adjusted without rewriting its core logic.</p>
+                                <figure>
+                                    <a href="../assets/laser-system-test/laser-state-overview.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/laser-state-overview.png" loading="lazy" alt="Master laser Blueprint overview with initialization, overlap damage and timer-driven state transitions"></a>
+                                    <figcaption>Sample overview of the master laser graph. This shows the organization of the system, not every function or connection in detail.</figcaption>
+                                </figure>
+
+                                <h3>Turret targeting and cover</h3>
+                                <p>I split turret behavior into aiming, debug drawing, target acquisition, line-of-sight checks, and firing. The update graph places acquisition, sight checks, and firing behind an authority check. Target selection compares distances to find the nearest player within range; the test area provides cover to explore that behavior in play.</p>
+                                <figure>
+                                    <a href="../assets/laser-system-test/turret-update.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/turret-update.png" loading="lazy" alt="Turret update Blueprint separating aiming and debug display from server-authoritative targeting, sight checks and firing"></a>
+                                    <figcaption>Turret update flow: smaller functions keep the main graph readable and separate presentation from authority-controlled behavior.</figcaption>
+                                </figure>
+
+                                <h3>Controls for testing and iteration</h3>
+                                <p>I added a damage label and optional severity tint to the basic hazard's Construction Script. These expose useful information in the editor while placing and adjusting hazards, without requiring a play session just to inspect their configured damage.</p>
+                                <figure>
+                                    <a href="../assets/laser-system-test/hazard-editor-feedback.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/hazard-editor-feedback.png" loading="lazy" alt="Hazard Construction Script creating a damage label and optional material tint from the damage setting"></a>
+                                    <figcaption>Editor feedback driven by the damage setting, with separate toggles for debug text and severity tint.</figcaption>
+                                </figure>
+                                <details>
+                                    <summary>Additional Blueprint samples</summary>
+                                    <figure>
+                                        <a href="../assets/laser-system-test/health-initialization.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/health-initialization.png" loading="lazy" alt="Health component initializes health and binds the owner's damage event behind an authority check"></a>
+                                        <figcaption>Health initialization and damage-event binding on the authority side.</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <a href="../assets/laser-system-test/health-death-event.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/health-death-event.png" loading="lazy" alt="Health component death handler sets the dead flag and broadcasts an OnDeath event"></a>
+                                        <figcaption>The death handler sets a flag and broadcasts an event so other logic can respond independently.</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <a href="../assets/laser-system-test/turret-targeting.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/turret-targeting.png" loading="lazy" alt="Turret target acquisition compares actor distances against the configured range and selects the nearest candidate"></a>
+                                        <figcaption>Nearest-target selection within the configured range.</figcaption>
+                                    </figure>
+                                </details>
+                                <p class="reel-role">These are selected implementation samples, not complete Blueprint documentation. My contribution is the gameplay logic and test setup; the template character and baseline engine assets are not original art.</p>
+                            </section>
+
+                            <section class="reel-breakdown" aria-label="Technical contributions in the reel">
+                                <article class="reel-entry">
+                                    <h2>Territorial Spider AI</h2>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/spider-ai.jpg" aria-label="Territorial spider AI gameplay excerpt, 36 seconds, without audio"><source src="../assets/reel-excerpts/spider-ai.mp4" type="video/mp4"></video>
+                                    <p class="reel-role">36-second gameplay excerpt · No audio</p>
+                                    <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=32s" target="_blank" rel="noopener">Watch from 0:32 on YouTube</a>
+                                    <p class="reel-role">Solo developer | Unreal Engine 5 | Enemy-behavior prototype</p>
+                                    <p>I built an enemy around territory rather than constant pursuit. The spider reacts when its space is threatened, creating pressure through proximity and boundaries. The test-room footage shows the player moving toward and away from the spider, its movement responses and a web-release debug event.</p>
+                                    <p><strong>Design focus:</strong> testing how enemy behavior changes the player's use of space before placing the encounter in a finished level.</p>
+                                </article>
+                                <article class="reel-entry">
+                                    <h2>Mechanical Fury: claw puzzle and interaction feedback</h2>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/claw-interaction.jpg" aria-label="Claw interaction gameplay excerpt, 40 seconds, without audio"><source src="../assets/reel-excerpts/claw-interaction.mp4" type="video/mp4"></video>
+                                    <p class="reel-role">40-second interaction excerpt · No audio</p>
+                                    <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=85s" target="_blank" rel="noopener">Watch from 1:25 on YouTube</a>
+                                    <p class="reel-role">Gameplay implementation within a team project | Unreal Blueprints and Timelines</p>
+                                    <p>I connected directional floor buttons to a claw machine, using Blueprint logic and Timelines to drive movement without an authored animation sequence. Button materials change with the selected direction, making the active input visible.</p>
+                                    <p>The pickup-zone sequence introduces a container inside the claw for the platforming route. This brings input, movement, object setup and visual feedback together in one playable puzzle.</p>
+                                </article>
+                                <article class="reel-entry">
+                                    <h2>Mechanical Fury: procedural level-building tools</h2>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/procedural-tools.jpg" aria-label="Procedural level-building tools editor excerpt, 56 seconds, without audio"><source src="../assets/reel-excerpts/procedural-tools.mp4" type="video/mp4"></video>
+                                    <p class="reel-role">56-second editor demonstration · No audio · Blueprint graphs not shown</p>
+                                    <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=140s" target="_blank" rel="noopener">Watch from 2:20 on YouTube</a>
+                                    <p class="reel-role">Procedural-tool contributions within a team project | Unreal editor</p>
+                                    <p>I worked on reusable tools for assembling level geometry and props. The editor demonstration shows exposed controls for scaffold dimensions, wall size, crate counts and container arrangements, including seed and size settings.</p>
+                                    <p><strong>Production purpose:</strong> let a designer change a layout through parameters instead of rebuilding each arrangement by hand.</p>
+                                    <p><a href="mechanical-fury.html#production-tools">Explore each tool: what it builds, designer controls, and the manual work it removes.</a></p>
+                                </article>
+                                <article class="reel-entry">
+                                    <h2>Echoes Without Sight</h2>
+                                    <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=0s" target="_blank" rel="noopener">Watch from 0:00 on YouTube</a>
+                                    <p class="reel-role">Solo designer and developer | Unreal Engine 5 | Sensory-exploration prototype</p>
+                                    <p>I explored navigation when vision is unreliable or absent. The clip shows a dark first-person environment and cane-tap input with on-screen debug feedback. The design asks what information a player needs to understand the space without relying on a conventional clear view.</p>
+                                </article>
+                                <article class="reel-entry">
+                                    <h2>Additional mechanics and game-jam work</h2>
+                                    <p><strong>Turn-based battle study:</strong> overworld movement, a battle transition, move messages and health feedback, using recognizable Pok&eacute;mon characters and assets. This is a prototype study, not original character or art work.</p>
+                                    <p><strong>Endless-runner jam:</strong> I created the endless level and its obstacles during a two-day game jam. The clip shows moving hazards, gaps and obstacle spacing along the route.</p>
+                                    <p><strong>Everyone Dice:</strong> I created three levels, contributed enemy behaviors and integrated menu UI for a bullet-hell game. The footage shows the menu and combat in the shared team project.</p>
+                                    <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=198s" target="_blank" rel="noopener">Watch the supporting projects from 3:18 on YouTube</a>
+                                </article>
+                            </section>
 
                             <div class="full-overview-btn-wrapper">
                                 <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY" target="_blank" rel="noopener"
