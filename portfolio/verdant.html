@@ -13,9 +13,7 @@
   <meta name="theme-color" content="#0a0a0a">
     <meta name="keywords"
         content="Verdant, Crafting Economy, Economy Design, Systems Design, Progression Design, Game Balance, UX for Systems, Unreal Engine 5, Game Design, Santhosh Ratnam, ShanmugaRatnam, Shanmuga Ratnam, Sivakumar, Game Designer, Systems Designer" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="preload" href="../assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../assets/css/fonts.css">
     <link rel="stylesheet" href="../assets/css/style.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-22XWBXKG60"></script>
     <script>
@@ -171,10 +169,10 @@
                                                         <section>
 <h2 id="the-fantasy">The fantasy</h2>
                                     <p>
-                                        You arrive at a river bend that used to be farmland. The reeds have taken it back, there is rusted machinery in the silt, and the soil is dead. Nobody is going to fix it. You are going to fix it.
+                                        You arrive at a river bend that used to be farmland. The reeds have taken it back, there is rusted machinery in the silt, and the soil is dead. You are the one who has to fix it.
                                     </p>
                                     <p>
-                                        Most crafting games spend your resources on <strong>you</strong>. You gather, you craft, you get a better axe, you gather faster. The loop is a staircase and the world is scenery you climb past. Verdant spends your resources on <strong>the place</strong>. You hand everything you own to the grove, and the grove answers: plants come back thicker, new things grow that were not there before, the route you walked yesterday is greener today.
+                                        Most crafting games spend your resources on <strong>you</strong>. You gather, you craft, you get a better axe, you gather faster. Verdant spends your resources on <strong>the place</strong>. You hand everything you own to the grove, and the grove answers: plants come back thicker, new things grow that were not there before, the route you walked yesterday is greener today.
                                     </p>
                                     <p>
                                         The question this prototype was built to answer is not whether the economy balances. It is <strong>does spending resources on a place instead of on yourself still feel like progress?</strong> It does. But the first version felt like a chore, for a reason I did not predict.
@@ -220,7 +218,7 @@
                                         Derived from the data tables by script, not typed by hand. Mine were wrong twice before I automated it, which is the argument for automating it.
                                     </p>
                                     <p>
-                                        <strong>The one input doing the most work is the Fiber in Compost.</strong> It makes Fiber contested by two separate chains, so Fiber becomes the thing the player actually feels short of. Everything follows from that: why the reeds stay worth walking past, why the Sporebloom unlock reads as relief instead of as a bigger number, why the player prefers one route over another. One extra input in one recipe. Contention is cheaper to author than complexity.
+                                        <strong>The one input doing the most work is the Fiber in Compost.</strong> It makes Fiber contested by two separate chains, so Fiber becomes the thing the player actually feels short of. Everything follows from that: why the reeds stay worth walking past, why the Sporebloom unlock reads as relief instead of as a bigger number, why the player prefers one route over another. One extra input in one recipe.
                                     </p>
                                 </section>
 
@@ -234,7 +232,7 @@
                                     </p>
                                     <div class="cr-callout">
                                         <div class="cr-callout-head">38.9% of the session was the player standing at a bench watching a progress bar.</div>
-                                        <div>The final project alone carries nine minutes of queued crafting. Not gathering, not exploring, not deciding. Standing.</div>
+                                        <div>The final project alone carries nine minutes of queued crafting. All of that is standing still.</div>
                                     </div>
                                     <figure class="mins"><figcaption><strong>Where the minutes go</strong> Raising yields shortens the session but never touches the wait. Letting the bench run by itself nearly removes it.</figcaption>
 <p class="mins-key"><span><i class="st"></i>Standing still</span><span><i class="ga"></i>Gathering</span><span><i class="ot"></i>Everything else</span></p>
@@ -243,7 +241,7 @@
 <div class="mins-row"><dt>Yields ×2</dt><dd><span class="mins-bar" style="--t:28.6" role="img" aria-label="28.6 minutes in total: 15.2 standing still, 10.8 gathering, 2.6 everything else"><i class="st" style="--m:15.2" data-tip="Standing still: 15.2 min"><em>15.2</em></i><i class="ga" style="--m:10.8" data-tip="Gathering: 10.8 min"></i><i class="ot" style="--m:2.6" data-tip="Everything else: 2.6 min"></i></span><b>28.6 min</b></dd></div>
 <div class="mins-row"><dt>Bench runs by itself</dt><dd><span class="mins-bar" style="--t:24.3" role="img" aria-label="24.3 minutes in total: 0.6 standing still, 21.0 gathering, 2.7 everything else"><i class="st" style="--m:0.6" data-tip="Standing still: 0.6 min"></i><i class="ga" style="--m:21.0" data-tip="Gathering: 21.0 min"></i><i class="ot" style="--m:2.7" data-tip="Everything else: 2.7 min"></i></span><b>24.3 min</b></dd></div></dl></figure>
                                     <p>
-                                        <strong>The diagnosis.</strong> This is not a cost problem, it is a throughput problem. It appears the moment the chain grows a second refine step, because every craft serializes behind the last one. It is invisible in a cost spreadsheet, because the costs are fine. Shipped, it would have been reported as the late game dragging, and the late game is not what was wrong.
+                                        <strong>The diagnosis.</strong> The costs were fine. The queue was the problem. It appears the moment the chain grows a second refine step, because every craft serializes behind the last one. It is invisible in a cost spreadsheet, because the costs are fine. In a finished game, players would have said the late game drags, and I would have looked in the wrong place.
                                     </p>
                                     <p>
                                         <strong>The fix that does not work:</strong> raise yields. Worth showing why, because it fails in a way that looks like success.
@@ -278,17 +276,17 @@
                                         </table>
                                     </div>
                                     <p>
-                                        The session got 37% shorter and the progression curve flattened, without touching a single balance number. The 4.2&times; to 3.2&times; drop is the interesting half: some of what read as the last project being expensive was never cost. It was queue depth pretending to be cost.
+                                        The session got 37% shorter and the progression curve flattened, without touching a single balance number. The 4.2&times; to 3.2&times; drop is the interesting half: some of what read as the last project being expensive was never cost. It was time spent in the queue.
                                     </p>
                                     <p class="cr-takeaway">
-                                        <strong>What I would carry into a real production: measure the player’s time, not their inventory. Two economies with identical costs can feel completely different depending on what the player is doing while those costs are being paid. A spreadsheet cannot see the difference. A stopwatch can.</strong>
+                                        <strong>What I would carry into a real production: measure the player’s time, not their inventory. Two economies with identical costs can feel completely different depending on what the player is doing while those costs are being paid.</strong>
                                     </p>
                                 </section>
 
                                                         <section>
 <h2 id="the-second-finding-it-worked-and">The second finding: it worked, and nobody could play it</h2>
                                     <p>
-                                        The loop closed in engine. Gather, refine, restore, the barrel grew, vitality went up. Then I sat down to play it and could not tell what to do next. If the designer cannot read the system, the system is not designed yet. So I tore down how six cozy games teach the same loop: Stardew Valley, Animal Crossing, Terra Nil, Spiritfarer, My Time at Portia, Dinkum. Every one of them does three things Verdant did not.
+                                        The loop closed in engine. Gather, refine, restore, the barrel grew, vitality went up. Then I sat down to play it and could not tell what to do next. So I tore down how six cozy games teach the same loop: Stardew Valley, Animal Crossing, Terra Nil, Spiritfarer, My Time at Portia, Dinkum. Every one of them does three things Verdant did not.
                                     </p>
                                     <div class="cr-notes">
                                         <div class="cr-note"><div class="cr-note-name">One goal, with a price</div><div>Stardew’s bundle note: greyed items, have/need, the reward drawn under it.</div></div>
@@ -296,7 +294,7 @@
                                         <div class="cr-note"><div class="cr-note-name">The world changes when you spend</div><div>Terra Nil flips tiles within a second of paying.</div></div>
                                     </div>
                                     <p>
-                                        The diagnosis had five lines. The only UI showed what you <em>had</em>, never what you <em>needed</em>. The refinery had no body, so Fiber went down and Cord appeared in a text line. Spending was silent when it failed and automatic when it worked, so there was no moment of choice. Everything was a number and nothing was a place. And the tier ladder was invisible.
+                                        The diagnosis had five lines. The only UI showed what you <em>had</em>, never what you <em>needed</em>. The refinery had no body, so Fiber went down and Cord appeared in a text line. Spending was silent when it failed and automatic when it worked, so there was no moment of choice. And the tier ladder was invisible.
                                     </p>
                                     <p>
                                         <strong>The fix changed zero balance numbers.</strong> Every cost, yield and timer stayed in the tables. I drew the tables on the world instead: a commission card that always names the next project and its price in raw material, a label on every node saying what it gives and what that becomes, a refinery board with a row per slot and an amber “waiting for Fiber (Cord took 3)” when one recipe starves another, project cards that shake red with “need 2 more Cord” and then read “READY, hold E”, and a restore beat: the mesh grows, the banner says what changed, reeds appear, a dormant node wakes. Only one project is open at a time. The rest say what unlocks them.
@@ -318,7 +316,7 @@
                                 </section>
 
                             <section>
-<h2 id="everything-is-a-knob">Everything is a knob</h2>
+<h2 id="everything-is-a-knob">Everything is in tables</h2>
                                     <p>
                                         No balance value lives in Blueprint. The whole economy is six data tables plus a string table for every line of on-screen text, so a designer with no engine access can rebalance the game from spreadsheets and re-run the simulation to see what it did to session length, before the build is even opened.
                                     </p>

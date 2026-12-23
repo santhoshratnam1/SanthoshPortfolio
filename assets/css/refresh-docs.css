@@ -51,3 +51,4 @@
   .doc-ux-ui .cms-item-hero .hero-art {align-self:center;width:min(100% + 2 * var(--pad),380px);height:auto;aspect-ratio:768/921;margin:0;}
 }
 .doc-page .project-modal-section-title,.doc-page .project-modal-section-title > span {font-family:var(--display) !important;font-weight:700 !important;}
+.cms-item-page .project-modal-section-title,.cms-item-page .project-modal-section-title span {text-transform:none !important;}
