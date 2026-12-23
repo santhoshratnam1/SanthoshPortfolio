@@ -1,0 +1,62 @@
+/* The FIVE call, jump buttons under clips, the Verdant chart */
+.call button {min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.26);border-radius:10px;background:rgba(12,8,9,.82);color:#fff;font:600 .875rem/1.2 'Hanken Grotesk',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s,scale .25s var(--ease);}
+.call button:hover {background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);}
+
+/* Jump to a moment */
+.moments {display:flex;flex-wrap:wrap;gap:0 4px;margin:8px 0 0 -10px;}
+.page-content .case-study .moments a {display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 10px;border-radius:9px;font-size:.875rem;line-height:1.3;color:var(--ink);text-decoration:none;transition:background .2s,color .2s;}
+.page-content .case-study .moments a:hover {background:rgba(255,255,255,.09);color:#fff;}
+.page-content .case-study .moments a[aria-current] {background:rgba(255,255,255,.14);color:#fff;}
+.moments span {font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent,#fff);}
+
+/* FIVE: make the call */
+.page-content .case-study > .call {display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:0;margin-top:24px !important;padding:0 !important;border:1px solid var(--line) !important;border-radius:16px;background:#100b0c;overflow:hidden;}
+.call-stage {position:relative;aspect-ratio:16/9;background:#0c0b0b;}
+.page-content .case-study .call-stage :is(img,video) {position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;border-radius:0;object-fit:cover;}
+.page-content .case-study .call-stage video {opacity:0;transition:opacity .25s;}
+.page-content .case-study .call-stage video.is-on {opacity:1;}
+.call-side {display:flex;flex-direction:column;padding:24px;}
+.page-content .case-study .call-side h3 {margin:0 0 10px;font-size:1.5rem;line-height:1.15;letter-spacing:-.02em;}
+.page-content .case-study .call-text {margin:0 0 20px;font-size:1rem;line-height:1.6;color:var(--ink);text-wrap:pretty;}
+.call-buttons {display:grid;gap:10px;margin-top:auto;min-height:98px;align-content:end;}
+.call .call-buttons button:first-child {background:#fff;border-color:#fff;color:#140a08;}
+.call .call-buttons button:first-child:hover {background:var(--accent);border-color:var(--accent);}
+
+/* Verdant: minutes per version, waiting drawn from a shared edge */
+.page-content .case-study .mins {margin:28px 0 36px;}
+.page-content .case-study .mins figcaption {max-width:64ch;padding:0;font-size:.9375rem;line-height:1.6;color:var(--ink);}
+.mins figcaption strong {display:block;margin-bottom:4px;font-family:var(--display);font-size:1.1875rem;color:#fff;}
+.page-content .case-study .mins-key {display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0 12px;font-size:.8125rem;color:var(--ink-soft);}
+.mins-key span {display:inline-flex;align-items:center;gap:7px;}
+.mins-key i {width:10px;height:10px;border-radius:2px;}
+.mins .st {background:#e76624;} .mins .ga {background:#00a888;} .mins .ot {background:#6b6f78;}
+.mins dl {display:grid;gap:12px;margin:0;}
+.mins-row {display:grid;grid-template-columns:148px minmax(0,1fr);gap:16px;align-items:center;}
+.mins-row dt {font-size:.875rem;line-height:1.35;color:var(--ink);}
+.mins-row dd {display:flex;align-items:center;gap:10px;margin:0;}
+.mins-row dd b {font-size:.875rem;font-weight:600;color:#fff;font-variant-numeric:tabular-nums;}
+.mins-bar {display:flex;gap:2px;flex:none;width:calc((100% - 74px)*var(--t)/39);}
+.mins-bar i {position:relative;flex:var(--m) 1 0;height:24px;}
+.mins-bar i:last-child {border-radius:0 4px 4px 0;}
+.mins-bar em {position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:.8125rem;font-weight:700;color:#140a08;font-variant-numeric:tabular-nums;}
+.mins-bar i::after {content:attr(data-tip);position:absolute;z-index:2;left:50%;bottom:calc(100% + 6px);translate:-50% 0;width:max-content;padding:6px 10px;border-radius:8px;background:#fff;color:#140a08;font-style:normal;font-size:.8125rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .15s;}
+.mins-bar i:hover::after {opacity:1;}
+@media (prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:view()) {
+    .mins-bar {animation:grow both linear;animation-timeline:view();animation-range:entry 20% cover 32%;transform-origin:0 50%;}
+    @keyframes grow {from {clip-path:inset(-60px 100% -10px 0);} to {clip-path:inset(-60px -40px -10px 0);}}
+  }
+}
+
+.page-content .case-study .reel-entry a[href*="watch?v"] {display:inline-block;padding-block:8px;}
+
+@media (min-width:1280px) {
+  .page-content .case-study > section:not(#clip,#show) > :is(.moments,.moments + p) {grid-column:1/-1;}
+}
+@media (max-width:991px) {
+  .page-content .case-study > .call {grid-template-columns:minmax(0,1fr);}
+}
+@media (max-width:767px) {
+  .page-content .case-study .moments a {min-height:44px;}
+  .mins-row {grid-template-columns:1fr;gap:4px;}
+}

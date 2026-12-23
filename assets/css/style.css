@@ -1881,7 +1881,7 @@ img {
   align-items: center;
   padding: 4px 2px;
   min-height: 44px;
-  transition-property: all;
+  transition-property: color, background-color, border-color, opacity, transform;
   transition-duration: .35s;
   transition-timing-function: ease;
   display: flex;
@@ -3947,7 +3947,7 @@ img {
   flex-direction: row;
   align-items: center;
   gap: 16px;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
@@ -4085,7 +4085,7 @@ img {
   visibility: hidden;
   pointer-events: none;
   z-index: 1;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
 }
 
 .overlay.active {
@@ -4106,7 +4106,7 @@ img {
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
   transform: scale(1.2);
   opacity: 0;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   z-index: 2;
   max-width: 600px;
   width: 100%;
@@ -4130,7 +4130,7 @@ img {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   z-index: 3;
 }
 
@@ -4434,7 +4434,7 @@ img {
   width: 100%;
   text-transform: capitalize;
   font-weight: 600;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   position: relative;
 }
 
@@ -4467,7 +4467,7 @@ img {
   padding-left: 25px;
   margin-bottom: 25px;
   position: relative;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   border-radius: 8px;
   cursor: pointer;
 }
@@ -4507,7 +4507,7 @@ img {
   color: rgba(255, 255, 255, 0.8);
   font-size: 1em;
   line-height: 1.7;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   padding: 8px 0 8px 25px;
   border-radius: 6px;
 }
@@ -4526,7 +4526,7 @@ img {
   color: rgba(255, 255, 255, 0.7);
   font-size: 16px;
   font-weight: bold;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   top: 10px;
 }
 
@@ -4542,7 +4542,7 @@ img {
   color: rgba(255, 255, 255, 0.7);
   font-size: 18px;
   font-weight: bold;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   top: 8px;
 }
 
@@ -4621,7 +4621,7 @@ iframe[style*="height: 500px"] {
   text-align: center;
   position: relative;
   cursor: pointer;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   border: 1px solid rgba(255, 255, 255, 0.05);
   overflow: hidden;
 }
@@ -4678,7 +4678,7 @@ iframe[style*="height: 500px"] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   margin-bottom: 20px;
 }
 
@@ -4711,7 +4711,7 @@ iframe[style*="height: 500px"] {
 }
 
 .project-achievements-item {
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   padding: 12px 0 12px 30px;
   border-radius: 8px;
   margin-bottom: 8px;
@@ -4738,7 +4738,7 @@ iframe[style*="height: 500px"] {
   border-radius: 10px;
   margin-bottom: 15px;
   border-left: 3px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   position: relative;
 }
 
@@ -4761,7 +4761,7 @@ iframe[style*="height: 500px"] {
   padding: 25px;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.05);
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
 }
 
 .project-area-item:hover {
@@ -4837,7 +4837,7 @@ iframe[style*="height: 500px"] {
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   position: relative;
 }
 
@@ -4910,7 +4910,7 @@ iframe[style*="height: 500px"] {
   padding: 4px 10px;
   border-radius: 6px;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  transition: all 0.2s ease;
+  transition: 0.2s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
 }
 
 .featured-card-single:hover .featured-tag {
@@ -5021,7 +5021,7 @@ iframe[style*="height: 500px"] {
   font-weight: 500;
   letter-spacing: -0.01em;
   text-decoration: none;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
 }
 
 .featured-view-all:hover {
@@ -5148,7 +5148,7 @@ iframe[style*="height: 500px"] {
   position: relative;
   padding: 6px 16px;
   letter-spacing: -0.01em;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1); transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   background: transparent;
   border-radius: 7px;
   white-space: nowrap;
@@ -5510,7 +5510,7 @@ body {
   font-size: 1em;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: 0.3s ease; transition-property: color, background-color, border-color, box-shadow, transform, opacity;
 }
 
 .full-overview-btn:hover {

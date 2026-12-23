@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="Santhosh Ratnam - Game Designer" />
   <meta property="og:locale" content="en_US" />
   <meta content="summary_large_image" name="twitter:card" />
-  <meta content="width=device-width, initial-scale=1, maximum-scale=5.0, minimum-scale=1.0" name="viewport" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta name="keywords"
     content="Santhosh Ratnam, ShanmugaRatnam, Shanmuga Ratnam, Sivakumar, Game Designer, Level Designer, Game Design Portfolio, Game Projects, GDD, Game Design Documents, Level Design, Game Design, Unity Games, Unreal Engine, Frenemies, Quest for Valor, Ragball, Nekokuza, UX/UI Design, OverLord, Journey 2095, Nekomancer" />
   <meta name="author" content="Santhosh Ratnam" />
@@ -207,7 +207,7 @@
             <a href="index.html" class="person-avatar-wrapper ">
               <picture>
                 <source srcset="./assets/avatar/avatar-03.webp" type="image/webp">
-                <img src="./assets/avatar/avatar-03.png" loading="lazy" alt="Santhosh Ratnam" class="person-avatar" />
+                <img src="./assets/avatar/avatar-03.png" loading="lazy" alt="Santhosh Ratnam" class="person-avatar" width="1080" height="1008" />
               </picture>
               <div class="status-indicator"></div>
             </a>
@@ -254,14 +254,14 @@
             <a href="https://www.canva.com/design/DAG_oT56LDk/d6xQKwFZQQeRNNlxiqdMLg/view?utm_content=DAG_oT56LDk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
               target="_blank" class="primary-button ">
               <div class="medium-s">Download Resume</div>
-              <img src="./assets/icons/arrow-up-right-icon.svg" loading="lazy" alt="" class="primary-button-icon" />
+              <img src="./assets/icons/arrow-up-right-icon.svg" loading="lazy" alt="" class="primary-button-icon" width="24" height="24" />
             </a>
           </div>
         </div>
         <div class="page-content-wrapper">
           <div class="mobile-menu-icon-wrapper">
-            <img src="./assets/icons/menu-icon.svg" loading="lazy" alt="Menu" class="mobile-menu-icon open-icon" />
-            <img src="./assets/icons/close-icon.svg" loading="lazy" alt="Close" class="mobile-menu-icon close-icon" />
+            <img src="./assets/icons/menu-icon.svg" loading="lazy" alt="Menu" class="mobile-menu-icon open-icon" width="24" height="24" />
+            <img src="./assets/icons/close-icon.svg" loading="lazy" alt="Close" class="mobile-menu-icon close-icon" width="24" height="24" />
           </div>
           <div class="page-content" id="main" tabindex="-1">
             <section class="portfolio-hero">
@@ -307,8 +307,7 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Mechanical Fury</div>
-                      <div class="medium-xs color-white-opacity-50">Game &amp; Technical Design</div>
-                    </div>
+                      <div class="medium-xs color-white-opacity-50">Game &amp; Technical Design</div></div>
                   </a>
                   <div style="background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);" class="portfolio-item-bg">
                   </div>
@@ -320,8 +319,7 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">FIVE<span class="card-status">In development</span></div>
-                      <div class="medium-xs color-white-opacity-50">Solo game · Systems design</div>
-                    </div>
+                      <div class="medium-xs color-white-opacity-50">Solo game · Systems design</div></div>
                   </a>
                 </div>
                 <div role="listitem" class="collection-item tile-lead tile-tech" data-category="game-project">
@@ -336,8 +334,7 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Technical Design &amp; POCs</div>
-                      <div class="medium-xs color-white-opacity-50">Blueprint systems · Gameplay prototypes</div>
-                    </div>
+                      <div class="medium-xs color-white-opacity-50">Blueprint systems · Gameplay prototypes</div></div>
                   </a>
                   <div style="background: linear-gradient(135deg, #e63946 0%, #8b1e2b 100%);" class="portfolio-item-bg">
                   </div>
@@ -356,8 +353,7 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">NEKOMANCER</div>
-                      <div class="medium-xs color-white-opacity-50">Epic AI MegaJam 2026</div>
-                    </div>
+                      <div class="medium-xs color-white-opacity-50">Epic AI MegaJam 2026</div></div>
                   </a>
                 </div>
                 <div role="listitem" class="collection-item tile-lead" data-category="game-project">
@@ -367,8 +363,7 @@
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Thiruvizha<span class="card-status">In progress</span></div>
-                      <div class="medium-xs color-white-opacity-50">Browser festival games</div>
-                    </div>
+                      <div class="medium-xs color-white-opacity-50">Browser festival games</div></div>
                   </a>
                 </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
@@ -518,7 +513,7 @@
       const portfolioItems = document.querySelectorAll('.collection-item');
 
       // Function to apply filter
-      function applyFilter(filterValue) {
+      function applyFilter(filterValue, animate) {
         // Remove active class from all nav items
         navItems.forEach(n => { n.classList.remove('active'); n.setAttribute('aria-pressed', 'false'); });
 
@@ -530,17 +525,20 @@
           }
         });
 
-        // Filter portfolio items
-        portfolioItems.forEach(portfolioItem => {
-          const categories = portfolioItem.getAttribute('data-category').split(' ');
-
-          if (filterValue === 'all') {
-            portfolioItem.style.display = 'block';
-          } else if (categories.includes(filterValue)) {
-            portfolioItem.style.display = 'block';
-          } else {
-            portfolioItem.style.display = 'none';
-          }
+        // Filter portfolio items; cards that stay slide to their new place
+        const before = new Map([...portfolioItems].map(c => [c, c.getBoundingClientRect()]));
+        portfolioItems.forEach(card => {
+          card.style.display = filterValue === 'all' || card.dataset.category.split(' ').includes(filterValue) ? 'block' : 'none';
+        });
+        if (!animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        portfolioItems.forEach(card => {
+          const was = before.get(card), now = card.getBoundingClientRect();
+          if (!now.width) return;
+          card.getAnimations().forEach(a => a.cancel());
+          const dx = was.left - now.left, dy = was.top - now.top;
+          if (was.width && !dx && !dy) return;
+          card.animate(was.width ? [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }] : [{ opacity: 0, transform: 'scale(.96)' }, { opacity: 1, transform: 'none' }],
+            { duration: was.width ? 420 : 300, easing: 'cubic-bezier(.16,1,.3,1)' });
         });
       }
 
@@ -551,11 +549,14 @@
         applyFilter(filterParam);
       }
 
+      // Back and Forward bring the earlier filter back
+      window.addEventListener('popstate', () => applyFilter(new URLSearchParams(location.search).get('filter') || 'all', true));
+
       // Add click event listeners
       navItems.forEach(item => {
         item.addEventListener('click', function () {
           const filterValue = this.getAttribute('data-filter');
-          applyFilter(filterValue);
+          applyFilter(filterValue, true);
 
           // Update URL without reloading page
           const newUrl = filterValue === 'all'

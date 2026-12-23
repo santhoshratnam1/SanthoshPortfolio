@@ -62,7 +62,7 @@
   if (heads.length > 3) {
     var toc = document.createElement('nav'), links = [];
     toc.className = 'toc'; toc.setAttribute('aria-label', 'On this page');
-    toc.innerHTML = '<p>On this page</p>';
+    toc.innerHTML = '<p>On this page</p><i aria-hidden="true"></i>';
     heads.forEach(function (h, i) {
       if (!h.id) h.id = 'part-' + (i + 1);
       var a = document.createElement('a');
@@ -78,6 +78,7 @@
       var box = main.scrollHeight > main.clientHeight + 4 ? main : main.parentNode;
       if (box.scrollTop + box.clientHeight > box.scrollHeight - 8) at = heads.length - 1;
       links.forEach(function (a, i) { if (i === at) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      toc.style.setProperty('--y', links[at].offsetTop + 'px'); toc.style.setProperty('--h', links[at].offsetHeight);
       var side = toc.parentNode; side.scrollTop = at ? links[at].offsetTop - side.offsetTop - side.clientHeight / 2 : 0;
     };
     addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(mark2); } }, { capture: true, passive: true });
@@ -116,6 +117,53 @@
       box2.addEventListener('close', function () { shots[now].focus(); });
     }
   }
+
+  // Jump to a moment: seeks the clip above; without script the links open the file at that second
+  document.querySelectorAll('.moments').forEach(function (nav) {
+    var v = nav.previousElementSibling, marks = [].slice.call(nav.children);
+    if (!v || v.tagName !== 'VIDEO') return;
+    nav.addEventListener('click', function (e) {
+      var a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      v.currentTime = +a.dataset.t; v.play().catch(function () {});
+      if (v.getBoundingClientRect().top < 0) v.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
+    });
+    v.addEventListener('timeupdate', function () {
+      var at = -1; marks.forEach(function (a, i) { if (v.currentTime >= a.dataset.t - .05) at = i; });
+      marks.forEach(function (a, i) { if (i === at) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    });
+  });
+
+  // FIVE: make the call yourself, then the real footage answers
+  document.querySelectorAll('[data-call]').forEach(function (box) {
+    var img = box.querySelector('img'), text = box.querySelector('.call-text'), row = box.querySelector('.call-buttons'), film, late;
+    var STEPS = [
+      { pic: 'call-1.webp', ask: 'You hold eight, so you are allowed to call Show. Three rivals are still in, and you can see only two of their cards. The lowest hand wins.',
+        from: 16.6, to: 24.6, at: 20.3, choices: { 'Call Show': 'Tassel had six. A wrong Show costs 50, and the run ends at 100.', 'Wait a turn': 'Tassel had six, so calling Show here would have cost you 50.' }, next: 'Next table' },
+      { pic: 'call-2.webp', ask: 'Eight again. One rival now, and he shows you nothing. You carry a Chalk Eye: it reveals a rival\u2019s total, once.',
+        from: 34.9, to: 47.2, at: 36.5, choices: { 'Call Show blind': 'He had eleven, so it works this time. You were still guessing, and the last guess was worth 50.', 'Spend the Chalk Eye': 'Eleven. The Show is safe, and the Chalk Eye is gone. The real choice was which table to spend it on.' }, next: 'Start again' }
+    ];
+    var button = function (name, go) { var b = document.createElement('button'); b.type = 'button'; b.textContent = name; b.addEventListener('click', go); row.append(b); return b; };
+    var ask = function (n, user) {
+      var s = STEPS[n]; if (film) { film.pause(); film.remove(); film = null; } clearTimeout(late);
+      img.src = img.src.replace(/call-\d\.webp/, s.pic); text.textContent = s.ask; row.textContent = '';
+      Object.keys(s.choices).forEach(function (c) { button(c, function () { play(n, c); }); });
+      if (user) row.firstChild.focus({ preventScroll: true });
+    };
+    var play = function (n, choice) {
+      var s = STEPS[n], done = false;
+      var tell = function () { if (done) return; done = true; text.textContent = s.choices[choice]; button(s.next, function () { ask((n + 1) % STEPS.length, true); }).focus({ preventScroll: true }); };
+      row.textContent = ''; text.textContent = choice + '\u2026';
+      late = setTimeout(tell, (s.at - s.from) * 1000 + 2500); // the answer still comes if the clip cannot play
+      var v = film = document.createElement('video'); film.muted = true; film.playsInline = true; film.src = box.dataset.src; film.setAttribute('aria-hidden', 'true'); film.tabIndex = -1;
+      film.addEventListener('loadedmetadata', function () { v.currentTime = s.from; });
+      film.addEventListener('seeked', function () { v.classList.add('is-on'); v.play().catch(function () { if (v === film) tell(); }); }, { once: true });
+      film.addEventListener('timeupdate', function () { if (v !== film) return; if (v.currentTime >= s.at) tell(); if (v.currentTime >= s.to) v.pause(); });
+      film.addEventListener('error', function () { if (v === film) tell(); });
+      img.after(film);
+    };
+    ask(0);
+  });
 
   // A project's cover grows into the header of its page (browsers without page transitions just load it)
   var named, art = document.querySelector('.hero-art');
