@@ -1,0 +1,53 @@
+/* Design-document pages: a one-page summary. Art on top, download under the title, then the text. */
+.doc-journey2095 {--accent:#ffd60a;--btn:#ffd60a;--btn-ink:#141000;}
+.doc-nekokuza {--accent:#ff8078;--btn:#ff5a50;--btn-ink:#1a0504;}
+.doc-nekomancer {--accent:#e58b99;--btn:#9c2d3f;--btn-ink:#fff;}
+.doc-overlord {--accent:#d8d8d8;--btn:#f2f2f2;--btn-ink:#0a0a0a;}
+.doc-ux-ui {--accent:#6cb4ff;--btn:#0a66cc;--btn-ink:#fff;}
+
+/* Header: bigger art, download where the eye already is */
+.doc-page .hero-art {width:62%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 46%);mask-image:linear-gradient(90deg,transparent,#000 46%);}
+.doc-page .hero-art img {opacity:.95;}
+.doc-page .chips {color:var(--accent);border-color:rgba(255,255,255,.18);background:rgba(0,0,0,.5);}
+.doc-page .cms-item-name-and-description p {color:var(--accent);}
+.doc-facts {display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font-size:.875rem;color:var(--ink);}
+.doc-page .cms-page-button-wrapper {align-self:flex-start;margin-top:8px;}
+.doc-page .primary-button.doc-download {min-height:48px;padding:12px 28px;border:0;border-radius:10px;background:var(--btn);color:var(--btn-ink);font-weight:700;}
+.doc-page .doc-download .primary-button-icon {opacity:1;filter:brightness(0);}
+:is(.doc-nekomancer,.doc-ux-ui) .doc-download .primary-button-icon {filter:brightness(0) invert(1);}
+.doc-page .doc-download:hover {filter:brightness(1.1);}
+.doc-page .doc-download:focus-visible {outline:2px solid #fff;outline-offset:3px;}
+
+/* UX/UI: the cover art carries its own lettering, so show it whole, never cropped */
+.doc-ux-ui .cms-item-hero .hero-art {-webkit-mask-image:none;mask-image:none;}
+.doc-ux-ui .cms-item-hero .hero-art img {object-fit:contain;opacity:1;}
+@media (min-width:1101px) {
+  .doc-ux-ui .cms-item-hero .hero-art {inset:24px var(--pad) 24px auto;width:auto;aspect-ratio:768/921;}
+  .doc-ux-ui .cms-item-content-wrapper {max-width:calc(100% - 340px);}
+}
+
+/* Body: overview as the lead, the rest side by side when there is room */
+.doc-page .project-modal-content {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;width:100%;max-width:1100px;margin:0 auto;padding:40px var(--pad) 48px;}
+.doc-page .project-modal-section {margin:0;padding:clamp(20px,3vw,28px);border:1px solid var(--line);border-radius:16px;background:var(--panel);}
+.doc-page .project-modal-section:first-child {grid-column:1/-1;padding:0 0 8px;border:0;background:none;}
+.doc-page .project-modal-section:nth-child(2):last-child {grid-column:1/-1;}
+.doc-page .project-modal-section-title {margin:0 0 12px;padding:0;border:0;font-family:var(--display);font-size:1.3rem;color:#fff;}
+.doc-page .project-modal-section-title::after {display:none;}
+.doc-page .project-modal-text {max-width:68ch;margin:0;font-size:1rem;line-height:1.75;color:var(--ink);}
+.doc-page .project-modal-section:first-child .project-modal-text {font-size:clamp(1.1rem,1.8vw,1.3rem);line-height:1.6;color:#fff;}
+.doc-page .project-modal-section ul {list-style:none;margin:0;padding:0;}
+.doc-page .project-modal-section li {padding:11px 0;border-top:1px solid var(--line);line-height:1.6;color:var(--ink);}
+.doc-page .project-modal-section li:last-child {padding-bottom:0;}
+.doc-page .portfolio-images:not(:has(*)) {display:none;}
+
+/* Below laptop width there is no room beside the text, so the art becomes a full-width banner */
+@media (max-width:1100px) {
+  .doc-page .cms-item-hero {min-height:0;gap:16px;padding:0 var(--pad) 32px;}
+  .doc-page .hero-art {position:relative;inset:auto;order:-1;flex-shrink:0;width:calc(100% + 2 * var(--pad));height:clamp(260px,40vw,360px);margin:0 calc(-1 * var(--pad));-webkit-mask-image:linear-gradient(0deg,transparent,#000 24%);mask-image:linear-gradient(0deg,transparent,#000 24%);}
+  .doc-page .hero-art img {opacity:1;}
+}
+@media (max-width:1100px) {
+  .doc-ux-ui .mobile-menu-icon-wrapper {background:rgba(5,8,14,.85);}
+  .doc-ux-ui .cms-item-hero .hero-art {align-self:center;width:min(100% + 2 * var(--pad),380px);height:auto;aspect-ratio:768/921;margin:0;}
+}
+.doc-page .project-modal-section-title,.doc-page .project-modal-section-title > span {font-family:var(--display) !important;font-weight:700 !important;}

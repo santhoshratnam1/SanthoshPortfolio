@@ -24,9 +24,12 @@
         gtag('config', 'G-22XWBXKG60');
     </script>
 <link rel="stylesheet" href="../assets/css/work-review.css">
+<link rel="stylesheet" href="../assets/css/refresh.css">
+<link rel="stylesheet" href="../assets/css/refresh-cases.css">
 </head>
 
 <body style="background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%); min-height: 100vh; margin: 0; padding: 0; overflow-x: hidden;">
+<a class="skip-link" href="#main">Skip to content</a>
     <div class="page-wrapper cms-item-page" style="background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%); min-height: 100vh; overflow-x: hidden;">
         <div class="page-screen" style="overflow-y: visible; overflow-x: hidden;">
             <div class="screen-header">
@@ -37,7 +40,7 @@
                 </div>
                 <div class="medium-s color-white-opacity-30">Santhosh Ratnam</div>
             </div>
-            <div class="screen-content" style="overflow-y: visible; overflow-x: hidden; height: auto; min-height: 100vh;">
+            <div class="screen-content" style="overflow-y: visible; overflow-x: hidden; height: auto;">
                 <div class="side-menu">
                     <div class="person-block">
                         <a href="../index.html" class="person-avatar-wrapper">
@@ -63,7 +66,7 @@
                                 <div class="medium-s menu-item-text">Portfolio</div>
                             </div>
                             <div class="counter">
-                                <div class="medium-xs counter-text">11</div>
+                                <div class="medium-xs counter-text">16</div>
                                 <div class="counter-background"></div>
                             </div>
                         </a>
@@ -100,9 +103,10 @@
                         <img src="../assets/icons/close-icon.svg" loading="lazy" alt="Close"
                             class="mobile-menu-icon close-icon" />
                     </div>
-                    <div class="page-content" style="overflow-y: visible; overflow-x: hidden;">
+                    <div class="page-content" id="main" tabindex="-1" style="overflow-y: visible; overflow-x: hidden;">
                         <section class="cms-item-hero"
                             style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.1) 0%, rgba(234, 88, 12, 0.1) 100%);">
+<div class="hero-art" style="--art:50% 85%"><img src="../assets/portfolio-images/mechanical-fury.webp" alt="" decoding="async"></div>
                             <a href="../portfolio.html?filter=game-project" class="secondary-button">
                                 <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                     class="secondary-button-icon" style="transform: rotate(-90deg);" />
@@ -127,14 +131,14 @@
                                     <div class="cms-item-name-and-description">
                                         <h1 class="h1">Mechanical Fury</h1>
                                         <p class="medium-s color-white-opacity-50">Fast-Paced Movement Shooter</p>
-                                        <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 15px;">
-                                            <span style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Role:</strong>
+                                        <div class="project-facts">
+                                            <span><strong>Role:</strong>
                                                 Level Designer | Technical Designer</span>
-                                            <span style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Duration:</strong>
+                                            <span><strong>Duration:</strong>
                                                 6 Months per Episode</span>
-                                            <span style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Platform:</strong>
+                                            <span><strong>Platform:</strong>
                                                 PC</span>
-                                            <span style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Engine:</strong>
+                                            <span><strong>Engine:</strong>
                                                 Unreal Engine 5</span>
                                         </div>
                                         <!-- STEAM BUTTON IN HERO -->
@@ -151,13 +155,19 @@
                                             </div>
                         </section>
 
-                        <details class="case-study supplemental-work">
-                        <summary>Gameplay recordings and procedural tools</summary>
-<nav class="work-links" aria-label="Case study sections"><a href="#combat">Combat footage</a><a href="#contribution">My contribution</a><a href="#level-work">Level &amp; interactions</a><a href="#production-tools">Production tools</a></nav>
-<section id="combat"><p class="eyebrow">Mechanical Fury / selected work</p><h2>Gameplay and combat</h2><p>My arena, enemy AI, boss encounter, level systems and reusable tools within the team-developed movement shooter.</p><video controls playsinline preload="metadata" aria-label="Mechanical Fury combat and boss encounter, without audio"><source src="../assets/mechanical-fury-showcase/combat-and-boss.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/combat-and-boss.mp4">Download video</a></video><p class="media-note">3:38 · Development footage · No audio · Editor debug messages remain visible.</p></section>
+                        <div class="case-study" style="--accent: #ffb454;">
+<nav class="work-links" aria-label="Case study sections"><a href="#combat">Boss highlight</a><a href="#contribution">My contribution</a><a href="#level-work">Level &amp; interactions</a><a href="#production-tools">Production tools</a></nav>
+<section id="combat"><p class="eyebrow">Boss encounter</p><h2>The Bulldozer</h2>
+<video controls playsinline preload="metadata" poster="../assets/mechanical-fury-showcase/boss-highlight.jpg" aria-label="Mechanical Fury boss highlight in five labelled steps, without audio"><source src="../assets/mechanical-fury-showcase/boss-highlight.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4">Download the highlight</a></video>
+<p class="media-note">19 seconds, no audio. Cut from my development recording and cropped to the game view.</p>
+<p>What the clip shows: an on-screen tip says the Bulldozer blocks all attacks with its shield and has to be hit on its back. In this run the player backs away as it closes in, then grapples past the shield and turns around.</p>
+<div class="tool-list">
+<article class="tool-row"><h3>Before the fight</h3><div><p>The boss gets a name card and a stat readout. Play then stops for one tip, with a small looping example beside it.</p></div></article>
+<article class="tool-row"><h3>The arena</h3><div><p>Open floor with ramps, crates and a raised deck. The player uses that space to keep their distance and move around the boss.</p></div></article>
+</div></section>
 <section id="contribution" class="contribution-layout">
-<div><h2>Game and technical design</h2><p>I designed and implemented the combat gameplay, enemy AI, arena and boss encounter featured here. I also built the Blueprint gameplay systems, claw interaction and procedural tools used in the examples below.</p></div>
-<aside class="contribution-notes" aria-label="Credits and disclosure"><h3>Credits and scope</h3><p>Models were created by other team members. These examples show my contribution to the team project.</p><p>Blueprint graphs remain confidential under NDA. The recordings show the playable results.</p></aside>
+<div><h2>My contribution</h2><p>I designed and implemented the combat gameplay, enemy AI, arena and boss encounter shown here. Across the project I owned level design for two episodes (six sub-levels, E1M1 to E2M3), from blockout to first playable.</p><p>I tuned encounters for regular enemies, heavies, drones and bosses, and scripted traps, doors, triggers, objectives and level transitions in Blueprints.</p></div>
+<aside class="contribution-notes" aria-label="Credits and disclosure"><h3>Credits and scope</h3><p>Mechanical Fury is a team project. Models were created by other team members, and these examples show my part of the work.</p><p>Blueprint graphs are confidential under NDA, so I show results and explain the design instead.</p></aside>
 </section>
 <section id="level-work"><h2>Level implementation</h2><p>I assembled the featured level with team-created models and implemented its gameplay systems. The walkthrough connects illuminated corridors, an interactive chamber, use prompts and a dialogue sequence.</p><video controls playsinline preload="metadata" aria-label="Mechanical Fury level walkthrough, without audio"><source src="../assets/mechanical-fury-showcase/level-and-interactions.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4">Download video</a></video><p class="media-note">1:34 · Playable result, not the construction process · No audio.</p><h3>Claw-machine interaction</h3><p>I connected directional floor buttons to a movable claw using Blueprints and Timelines. Movement, button feedback and object pickup work together in a testable interaction.</p><video controls playsinline preload="metadata" aria-label="Mechanical Fury claw prototype, without audio"><source src="../assets/mechanical-fury-showcase/claw-prototype.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/claw-prototype.mp4">Download video</a></video><p class="media-note">1:33 · Prototype controls and pickup · No audio.</p></section>
 <section id="production-tools">
@@ -176,59 +186,44 @@
 <p><a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=140s" target="_blank" rel="noopener">Watch the editor-tool demonstration from 2:20</a></p>
 <p class="media-note">Blueprint graphs remain confidential under NDA. The demonstration shows editor controls and results.</p>
 </section>
-
-</details>
+</div>
 <!-- PROJECT CONTENT -->
-                        <div class="project-modal-content"
-                            style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                        <div class="project-modal-content cr-legacy">
 
                                             <!-- LEVEL DESIGN FOCUS HEADER -->
-                                            <div
-                                                style="text-align: center; margin: 40px 0 30px 0; padding: 20px; background: linear-gradient(135deg, rgba(220, 38, 38, 0.15) 0%, rgba(234, 88, 12, 0.1) 100%); border-radius: 16px; border: 2px solid rgba(220, 38, 38, 0.4);">
-                                                <h2 style="color: #ffffff; font-size: 1.8em; margin: 0 0 10px 0; font-weight: 700;">
+                                            <div class="cr-divider">
+                                                <h2>
                                                     Game and Technical Design</h2>
-                                                <p style="color: rgba(255, 255, 255, 0.8); font-size: 1.1em; margin: 0;">
+                                                <p>
                                                     Gameplay systems, combat encounters and Blueprint tools, supported by level design, technical art and VFX.</p>
                                             </div>
 
                                             <!-- VIDEO SECTION -->
-                                            <div style="margin: 50px 0; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); border: 1px solid rgba(220, 38, 38, 0.3);">
-                                                <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-                                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/TdGhl2Gea_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
-                                                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"></iframe>
+                                            <div class="cr-trailer">
+                                                <div class="cr-ratio">
+                                                    <iframe class="cr-fill" width="560" height="315" src="https://www.youtube.com/embed/TdGhl2Gea_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                                                 </div>
-                                                <p style="text-align: center; margin-top: 15px; font-size: 1em; color: rgba(255, 255, 255, 0.7); font-style: italic; padding: 0 20px;">
+                                                <p class="cr-caption">
                                                     Mechanical Fury - Trailer</p>
                                             </div>
 
                                             <!-- ROLE TOGGLE BUTTONS -->
-                                            <div style="display: flex; gap: 15px; justify-content: center; margin: 40px 0 30px 0;">
-                                                <button id="primary-role-btn" class="role-toggle-btn active" style="background: rgba(220, 38, 38, 0.2); border: 2px solid rgba(220, 38, 38, 0.5); color: #ffffff; padding: 12px 30px; border-radius: 25px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                                            <div class="cr-switch">
+                                                <button id="primary-role-btn" class="role-toggle-btn active">
                                                     Level design
                                                 </button>
-                                                <button id="secondary-role-btn" class="role-toggle-btn" style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); color: rgba(255, 255, 255, 0.7); padding: 12px 30px; border-radius: 25px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                                                <button id="secondary-role-btn" class="role-toggle-btn">
                                                     VFX and materials
                                                 </button>
                                             </div>
 
                                             <!-- LEVEL DESIGN CONTENT -->
-                                            <div class="role-content primary-role active" style="display: block;">
+                                            <div class="role-content primary-role active">
                                 <div class="project-modal-section">
-                                    <div
-                                        style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.1) 0%, rgba(234, 88, 12, 0.05) 100%); padding: 40px; border-radius: 20px; border: 1px solid rgba(220, 38, 38, 0.3); margin-bottom: 40px; box-shadow: 0 12px 40px rgba(220, 38, 38, 0.2); position: relative; overflow: hidden;">
-                                        <div
-                                            style="position: absolute; top: -30px; right: -30px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                                    </div>
-                                                    <div
-                                            style="position: absolute; bottom: -20px; left: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                                    </div>
-                                        <div style="position: relative; z-index: 1;">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
-                                                <div
-                                                    style="width: 4px; height: 40px; background: linear-gradient(180deg, #dc2626, transparent); border-radius: 2px;">
-                                                    </div>
-                                                <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">
+                                    <div class="cr-block">
+                                        <div>
+                                            <div>
+                                                <h3>
                                                     Level Design Contributions</h3>
                                             </div>
 
@@ -240,11 +235,11 @@
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
-                                                        <div class="contribution-text"><strong>Created 12 distinct combat arenas</strong> (3-4 per mission sector) with verticality-focused design supporting high-octane movement mechanics. Each arena features 15-25 meter vertical integration and 40-60 meter horizontal expansion.</div>
+                                                        <div class="contribution-text"><strong>Created 12 distinct combat arenas</strong> (3-4 per mission sector) with verticality-focused design supporting high-octane movement mechanics.</div>
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
-                                                        <div class="contribution-text"><strong>Designed three-phase encounter progression system</strong> (Introduction, Escalation, Pressure) creating compelling combat flow and balanced difficulty curves. Systematically tested and iterated based on playtesting data.</div>
+                                                        <div class="contribution-text"><strong>Designed three-phase encounter progression system</strong> (Introduction, Escalation, Pressure) creating compelling combat flow and balanced difficulty curves. Tested and iterated through playtests.</div>
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
@@ -283,10 +278,6 @@
                                             <span class="metric-number">12</span>
                                             <span class="metric-label">Combat Arenas</span>
                                         </div>
-                                        <div class="metric-item">
-                                            <span class="metric-number">5+</span>
-                                            <span class="metric-label">Playtest Sessions</span>
-                                        </div>
 
                                                     </div>
                                             </div>
@@ -294,21 +285,10 @@
                                             <!-- SECONDARY ROLE CONTENT -->
                                             <div class="role-content secondary-role" style="display: none;">
                                 <div class="project-modal-section">
-                                    <div
-                                        style="background: linear-gradient(135deg, rgba(220, 38, 38, 0.1) 0%, rgba(234, 88, 12, 0.05) 100%); padding: 40px; border-radius: 20px; border: 1px solid rgba(220, 38, 38, 0.3); margin-bottom: 40px; box-shadow: 0 12px 40px rgba(220, 38, 38, 0.2); position: relative; overflow: hidden;">
-                                        <div
-                                            style="position: absolute; top: -30px; right: -30px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                                    </div>
-                                                    <div
-                                            style="position: absolute; bottom: -20px; left: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                                    </div>
-                                        <div style="position: relative; z-index: 1;">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
-                                                <div
-                                                    style="width: 4px; height: 40px; background: linear-gradient(180deg, #dc2626, transparent); border-radius: 2px;">
-                                                    </div>
-                                                <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">
+                                    <div class="cr-block">
+                                        <div>
+                                            <div>
+                                                <h3>
                                                     VFX & Material Design Contributions</h3>
                                             </div>
 
@@ -328,11 +308,11 @@
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
-                                                        <div class="contribution-text"><strong>Optimized VFX performance</strong> implementing object pooling, LOD systems, and batching techniques to hold a consistent 60 FPS on target hardware.</div>
+                                                        <div class="contribution-text"><strong>Optimized VFX performance</strong> with object pooling, LODs and batching.</div>
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
-                                                        <div class="contribution-text"><strong>Developed VFX manager</strong> providing centralized effect spawning, pooling, and cleanup. Implemented GPU-accelerated Niagara simulations for complex effects while maintaining performance standards.</div>
+                                                        <div class="contribution-text"><strong>Developed VFX manager</strong> providing centralized effect spawning, pooling, and cleanup. Implemented GPU-accelerated Niagara simulations for complex effects.</div>
                                                     </li>
                                                     <li>
                                                         <div class="contribution-icon"></div>
@@ -347,27 +327,10 @@
                                                             </div>
                                                             </div>
                                                             </div>
-
-                                    <!-- VFX METRICS BAR -->
-                                    <div class="metrics-bar">
-                                        <div class="metric-item">
-                                            <span class="metric-number">15+</span>
-                                            <span class="metric-label">Shader Functions</span>
-                                        </div>
-                                        <div class="metric-item">
-                                            <span class="metric-number">100%</span>
-                                            <span class="metric-label">VFX Coverage</span>
-                                        </div>
-                                        <div class="metric-item">
-                                            <span class="metric-number">60</span>
-                                            <span class="metric-label">FPS Maintained</span>
-                                        </div>
-
-                                                    </div>
                                             </div>
 
                                                     <!-- PROJECT DETAILS -->
-                            <div class="project-modal-section" style="margin-top: 40px; margin-bottom: 40px;">
+                            <div class="project-modal-section">
                                                         <div class="project-details-card">
                                                             <div class="project-details-header">
                                                                 <div class="project-details-icon"></div>
@@ -411,76 +374,63 @@
                                                     <div class="full-overview-btn-wrapper">
                                                         <button id="full-overview-btn" class="full-overview-btn">
                                                             <span>Full Overview</span>
-                                                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                                                            <ion-icon aria-hidden="true" name="arrow-forward-outline"></ion-icon>
                                                         </button>
                                                     </div>
 
                             <!-- FULL OVERVIEW CONTENT (HIDDEN) -->
                                                     <div class="project-full-overview">
                                                         <!-- All detailed sections will go here -->
-                                                        <div class="project-modal-section" style="margin-top: 40px;">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                        <span style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Project Overview</span>
+                                                        <div class="project-modal-section">
+                                                            <h3 class="project-modal-section-title">
+                                        <span></span>
+                                                                <span>Project Overview</span>
                                                             </h3>
-                                                            <div
-                                                                style="background: rgba(220, 38, 38, 0.05); padding: 30px; border-radius: 16px; border-left: 4px solid rgba(220, 38, 38, 0.6); margin-top: 20px;">
-                                                                <p class="project-modal-text"
-                                                                    style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
+                                                            <div class="cr-prose">
+                                                                <p class="project-modal-text">
                                             <strong>Mechanical Fury</strong> is a fast-paced, single-player movement shooter emphasizing high-octane combat and vertical platforming within destructible mechanical environments. The game combines intense action mechanics similar to Doom Eternal and Ghostrunner with a protagonist equipped with a mechanical arm capable of grappling, kicking, and wielding diverse weapon systems against hordes of mechanical enemies in vertically-designed arenas.
                                                                 </p>
                                                                 <br>
-                                                                <p class="project-modal-text"
-                                                                    style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
+                                                                <p class="project-modal-text">
                                             As the <strong>Level Designer</strong>, I was responsible for the complete level design pipeline: from initial concept and paper maps through greyboxing, encounter choreography, and final polish. I designed and implemented all 20+ enemy encounters, created 12 distinct combat arenas with verticality-focused layouts, developed procedural tools to accelerate workflow, and established the three-phase encounter progression system. My work focused on creating levels that support both high-speed traversal and precision combat while maintaining spatial clarity and tactical depth.
                                                                 </p>
                                                             </div>
                                                         </div>
 
                                                         <!-- THE CHALLENGE -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                        <span style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">The Challenge</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                        <span></span>
+                                                                <span>The Challenge</span>
                                                             </h3>
-                                                            <div
-                                                                style="background: rgba(220, 38, 38, 0.05); padding: 30px; border-radius: 16px; border-left: 4px solid rgba(220, 38, 38, 0.6); margin-top: 20px;">
-                                                                <p class="project-modal-text"
-                                                                    style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
+                                                            <div class="cr-prose">
+                                                                <p class="project-modal-text">
                                             Design and implement <strong>20+ unique enemy and obstacle encounters</strong> for a fast-paced movement shooter requiring genuine skill and spatial awareness. Each encounter needed to use verticality, support high-octane combat flow, and provide clear visual communication. The primary challenge was creating levels that support both high-speed traversal and precision combat without overwhelming the player, while maintaining readability at high speeds and providing enough tactical depth for complex enemy encounters.
                                                                 </p>
                                                             </div>
                                                         </div>
 
                                                         <!-- GOALS & FEATURES -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Goals & Features</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Goals & Features</span>
                                                             </h3>
-                                                            <div
-                                                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5);">
-                                                                    <h4 style="color: #dc2626; margin: 0 0 15px 0; display: flex; align-items: center; gap: 10px;">
+                                                            <div class="cr-pair">
+                                                                <div class="cr-col">
+                                                                    <h4>
                                                                          Project Goals</h4>
-                                                                    <ul style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; padding-left: 20px; margin: 0;">
+                                                                    <ul>
                                                                         <li><strong>Designed</strong> fast-paced combat encounters requiring genuine skill and spatial awareness</li>
                                                                         <li><strong>Created</strong> verticality-focused arena layouts supporting movement shooter mechanics</li>
                                                                         <li><strong>Implemented</strong> visual feedback systems for clarity under high-pressure gameplay</li>
                                                                         <li><strong>Developed</strong> technical systems enabling rapid iteration and content prototyping</li>
                                                                     </ul>
                                                                 </div>
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5);">
-                                                                    <h4 style="color: #dc2626; margin: 0 0 15px 0; display: flex; align-items: center; gap: 10px;">
+                                                                <div class="cr-col">
+                                                                    <h4>
                                                                          Key Features</h4>
-                                                                    <ul style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; padding-left: 20px; margin: 0;">
+                                                                    <ul>
                                                                         <li>Fast-paced movement shooter with emphasis on verticality</li>
                                                                         <li>Mechanical arm mechanics (grappling, kicking, weapons)</li>
                                                                         <li>20+ enemy encounters with varied behavioral patterns</li>
@@ -493,200 +443,153 @@
                                                         </div>
 
                                                         <!-- DESIGN PROCESS -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Design Process</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Design Process</span>
                                                             </h3>
 
-                                                            <button class="levels-toggle-btn"
-                                                                style="background: rgba(220, 38, 38, 0.1); border-color: rgba(220, 38, 38, 0.3); color: #dc2626; width: 100%; padding: 15px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-width: 1px; border-style: solid; transition: all 0.3s ease;">
-                                                                <span style="font-weight: 600;">Show Design Process
+                                                            <button class="levels-toggle-btn cr-expander">
+                                                                <span>Show Design Process
                                                                     Details</span>
-                                                                <ion-icon name="chevron-down-outline"
-                                                                    style="font-size: 1.2em;"></ion-icon>
+                                                                <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                                             </button>
 
-                                                            <div class="project-levels-section"
-                                                                style="display: none; position: relative; padding-left: 20px; margin-top: 30px;">
+                                                            <div class="project-levels-section" style="display: none;">
                                                                 <!-- Vertical Line -->
-                                                                <div
-                                                                    style="position: absolute; left: 29px; top: 10px; bottom: 0; width: 2px; background: rgba(220, 38, 38, 0.3);">
+                                                                <div class="cr-rail">
                                                                 </div>
 
                                                                 <!-- Phase 1 -->
-                                                                <div class="project-episode-item"
-                                                                    style="position: relative; padding-left: 40px; margin-bottom: 40px;">
-                                                                    <div
-                                                                        style="position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: #dc2626; border-radius: 50%; border: 4px solid #1a1a1a; z-index: 1; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: bold;">
+                                                                <div class="project-episode-item cr-phase">
+                                                                    <div class="cr-step">
                                                                         1</div>
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Phase 1: Research & Analysis</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-episode-description">
                                                                         Analyzed successful movement shooter level design from competitive titles (Doom Eternal, Ghostrunner) to understand core design patterns for fast-paced combat environments. Studied how verticality creates tactical positioning options and how environmental hazards create meaningful risk/reward scenarios.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Key Findings:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">,  Verticality creates tactical positioning options and encourages aggressive movement<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Key Findings:</h5>
+                                                                        <p>,  Verticality creates tactical positioning options and encourages aggressive movement<br>
                                                                        Clear visual hierarchy ensures rapid spatial comprehension during intense gameplay<br>
                                                                        Environmental hazards create meaningful risk/reward scenarios<br>
                                                                        Arena design impacts encounter difficulty and combat flow</p>
                                                                     </div>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Deliverables:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">Competitive analysis document, arena design principles, enemy encounter frameworks, visual clarity guidelines</p>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Deliverables:</h5>
+                                                                        <p>Competitive analysis document, arena design principles, enemy encounter frameworks, visual clarity guidelines</p>
                                                                     </div>
                                                                 </div>
 
                                                                 <!-- Phase 2 -->
-                                                                <div class="project-episode-item"
-                                                                    style="position: relative; padding-left: 40px; margin-bottom: 40px;">
-                                                                    <div
-                                                                        style="position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: #dc2626; border-radius: 50%; border: 4px solid #1a1a1a; z-index: 1; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: bold;">
+                                                                <div class="project-episode-item cr-phase">
+                                                                    <div class="cr-step">
                                                                         2</div>
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Phase 2: Procedural Systems & Technical Infrastructure</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-episode-description">
                                                                         Created reusable technical infrastructure to accelerate level design iteration. Developed procedural systems for environmental generation and modular encounter frameworks that enabled rapid prototyping of combat scenarios.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Technical Systems Developed:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">,  <strong>Modular Encounter Design System:</strong> Reusable enemy encounter framework with configurable parameters<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Technical Systems Developed:</h5>
+                                                                        <p>,  <strong>Modular Encounter Design System:</strong> Reusable enemy encounter framework with configurable parameters<br>
                                                                        <strong>Procedural Wall & Floor System:</strong> Automated tiling system with collision generation<br>
                                                                        <strong>Procedural Building System:</strong> Generated secondary architecture maintaining stylistic consistency<br>
                                                                        <strong>Custom Editor Tools:</strong> Enemy spawner, playtest helpers, debug visualization</p>
                                                                     </div>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Deliverables:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">Modular encounter system, procedural generation tools, custom editor scripts, technical documentation</p>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Deliverables:</h5>
+                                                                        <p>Modular encounter system, procedural generation tools, custom editor scripts, technical documentation</p>
                                                                     </div>
                                                                 </div>
 
                                                                 <!-- Phase 3 -->
-                                                                <div class="project-episode-item"
-                                                                    style="position: relative; padding-left: 40px; margin-bottom: 40px;">
-                                                                    <div
-                                                                        style="position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: #dc2626; border-radius: 50%; border: 4px solid #1a1a1a; z-index: 1; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: bold;">
+                                                                <div class="project-episode-item cr-phase">
+                                                                    <div class="cr-step">
                                                                         3</div>
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Phase 3: Combat Arena Design & Encounter Choreography</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-episode-description">
                                                                         Designed 3-4 distinct combat arenas per mission sector with specific spatial characteristics supporting movement shooter mechanics. Created three-phase encounter progression framework ensuring balanced difficulty curves.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Arena Design Framework:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">,  <strong>Horizontal Expansion:</strong> 40-60 meter play spaces enabling lateral movement<br>
-                                                                       <strong>Vertical Integration:</strong> 15-25 meter height variations supporting grappling mechanics<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Arena Design Framework:</h5>
+                                                                        <p><strong>Horizontal space:</strong> room for lateral movement<br>
+                                                                       <strong>Height:</strong> level changes that support the grapple<br>
                                                                        <strong>Non-Linear Pathing:</strong> Multiple interconnected routes preventing bottlenecking<br>
                                                                        <strong>Cover Zones:</strong> Strategic architectural placement for tactical positioning</p>
                                                                     </div>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Encounter Progression (Three Phase Structure):</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);"><strong>Phase 1 - Introduction:</strong> Single/dual enemy spawns for spatial assessment<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Encounter Progression (Three Phase Structure):</h5>
+                                                                        <p><strong>Phase 1 - Introduction:</strong> Single/dual enemy spawns for spatial assessment<br>
                                                                         <strong>Phase 2 - Escalation:</strong> Progressive enemy count increase with varied abilities<br>
                                                                         <strong>Phase 3 - Pressure:</strong> Maximum enemy density forcing continuous forward momentum</p>
                                                                     </div>
                                                                 </div>
 
                                                                 <!-- Phase 4 -->
-                                                                <div class="project-episode-item"
-                                                                    style="position: relative; padding-left: 40px; margin-bottom: 40px;">
-                                                                    <div
-                                                                        style="position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: #dc2626; border-radius: 50%; border: 4px solid #1a1a1a; z-index: 1; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: bold;">
+                                                                <div class="project-episode-item cr-phase">
+                                                                    <div class="cr-step">
                                                                         4</div>
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Phase 4: VFX Development & Polish (Niagara & Cascade)</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-episode-description">
                                                                         Developed VFX systems using Unreal Engine's Niagara and Cascade particle systems to provide visual feedback for all player interactions. Created reusable effect libraries that maintained visual coherence while supporting rapid iteration.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">VFX Systems Implemented:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">,  <strong>Niagara Core Effects:</strong> Glow/emissive systems, dissolve effects, pulse systems, distortion effects<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>VFX Systems Implemented:</h5>
+                                                                        <p>,  <strong>Niagara Core Effects:</strong> Glow/emissive systems, dissolve effects, pulse systems, distortion effects<br>
                                                                        <strong>Cascade Legacy Effects:</strong> Electrical spark systems, explosive impacts, environmental hazards<br>
                                                                        <strong>Interactive Materials:</strong> Glitch materials, wall run panels, LED lighting systems<br>
                                                                        <strong>Co-op Shader:</strong> Rim-light visibility system for multiplayer scenarios</p>
                                                                     </div>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Deliverables:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">reusable VFX functions, material libraries, performance optimization guidelines, visual feedback documentation</p>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Deliverables:</h5>
+                                                                        <p>reusable VFX functions, material libraries, performance optimization guidelines, visual feedback documentation</p>
                                                                     </div>
                                                                 </div>
 
                                                                 <!-- Phase 5 -->
-                                                                <div class="project-episode-item"
-                                                                    style="position: relative; padding-left: 40px;">
-                                                                    <div
-                                                                        style="position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: #dc2626; border-radius: 50%; border: 4px solid #1a1a1a; z-index: 1; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: bold;">
+                                                                <div class="project-episode-item cr-phase">
+                                                                    <div class="cr-step">
                                                                         5</div>
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Phase 5: Performance Optimization & Polish</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        Conducted performance optimization ensuring 60 FPS on target hardware. Implemented object pooling, LOD systems, and batching techniques to hold a steady frame rate on target hardware.
+                                                                    <p class="project-episode-description">
+                                                                        Used object pooling, LOD systems and batching to keep effects affordable during combat.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Optimization Techniques:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">,  <strong>Object Pooling:</strong> Eliminated runtime allocation overhead for particle effects<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Optimization Techniques:</h5>
+                                                                        <p>,  <strong>Object Pooling:</strong> Eliminated runtime allocation overhead for particle effects<br>
                                                                        <strong>LOD Systems:</strong> Reduced shader complexity based on camera distance<br>
                                                                        <strong>Batching & Instancing:</strong> draw-call optimisation<br>
                                                                        <strong>GPU Optimization:</strong> Minimized GPU overhead through efficient shader calculations</p>
-                                                                    </div>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Performance Results:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">60 FPS maintained on mid-range PC hardware | 60% memory allocation reduction | 50% draw call reduction | Zero perceptible performance degradation with full VFX active</p>
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </div>
 
                                                         <!-- TECHNICAL IMPLEMENTATION -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Technical
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Technical
                                                                     Implementation</span>
                                                             </h3>
 
-                                                            <div class="project-episode-item"
-                                                                style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Tools &
                                                                     Technologies</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                    <strong style="color: #ffffff;">Primary
+                                                                <p class="project-episode-description">
+                                                                    <strong>Primary
                                                                         Tools:</strong>
                                                                     Unreal Engine 5.3,
                                                                     Visual Studio, Niagara VFX, Cascade, Git Version
                                                                     Control
                                                                     <br><br>
-                                                                    <strong style="color: #ffffff;">Additional
+                                                                    <strong>Additional
                                                                         Tools:</strong>
                                                                     Blender (for
                                                                     asset preparation), Photoshop (for texture work),
@@ -696,99 +599,77 @@
                                                                 </p>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Modular Encounter System</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                    <strong style="color: #ffffff;">Base encounter class</strong> with standardized enemy spawning and behavior management. Configurable enemy compositions enabling rapid testing of enemy combinations. Behavior parameters for enemy pathing, attack timing, and difficulty scaling. Encounter progression logic managing transition between combat phases.
+                                                                <p class="project-episode-description">
+                                                                    <strong>Base encounter class</strong> with standardized enemy spawning and behavior management. Configurable enemy compositions enabling rapid testing of enemy combinations. Behavior parameters for enemy pathing, attack timing, and difficulty scaling. Encounter progression logic managing transition between combat phases.
                                                                 </p>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Procedural Content Generation Tools</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                    <strong style="color: #ffffff;">Procedural Wall & Floor System:</strong> Automated tiling system generating environmental surfaces with collision, supporting parameter-driven iteration.
+                                                                <p class="project-episode-description">
+                                                                    <strong>Procedural Wall & Floor System:</strong> Automated tiling system generating environmental surfaces with collision, supporting parameter-driven iteration.
                                                                     <br><br>
-                                                                    <strong style="color: #ffffff;">Procedural Building System:</strong> Generated secondary architecture (walls, structural supports, background elements) maintaining stylistic consistency.
+                                                                    <strong>Procedural Building System:</strong> Generated secondary architecture (walls, structural supports, background elements) maintaining stylistic consistency.
                                                                     <br><br>
-                                                                    <strong style="color: #ffffff;">Custom Editor Tools Suite:</strong> Enemy encounter spawner for rapid placement and configuration | Playtest helper systems with performance profiling | Debug visualization for pathing, collision zones, and hazard areas.
+                                                                    <strong>Custom Editor Tools Suite:</strong> Enemy encounter spawner for rapid placement and configuration | Playtest helper systems with performance profiling | Debug visualization for pathing, collision zones, and hazard areas.
                                                                 </p>
                                                             </div>
 
-                                                            <button class="levels-toggle-btn"
-                                                                style="background: rgba(220, 38, 38, 0.1); border-color: rgba(220, 38, 38, 0.3); color: #dc2626; width: 100%; padding: 15px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin-top: 20px; border-width: 1px; border-style: solid; transition: all 0.3s ease;">
-                                                                <span style="font-weight: 600;">Show Additional
+                                                            <button class="levels-toggle-btn cr-expander">
+                                                                <span>Show Additional
                                                                     Technical
                                                                     Details</span>
-                                                                <ion-icon name="chevron-down-outline"
-                                                                    style="font-size: 1.2em;"></ion-icon>
+                                                                <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                                             </button>
 
-                                                            <div class="project-levels-section"
-                                                                style="display: none; margin-top: 20px;">
-                                                                <div class="project-episode-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-levels-section" style="display: none;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         VFX Systems (Niagara & Cascade)</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">VFX manager:</strong> Centralized effect spawning, pooling, and cleanup implementing object pooling for performance.
+                                                                    <p class="project-episode-description">
+                                                                        <strong>VFX manager:</strong> Centralized effect spawning, pooling, and cleanup implementing object pooling for performance.
                                                                         <br><br>
-                                                                        <strong style="color: #ffffff;">Niagara Effects Library:</strong> reusable particle systems for combat feedback, environmental effects, and player interactions. GPU-accelerated simulations for complex effects maintaining 60 FPS.
+                                                                        <strong>Niagara Effects Library:</strong> reusable particle systems for combat feedback, environmental effects, and player interactions. GPU-accelerated simulations for complex effects.
                                                                         <br><br>
-                                                                        <strong style="color: #ffffff;">Cascade Legacy Systems:</strong> Traditional particle effects for specific environmental hazards and explosions. Optimized for consistency with existing game assets.
+                                                                        <strong>Cascade Legacy Systems:</strong> Traditional particle effects for specific environmental hazards and explosions. Optimized for consistency with existing game assets.
                                                                     </p>
                                                                 </div>
 
-                                                                <div class="project-episode-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Master Trigger System Architecture</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        Hierarchical trigger system enabling complex event sequencing with base trigger class defining trigger interface and communication protocols. Inherited trigger types: TimerTrigger, ProximityTrigger, DamageThresholdTrigger, StateChangeTrigger. Signal broadcast system enabling multiple subscribers to single trigger events. Eliminated code duplication across 50+ trigger implementations.
+                                                                    <p class="project-episode-description">
+                                                                        Hierarchical trigger system enabling complex event sequencing with base trigger class defining trigger interface and communication protocols. Inherited trigger types: TimerTrigger, ProximityTrigger, DamageThresholdTrigger, StateChangeTrigger. Signal broadcast system enabling multiple subscribers to single trigger events.
                                                                     </p>
                                                                 </div>
 
-                                                                <div class="project-episode-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Secret Base System</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-episode-description">
                                                                         Specialized level prototype featuring complete level instance with animated environmental materials, advanced trigger systems managing sequential sequences, boss encounter preparation framework with VFX staging, post-encounter environmental transformation system, and dynamic post-processing volume integration. Designed for systematic reuse across diverse locations.
                                                                     </p>
                                                                 </div>
 
-                                                                <div class="project-episode-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         VFX & Shader Systems</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">VFX Manager
+                                                                    <p class="project-episode-description">
+                                                                        <strong>VFX Manager
                                                                             System:</strong>
                                                                         Centralized VFX management system that handles
                                                                         effect
                                                                         spawning,
                                                                         pooling, and cleanup.
                                                                         <br><br>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 20px; margin-top: 15px;">
-                                                                        <h5
-                                                                            style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">
+                                                                    <div class="cr-inset">
+                                                                        <h5>
                                                                             Custom Shader Library</h5>
-                                                                        <p
-                                                                            style="color: rgba(255, 255, 255, 0.8); margin-bottom: 0;">
+                                                                        <p>
                                                                             Developed reusable shader functions
                                                                             using
                                                                             Niagara and
@@ -805,142 +686,117 @@
                                                                 </div>
 
                                                                 <div class="project-episode-item">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Performance Optimization</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">VFX
+                                                                    <p class="project-episode-description">
+                                                                        <strong>VFX
                                                                             Optimization:</strong> Reduced draw
                                                                         calls through batching and instancing.
                                                                         Implemented LOD system
                                                                         for particle effects based on camera distance.
                                                                         <br><br>
-                                                                        <strong style="color: #ffffff;">Memory
+                                                                        <strong>Memory
                                                                             Management:</strong> Implemented
                                                                         object pooling for all particle effects and
                                                                         temporary
                                                                         game objects.
                                                                         Reduced memory pressure during
                                                                         gameplay.
-                                                                        <br><br>
-                                                                        <strong style="color: #ffffff;">Frame
-                                                                            Rate:</strong>
-                                                                        Maintained
-                                                                        consistent 60 FPS on target hardware (mid-range
-                                                                        PCs)
-                                                                        even with maximum
-                                                                        VFX running simultaneously.
                                                                     </p>
                                                                 </div>
                                                             </div>
                                                         </div>
 
                                                         <!-- VISUAL DOCUMENTATION -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Visual
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Visual
                                                                     Documentation</span>
                                                             </h3>
 
-                                                            <button class="levels-toggle-btn"
-                                                                style="background: rgba(220, 38, 38, 0.1); border-color: rgba(220, 38, 38, 0.3); color: #dc2626; width: 100%; padding: 15px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-width: 1px; border-style: solid; transition: all 0.3s ease;">
-                                                                <span style="font-weight: 600;">Show Visual
+                                                            <button class="levels-toggle-btn cr-expander">
+                                                                <span>Show Visual
                                                                     Documentation</span>
-                                                                <ion-icon name="chevron-down-outline"
-                                                                    style="font-size: 1.2em;"></ion-icon>
+                                                                <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                                             </button>
 
                                                             <div class="project-levels-section" style="display: none;">
-                                                                <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         2D Layout</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">Top-Down Arena Flow:</strong> Created detailed layouts showing obstacle placement, enemy spawn points, player paths, and interaction zones. Each encounter annotated with required ability usage, optimal player positioning, and tactical flow.
+                                                                    <p class="project-episode-description">
+                                                                        <strong>Top-Down Arena Flow:</strong> Created detailed layouts showing obstacle placement, enemy spawn points, player paths, and interaction zones. Each encounter annotated with required ability usage, optimal player positioning, and tactical flow.
                                                                     </p>
                                                                     <!-- Top-Down Visual Documentation Gallery -->
-                                                                    <div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/14.png" alt="Top-Down Level Design - Encounter Flow" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Encounter Flow & Progression</p>
+                                                                    <div class="cr-pair">
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/14.png" alt="Top-Down Level Design - Encounter Flow">
+                                                                            <p>Encounter Flow & Progression</p>
                                                                         </div>
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/15.png" alt="Top-Down Level Design - Central Arena" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Central Arena & Bunny Hop Area</p>
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/15.png" alt="Top-Down Level Design - Central Arena">
+                                                                            <p>Central Arena & Bunny Hop Area</p>
                                                                         </div>
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/16.png" alt="Top-Down Level Design - Wall Running Section" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Wall Running Section</p>
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/16.png" alt="Top-Down Level Design - Wall Running Section">
+                                                                            <p>Wall Running Section</p>
                                                                         </div>
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/17.png" alt="Top-Down Level Design - Building Layout" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Building Layout & Interior Design</p>
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/17.png" alt="Top-Down Level Design - Building Layout">
+                                                                            <p>Building Layout & Interior Design</p>
                                                                         </div>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Encounter Progression Flowchart</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">Design Flow:</strong> Documented the progression of encounters from simple single-enemy challenges to complex multi-phase scenarios requiring spatial mastery and combat skill.
+                                                                    <p class="project-episode-description">
+                                                                        <strong>Design Flow:</strong> Documented the progression of encounters from simple single-enemy challenges to complex multi-phase scenarios requiring spatial mastery and combat skill.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">Step-and-Spike Difficulty Curve:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);"><strong>Step 1:</strong> Single enemies in safe environments establishing core combat mechanics<br>
+                                                                    <div class="cr-inset">
+                                                                        <h5>Step-and-Spike Difficulty Curve:</h5>
+                                                                        <p><strong>Step 1:</strong> Single enemies in safe environments establishing core combat mechanics<br>
                                                                         <strong>Spike 1:</strong> Complex encounter requiring mastery of basic movement and combat<br>
                                                                         <strong>Step 2:</strong> Environmental hazards introducing spatial awareness requirements<br>
                                                                         <strong>Spike 2:</strong> Multi-phase encounter integrating movement, combat, and hazard navigation<br>
                                                                         <strong>Final:</strong> Maximum difficulty scenario integrating all learned mechanics</p>
                                                                     </div>
                                                                     <!-- Encounter Progression Flowchart Image -->
-                                                                    <div style="margin-top: 20px; background: rgba(220, 38, 38, 0.05); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                        <img src="../assets/mechanical-fury-project/flow-chart-for-encounter.png" alt="Encounter Progression Flowchart" style="max-width: 100%; height: auto; border-radius: 8px;">
+                                                                    <div class="cr-figure">
+                                                                        <img class="cr-shot" src="../assets/mechanical-fury-project/flow-chart-for-encounter.png" alt="Encounter Progression Flowchart">
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Blockout vs Final Comparison</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">Iteration Showcase:</strong> Side-by-side comparisons of initial blockouts versus final implementations, demonstrating how playtesting feedback and optimization shaped final designs.
+                                                                    <p class="project-episode-description">
+                                                                        <strong>Iteration Showcase:</strong> Side-by-side comparisons of initial blockouts versus final implementations, demonstrating how playtesting feedback and optimization shaped final designs.
                                                                     </p>
-                                                                    <div
-                                                                        style="background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; padding: 15px; margin-top: 10px;">
-                                                                        <h5 style="color: #dc2626; margin-bottom: 10px; font-size: 1.1em;">From Greybox to Polish:</h5>
-                                                                        <p style="margin: 0; color: rgba(255, 255, 255, 0.8);">Early blockouts focused on collision metrics and readability using primitive shapes. Final art pass replaced primitives with mechanical textures, dynamic lighting, and VFX. Maintained all metrics established in greybox phase.</p>
+                                                                    <div class="cr-inset">
+                                                                        <h5>From Greybox to Polish:</h5>
+                                                                        <p>Early blockouts focused on collision metrics and readability using primitive shapes. Final art pass replaced primitives with mechanical textures, dynamic lighting, and VFX. Maintained all metrics established in greybox phase.</p>
                                                                     </div>
 
                                                                 </div>
 
-                                                                <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <div class="project-episode-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Arena Screenshots & In-Game Views</h4>
-                                                                    <p class="project-episode-description"
-                                                                        style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                        <strong style="color: #ffffff;">In-Game Visuals:</strong> Screenshots from gameplay showing verticality, spatial flow, and encounter design in action.
+                                                                    <p class="project-episode-description">
+                                                                        <strong>In-Game Visuals:</strong> Screenshots from gameplay showing verticality, spatial flow, and encounter design in action.
                                                                     </p>
                                                                     <!-- Arena Screenshots Grid -->
-                                                                    <div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/18.png" alt="Final Combat Arena" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Final Combat Arena</p>
+                                                                    <div class="cr-pair">
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/18.png" alt="Final Combat Arena">
+                                                                            <p>Final Combat Arena</p>
                                                                         </div>
-                                                                        <div style="background: rgba(220, 38, 38, 0.1); border: 2px solid rgba(220, 38, 38, 0.3); border-radius: 12px; padding: 20px; text-align: center;">
-                                                                            <img src="../assets/mechanical-fury-project/19.png" alt="Combat Arena Layout" style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 10px;">
-                                                                            <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.9em; margin: 0;">Combat Arena Layout</p>
+                                                                        <div class="cr-figure">
+                                                                            <img class="cr-shot" src="../assets/mechanical-fury-project/19.png" alt="Combat Arena Layout">
+                                                                            <p>Combat Arena Layout</p>
                                                                         </div>
                                                                     </div>
                                                                 </div>
@@ -949,41 +805,31 @@
                                                         </div>
 
                                                         <!-- CHALLENGES & SOLUTIONS -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Challenges &
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Challenges &
                                                                     Solutions</span>
                                                             </h3>
 
-                                                            <button class="levels-toggle-btn"
-                                                                style="background: rgba(220, 38, 38, 0.1); border-color: rgba(220, 38, 38, 0.3); color: #dc2626; width: 100%; padding: 15px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-width: 1px; border-style: solid; transition: all 0.3s ease;">
-                                                                <span style="font-weight: 600;">Show Challenges &
+                                                            <button class="levels-toggle-btn cr-expander">
+                                                                <span>Show Challenges &
                                                                     Solutions</span>
-                                                                <ion-icon name="chevron-down-outline"
-                                                                    style="font-size: 1.2em;"></ion-icon>
+                                                                <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                                             </button>
 
                                                             <div class="project-levels-section" style="display: none;">
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Balancing
                                                                         Verticality with
                                                                         Readability</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Players often lost track of enemies and
                                                                             objectives
                                                                             in complex
@@ -994,41 +840,32 @@
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Implemented clear visual hierarchy using
                                                                             color-coded
                                                                             platforms,
                                                                             directional lighting, and environmental
                                                                             markers.
-                                                                            Conducted 5+
-                                                                            playtesting sessions to validate spatial
-                                                                            comprehension.
+                                                                            Checked the result in playtests.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Performance
                                                                         with Heavy VFX
                                                                         Load</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Initial VFX implementations caused
                                                                             significant
                                                                             performance drops
@@ -1039,153 +876,119 @@
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Developed object pooling system and
                                                                             LOD-based VFX
-                                                                            scaling. Kept draw calls in check and held a consistent 60 FPS while keeping the VFX sharp.
+                                                                            scaling. Kept draw calls in check while keeping the VFX sharp.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         VFX Performance Optimization</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Initial VFX implementations using Niagara and Cascade were causing significant frame rate drops, especially with multiple simultaneous effects and intense gameplay moments. Complex particle systems were overwhelming the GPU during peak combat scenarios.
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Optimized particle systems by implementing LOD systems for both Niagara and Cascade effects. Created object pooling for particle emitters and developed GPU-efficient Niagara modules. This maintained visual quality while ensuring smooth 60fps gameplay even with all effects active simultaneously.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Enemy Encounter Balance</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Designing 20+ encounters that were simultaneously challenging, fair, and visually clear proved difficult. Early prototypes were either trivial or frustratingly difficult without proper difficulty scaling.
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Developed systematic encounter design with clear difficulty progression using the three-phase framework. Created playtesting protocols identifying when encounters deviated from design intent. Iterated based on observation of player decision-making patterns and tactical choices, ensuring encounters remained engaging and fair.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Technical Depth vs. Development Speed</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Building procedural systems and custom editor tools required significant technical development time, competing with content creation timelines for 20+ encounters and multiple combat arenas.
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Front-loaded technical infrastructure development, understanding that solid systems would accelerate content creation. This systems-first approach enabled rapid iteration on encounter design and VFX implementation, ultimately saving development time despite initial infrastructure investment.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
-                                                                <div class="project-episode-item challenge-item"
-                                                                    style="margin-bottom: 30px;">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                <div class="project-episode-item challenge-item">
+                                                                    <h4 class="project-episode-title">
                                                                         Visual Clarity in Complex Environments</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Maintaining visual clarity during intense multi-enemy combat while supporting advanced VFX systems required careful design balance. Too many effects created visual noise; too few left players without proper feedback.
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Developed clear visual hierarchy through Niagara particle systems, LED lighting cues, and material design. Ensured every interactive element and hazard had distinct visual communication. Playtesting verified clarity under all gameplay conditions, with iterative refinement based on player feedback.
                                                                         </p>
                                                                     </div>
                                                                 </div>
 
                                                                 <div class="project-episode-item challenge-item">
-                                                                    <h4 class="project-episode-title"
-                                                                        style="color: #ffffff; margin-bottom: 20px;">
+                                                                    <h4 class="project-episode-title">
                                                                         Rapid Level Iteration Speed</h4>
-                                                                    <div class="challenge-problem"
-                                                                        style="margin-bottom: 15px;">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                    <div class="challenge-problem">
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Problem:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Manual placement of walls and floors was too
                                                                             slow
                                                                             for the required
@@ -1195,13 +998,11 @@
                                                                         </p>
                                                                     </div>
                                                                     <div class="challenge-solution">
-                                                                        <strong
-                                                                            style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
-                                                                            <span style="font-size: 1.1em;"></span>
+                                                                        <strong>
+                                                                            <span></span>
                                                                             Solution:
                                                                         </strong>
-                                                                        <p
-                                                                            style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                                        <p>
                                                                             Created procedural generation tools for
                                                                             walls,
                                                                             floors, and
@@ -1215,61 +1016,49 @@
                                                         </div>
 
                                                         <!-- DESIGN ELEMENTS -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Design Elements</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Design Elements</span>
                                                             </h3>
-                                                            <div
-                                                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px;">
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5); transition: all 0.3s ease;">
-                                                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                                                                        <div style="font-size: 2em;"></div>
-                                                                        <h4 style="color: #ffffff; margin: 0; font-size: 1.1em;">
+                                                            <div class="cr-pair">
+                                                                <div class="cr-col">
+                                                                    <div>
+                                                                        <div></div>
+                                                                        <h4>
                                                                             Character Mechanical Systems</h4>
                                                                     </div>
-                                                                    <p class="project-modal-text"
-                                                                        style="margin: 0; color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-modal-text">
                                                                         Designed mechanical arm mechanics featuring multiple interaction types (grappling, kicking, weapon systems) creating diverse gameplay possibilities within combat encounters. Each mechanic was integrated into arena design and encounter choreography to create cohesive combat flow.
                                                                     </p>
                                                                 </div>
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5); transition: all 0.3s ease;">
-                                                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                                                                        <div style="font-size: 2em;"></div>
-                                                                        <h4 style="color: #ffffff; margin: 0; font-size: 1.1em;">
+                                                                <div class="cr-col">
+                                                                    <div>
+                                                                        <div></div>
+                                                                        <h4>
                                                                             Enemy Variety</h4>
                                                                     </div>
-                                                                    <p class="project-modal-text"
-                                                                        style="margin: 0; color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-modal-text">
                                                                         Created multiple enemy types with distinct behaviors and attack patterns: ranged attackers creating distance challenges, melee-focused enemies encouraging vertical escape, special ability enemies adding tactical complexity, and boss encounters requiring synthesis of all learned mechanics.
                                                                     </p>
                                                                 </div>
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5); transition: all 0.3s ease;">
-                                                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                                                                        <div style="font-size: 2em;"></div>
-                                                                        <h4 style="color: #ffffff; margin: 0; font-size: 1.1em;">
+                                                                <div class="cr-col">
+                                                                    <div>
+                                                                        <div></div>
+                                                                        <h4>
                                                                             Visual Feedback Systems</h4>
                                                                     </div>
-                                                                    <p class="project-modal-text"
-                                                                        style="margin: 0; color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-modal-text">
                                                                         Implemented VFX systems using Niagara and Cascade providing clear feedback for enemy behaviors, environmental hazards, player ability effectiveness, and damage indication. Every interaction has immediate visual confirmation through optimized particle systems.
                                                                     </p>
                                                                 </div>
-                                                                <div
-                                                                    style="background: rgba(220, 38, 38, 0.05); padding: 25px; border-radius: 12px; border-left: 3px solid rgba(220, 38, 38, 0.5); transition: all 0.3s ease;">
-                                                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                                                                        <div style="font-size: 2em;"></div>
-                                                                        <h4 style="color: #ffffff; margin: 0; font-size: 1.1em;">
+                                                                <div class="cr-col">
+                                                                    <div>
+                                                                        <div></div>
+                                                                        <h4>
                                                                             Environmental Storytelling</h4>
                                                                     </div>
-                                                                    <p class="project-modal-text"
-                                                                        style="margin: 0; color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                    <p class="project-modal-text">
                                                                         Designed interactive materials and environmental elements communicating the mechanical nature of the world through glitch patterns on displays, LED strip lighting as navigation cues, mechanical visual language in architecture, and dynamic environmental responses to combat.
                                                                     </p>
                                                                 </div>
@@ -1277,63 +1066,32 @@
                                                         </div>
 
                                                         <!-- RESULTS & IMPACT -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Results & Impact</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Results & Impact</span>
                                                             </h3>
 
-                                                            <div class="project-metrics-grid"
-                                                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; margin-bottom: 30px;">
-                                                                <div class="project-metric-item"
-                                                                    style="text-align: center; padding: 20px; background: rgba(220, 38, 38, 0.05); border-radius: 16px; border: 1px solid rgba(220, 38, 38, 0.2);">
-                                                                    <div style="font-size: 2em; margin-bottom: 8px;">
+                                                            <div class="project-metrics-grid cr-metrics">
+                                                                <div class="project-metric-item cr-metric">
+                                                                    <div>
                                                                     </div>
-                                                                    <span class="project-metric-value"
-                                                                        style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">20+</span>
-                                                                    <span class="project-metric-label"
-                                                                        style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Encounters</span>
+                                                                    <span class="project-metric-value cr-metric-value">20+</span>
+                                                                    <span class="project-metric-label cr-metric-label">Encounters</span>
                                                                 </div>
-                                                                <div class="project-metric-item"
-                                                                    style="text-align: center; padding: 20px; background: rgba(220, 38, 38, 0.05); border-radius: 16px; border: 1px solid rgba(220, 38, 38, 0.2);">
-                                                                    <div style="font-size: 2em; margin-bottom: 8px;">
+                                                                <div class="project-metric-item cr-metric">
+                                                                    <div>
                                                                     </div>
-                                                                    <span class="project-metric-value"
-                                                                        style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">60</span>
-                                                                    <span class="project-metric-label"
-                                                                        style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">FPS</span>
-                                                                </div>
-                                                                <div class="project-metric-item"
-                                                                    style="text-align: center; padding: 20px; background: rgba(220, 38, 38, 0.05); border-radius: 16px; border: 1px solid rgba(220, 38, 38, 0.2);">
-                                                                    <div style="font-size: 2em; margin-bottom: 8px;">
-                                                                    </div>
-                                                                    <span class="project-metric-value"
-                                                                        style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">100%</span>
-                                                                    <span class="project-metric-label"
-                                                                        style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">VFX
-                                                                        Coverage</span>
-                                                                </div>
-                                                                <div class="project-metric-item"
-                                                                    style="text-align: center; padding: 20px; background: rgba(220, 38, 38, 0.05); border-radius: 16px; border: 1px solid rgba(220, 38, 38, 0.2);">
-                                                                    <div style="font-size: 2em; margin-bottom: 8px;">
-                                                                    </div>
-                                                                    <span class="project-metric-value"
-                                                                        style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">Tools</span>
-                                                                    <span class="project-metric-label"
-                                                                        style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Faster
+                                                                    <span class="project-metric-value cr-metric-value">Tools</span>
+                                                                    <span class="project-metric-label cr-metric-label">Faster
                                                                         Workflow</span>
                                                                 </div>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Level Design Achievements</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                    <strong>20+ unique enemy encounters</strong> designed, prototyped, and implemented with systematic difficulty progression<br>
                                                                    <strong>12 distinct combat arenas</strong> (3-4 per mission sector) with verticality-focused layouts supporting movement mechanics<br>
                                                                    <strong>Readable spaces</strong> players could parse fast, confirmed in playtesting<br>
@@ -1341,12 +1099,10 @@
                                                                 </p>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Technical Level Design Systems</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                    <strong>Modular encounter setup</strong> enabling rapid iteration and content reuse across multiple mission sectors<br>
                                                                    <strong>Procedural generation tools</strong> for walls, floors, and architecture maintaining artistic control<br>
                                                                    <strong>Reusable trigger system</strong> that cut duplicated Blueprint logic across encounters<br>
@@ -1354,12 +1110,10 @@
                                                                 </p>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Design Process & Methodology</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                    <strong>Regular playtests</strong>, tuning encounters around how players moved and fought<br>
                                                                    <strong>Three-phase encounter progression</strong> system (Introduction, Escalation, Pressure) creating balanced difficulty curves<br>
                                                                    <strong>Clear documentation</strong> including level layouts, encounter flowcharts, and technical specifications<br>
@@ -1368,11 +1122,9 @@
                                                             </div>
 
                                                             <div class="project-episode-item">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <h4 class="project-episode-title">
                                                                     Level Design Impact</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                    <strong>Clear visual hierarchy</strong> enabling rapid spatial comprehension during intense high-speed gameplay<br>
                                                                    <strong>Effective encounter choreography</strong> creating compelling combat scenarios requiring genuine skill<br>
                                                                    <strong>Solid procedural systems</strong> enabling rapid content iteration for future episodes<br>
@@ -1382,61 +1134,48 @@
                                                         </div>
 
                                                         <!-- LESSONS LEARNED -->
-                                                        <div class="project-modal-section"
-                                                            style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(220, 38, 38, 0.2);">
-                                                            <h3 class="project-modal-section-title"
-                                                                style="border-bottom-color: rgba(220, 38, 38, 0.3);">
-                                                                <span
-                                                                    style="font-size: 1.2em; color: #dc2626;"></span>
-                                                                <span style="color: #ffffff;">Lessons Learned</span>
+                                                        <div class="project-modal-section cr-chapter">
+                                                            <h3 class="project-modal-section-title">
+                                                                <span></span>
+                                                                <span>Lessons Learned</span>
                                                             </h3>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     System-First Approach</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                     Investing in solid technical systems early (modular encounter components, VFX manager, procedural tools, custom editor tools) provided supported reuse throughout development. This reinforced the importance of technical infrastructure over ad-hoc content creation.
                                                                 </p>
                                                             </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     VFX as Gameplay Communication</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                     Working with Niagara and Cascade taught me that VFX serve critical gameplay functions beyond aesthetics: guiding players, indicating state, providing feedback, and supporting tactical decisions. Understanding when to use GPU-accelerated Niagara versus traditional Cascade became essential to performance optimization.
                                                                 </p>
                                                         </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Encounter Design Psychology</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                     Designing encounters that were simultaneously challenging and fair required extensive playtesting. Small adjustments (enemy timing, visual cues, hazard placement) dramatically improved experience. Understanding player psychology and decision-making patterns became essential to encounter design.
                                                                 </p>
                                                     </div>
 
-                                                            <div class="project-episode-item" style="margin-bottom: 30px;">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                            <div class="project-episode-item">
+                                                                <h4 class="project-episode-title">
                                                                     Data-Driven Iteration</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                                    Collecting quantitative playtesting data (completion metrics, decision points, confusion areas) provided objective insights guiding design decisions. This data-driven approach proved more effective than intuition-based design for balancing 20+ unique encounters.
+                                                                <p class="project-episode-description">
+                                                                    Playtests showed where players got confused or stuck, and that fed back into how I balanced the 20+ encounters.
                                                                 </p>
                                                             </div>
 
                                                             <div class="project-episode-item">
-                                                                <h4 class="project-episode-title"
-                                                                    style="color: #ffffff; font-size: 1.2em; margin-bottom: 10px;">
+                                                                <h4 class="project-episode-title">
                                                                     Performance-Conscious Development</h4>
-                                                                <p class="project-episode-description"
-                                                                    style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                                                <p class="project-episode-description">
                                                                     Optimizing VFX and systems throughout development rather than as final step maintained smooth performance and prevented costly rework. Learning to balance visual quality with performance constraints using Niagara's GPU capabilities and Cascade's efficiency became standard practice.
                                                                 </p>
                                                             </div>
@@ -1444,14 +1183,10 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <section class="footer">
-                    </section>
+                    <nav class="footer next-bar" aria-label="More projects">
+<a class="all-link" href="../portfolio.html">All projects</a>
+<a class="next-link" href="five.html"><img src="../assets/portfolio-images/five-portrait.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>FIVE<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</nav>
                 </div>
             </div>
         </div>

@@ -1,0 +1,95 @@
+/* The four older project pages: footage first, calm and readable. Loaded after refresh.css. */
+.older {--acc:#e63946;}
+.older-frenemies {--acc:#8fb0ff;}
+.older-fresh-color-horror {--acc:#f58cc0;}
+.older-quest-for-valor {--acc:#f5b13d;}
+.older-ragball {--acc:#3fd6a0;}
+.older .cms-item-hero {background:color-mix(in srgb,var(--acc) 6%,transparent);}
+.older .chips {border:1px solid var(--line);background:var(--panel);color:var(--ink);}
+.older :is(a,button,iframe):focus-visible {outline:2px solid var(--acc);outline-offset:3px;}
+
+.older .project-modal-content {width:100%;max-width:1100px;margin:0 auto;padding:32px var(--pad) 48px;}
+.older .project-modal-section {margin:0 0 48px;}
+.older .project-modal-content h2 {font-family:var(--display);font-weight:700;letter-spacing:-.015em;color:#fff;}
+.older .project-modal-section-title {display:block;margin:0 0 16px;padding:0;border:0;font-size:1.375rem;line-height:1.2;text-transform:none;}
+.older .project-modal-section-title::after {display:none;}
+
+/* Trailer */
+.older .project-modal-media {margin:0;}
+.older .project-modal-media iframe.project-modal-video {display:block;width:100% !important;height:auto !important;min-height:0 !important;aspect-ratio:16/9 !important;margin:0;border:0;border-radius:14px !important;box-shadow:none;}
+.older .project-modal-media-caption {margin:12px 0 0;text-align:left;font-style:normal;font-size:.875rem;color:var(--ink-soft);}
+
+/* Contributions, then details, then figures: plain rows split by hairlines */
+.older .older-summary h2,.older .project-details-title {margin:0 0 8px;font-size:1.375rem;font-weight:700;color:#fff;}
+.older .contributions-list-wrapper {margin:0;}
+.older .contributions-list li {display:block;max-width:72ch;margin:0;padding:14px 0;border-bottom:1px solid var(--line);font-size:1rem;color:var(--ink);}
+.older .project-details-card {padding:0;border:0;border-radius:0;background:none;backdrop-filter:none;}
+.older .project-details-header {margin:0;padding:0;border:0;}
+.older .project-details-grid {display:block;}
+.older .project-detail-item {display:grid;grid-template-columns:minmax(96px,160px) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);}
+.older .detail-label {font-size:.875rem;text-transform:none;letter-spacing:0;color:var(--ink-soft);}
+.older .detail-value {font-size:.9375rem;color:#fff;}
+.older .metrics-bar {display:flex;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;align-items:baseline;gap:16px 48px;margin:0 0 32px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
+.older .metric-item {width:auto;margin:0;padding:0;border:0;text-align:left;}
+.older .metric-number {margin:0;font-family:var(--display);font-size:2rem;line-height:1.15;color:var(--acc);text-shadow:none;}
+.older .metric-label {font-size:.875rem;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink-soft);}
+
+/* Full Overview */
+.older .full-overview-btn-wrapper {margin:0;text-align:left;}
+.older .full-overview-btn {min-height:48px;padding:12px 24px;text-transform:none;letter-spacing:0;border-radius:10px;border:1px solid rgba(255,255,255,.24);background:var(--panel);}
+.older .full-overview-btn:hover {background:rgba(255,255,255,.1);transform:none;}
+.older .project-full-overview {max-width:58ch;transform:none;font-size:1rem;line-height:1.7;color:var(--ink);}
+.older .project-full-overview.active {animation:none;}
+@media (prefers-reduced-motion:no-preference) {.older .project-full-overview.active {animation:fadeIn .4s var(--ease);}}
+.older .project-full-overview .project-modal-section {margin:40px 0 0;padding:32px 0 0;border-top:1px solid var(--line);}
+.older .project-full-overview h2 {margin:0 0 16px;font-size:1.5rem;}
+.older .project-full-overview h3 {display:block;margin:24px 0 8px;font-size:1.125rem;line-height:1.3;font-weight:700;color:#fff;}
+.older .project-full-overview h4 {margin:16px 0 4px;font-size:1rem;font-weight:700;color:var(--acc);}
+.older .project-full-overview :is(p,li,.project-modal-text,.project-episode-description) {font-size:1rem;line-height:1.7;color:var(--ink);}
+.older .project-full-overview p {margin:0 0 14px;}
+.older .project-full-overview strong {color:#fff;font-weight:700;font-size:inherit;}
+.older .older-lead {display:block;margin:0 0 4px;}
+/* no boxes inside boxes */
+.older .project-full-overview :is(.project-episode-item,.challenge-item,.challenge-problem,.challenge-solution,.project-goals-card,.project-features-card,.project-area-item,.project-metric-item),
+.older .project-full-overview :is(.project-episode-item,.challenge-item,.challenge-problem,.challenge-solution,.project-goals-card,.project-features-card,.project-area-item,.project-metric-item):hover {
+  margin:0;padding:0;border:0;border-radius:0;background:none !important;box-shadow:none;transform:none;cursor:auto;}
+.older .project-full-overview .challenge-problem {margin-bottom:12px;}
+.older .project-full-overview .project-areas-grid {display:block;}
+.older .older-step {display:none;} /* the title beside it already says "Phase n" */
+.older .project-full-overview :is(ul) {margin:0;padding:0;list-style:none;}
+.older .project-full-overview li,.older .project-full-overview li:hover {position:relative;margin:0 0 8px;padding:0 0 0 18px;border:0;border-radius:0;background:none;transform:none;cursor:auto;}
+.older .project-full-overview li::before,.older .project-full-overview li:hover::before {content:"";position:absolute;left:2px;top:.75em;width:5px;height:5px;border-radius:50%;background:var(--acc);transform:none;}
+.older .project-full-overview .project-metrics-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr)) !important;gap:20px !important;margin:24px 0 0;}
+.older .project-full-overview .project-metric-item,.older .project-full-overview .project-metric-item:hover {text-align:left;}
+.older .project-metric-value,.older .project-metric-item:hover .project-metric-value {margin:0;font-family:var(--display);font-size:1.75rem;line-height:1.2;transform:none;}
+.older .project-metric-label {display:block;font-size:.875rem;text-transform:none;letter-spacing:0;color:var(--ink-soft);}
+
+.older .levels-toggle-btn {min-height:48px;margin:8px 0 0;padding:12px 16px;gap:12px;font:600 .9375rem/1.4 inherit;font-family:inherit;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:#fff;transition:background .2s;}
+.older .levels-toggle-btn:hover {background:rgba(255,255,255,.09);transform:none;box-shadow:none;}
+.older .levels-toggle-btn ion-icon {flex-shrink:0;color:var(--acc);}
+@media (prefers-reduced-motion:reduce) {.older .levels-toggle-btn ion-icon,.older .full-overview-btn ion-icon {transition:none;}}
+/* closed parts leave the tab order; open ones are never clipped */
+.older .project-levels-section {display:none;max-height:none;opacity:1;transition:none;}
+.older .project-levels-section.active {display:block;margin:0 0 24px;}
+
+@media (max-width:767px) {
+  .older .project-modal-content {padding:24px 20px 32px !important;}
+  .older .metrics-bar {gap:16px 32px;}
+  .older .project-detail-item {grid-template-columns:96px minmax(0,1fr);}
+}
+.older .cms-item-hero .primary-button {min-height:44px;border-radius:10px;}
+
+/* Header button sits under the meta lines, solid white */
+.older .cms-item-content-wrapper {flex-direction:column;align-items:flex-start;}
+.older .cms-page-button-wrapper {align-self:flex-start;}
+.older .cms-item-hero .primary-button {min-height:48px;padding:12px 28px;border:0;background:#fff;color:#140807;font-weight:700;}
+.older .cms-item-hero .primary-button-icon {filter:brightness(0) !important;}
+.older .cms-item-hero .primary-button:hover {background:#e9e9e9;}
+
+/* Section headings use the display face everywhere */
+.older .project-modal-content :is(h2,.project-modal-section-title) {font-family:var(--display) !important;font-weight:700 !important;}
+
+/* Contributions fill the column */
+.older .contributions-list li {max-width:none;}
+@media (min-width:1100px) {.older .contributions-list {display:grid;grid-template-columns:1fr 1fr;column-gap:32px;}}
+.older .project-modal-section-title > span {font:inherit;letter-spacing:inherit;color:inherit;}

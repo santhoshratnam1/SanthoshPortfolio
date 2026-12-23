@@ -45,10 +45,13 @@
         }
     </style>
 <link rel="stylesheet" href="../assets/css/work-review.css">
+<link rel="stylesheet" href="../assets/css/refresh.css">
+<link rel="stylesheet" href="../assets/css/refresh-older.css">
 </head>
 
 <body>
-    <div class="page-wrapper cms-item-page" style="background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);">
+<a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-wrapper cms-item-page older older-fresh-color-horror" style="background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);">
         <div class="page-screen">
             <div class="screen-header">
                 <div class="screen-header-circles">
@@ -84,7 +87,7 @@
                                 <div class="medium-s menu-item-text">Portfolio</div>
                             </div>
                             <div class="counter">
-                                <div class="medium-xs counter-text">11</div>
+                                <div class="medium-xs counter-text">16</div>
                                 <div class="counter-background"></div>
                             </div>
                         </a>
@@ -120,9 +123,9 @@
                         <img src="../assets/icons/close-icon.svg" loading="lazy" alt="Close"
                             class="mobile-menu-icon close-icon" />
                     </div>
-                    <div class="page-content">
-                        <section class="cms-item-hero"
-                            style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.1) 0%, rgba(190, 24, 93, 0.1) 100%);">
+                    <div class="page-content" id="main" tabindex="-1">
+                        <section class="cms-item-hero">
+<div class="hero-art" style="--art:50% 30%"><img src="../assets/portfolio-images/fleshcolorhorror-portrait.webp" alt="" decoding="async"></div>
                             <a href="../portfolio.html?filter=game-project" class="secondary-button">
                                 <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                     class="secondary-button-icon" style="transform: rotate(-90deg);" />
@@ -131,16 +134,13 @@
                             <div class="cms-item-content-wrapper">
                                 <div class="cms-item-content">
                                     <div class="chips-wrapper">
-                                        <div class="chips"
-                                            style="border-color: rgba(236, 72, 153, 0.3); background-color: rgba(236, 72, 153, 0.1); color: #ec4899;">
+                                        <div class="chips">
                                             <div class="medium-xs">5 Months</div>
                                         </div>
-                                        <div class="chips"
-                                            style="border-color: rgba(236, 72, 153, 0.3); background-color: rgba(236, 72, 153, 0.1); color: #ec4899;">
+                                        <div class="chips">
                                             <div class="medium-xs">PC</div>
                                         </div>
-                                        <div class="chips"
-                                            style="border-color: rgba(236, 72, 153, 0.3); background-color: rgba(236, 72, 153, 0.1); color: #ec4899;">
+                                        <div class="chips">
                                             <div class="medium-xs">Unreal Engine 5</div>
                                         </div>
                                     </div>
@@ -165,8 +165,7 @@
                                     </div>
                                 </div>
                                 <div class="cms-page-button-wrapper">
-                                    <a href="https://youtu.be/mQvzlEEW-CA" target="_blank" class="primary-button"
-                                        style="background: rgba(236, 72, 153, 0.85); color: #fff; border: 1px solid rgba(236, 72, 153, 0.3); border-radius: 7px; box-shadow: 0 1px 3px rgba(236, 72, 153, 0.3), 0 2px 8px rgba(236, 72, 153, 0.2); font-weight: 500; font-size: 13px; padding: 6px 16px;">
+                                    <a href="https://youtu.be/mQvzlEEW-CA" target="_blank" class="primary-button">
                                         <div class="medium-s">Watch Trailer</div>
                                         <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                             class="primary-button-icon"
@@ -177,25 +176,19 @@
                         </section>
 
                         <!-- PROJECT CONTENT -->
-                        <div class="project-modal-content"
-                            style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                        <div class="project-modal-content">
 
                             <!-- MEDIA - MOVED TO TOP -->
                             <div class="project-modal-section">
-                                <div style="position: relative; margin-bottom: 30px;">
-                                    <h3 class="project-modal-section-title"
-                                        style="margin-bottom: 25px; border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Project Media</span>
-                                    </h3>
-                                    <div class="project-modal-media"
-                                        style="border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); border: 1px solid rgba(236, 72, 153, 0.3);">
-                                        <iframe class="project-modal-video"
-                                            src="https://www.youtube.com/embed/mQvzlEEW-CA" allowfullscreen
-                                            style="border-radius: 20px; border: none; width: 100%; height: 500px;"></iframe>
+                                <div>
+                                    <h2 class="project-modal-section-title">
+                                         <span>Project Media</span>
+                                    </h2>
+                                    <div class="project-modal-media">
+                                        <iframe title="Fresh Color Horror gameplay video" class="project-modal-video"
+                                            src="https://www.youtube.com/embed/mQvzlEEW-CA" allowfullscreen></iframe>
                                     </div>
-                                    <p class="project-modal-media-caption"
-                                        style="text-align: center; margin-top: 15px; font-size: 1em; color: rgba(255, 255, 255, 0.7); font-style: italic;">
+                                    <p class="project-modal-media-caption">
                                         Fresh Color Horror Trailer - A surreal journey through vibrant, unsettling
                                         environments where color masks something deeply wrong</p>
                                 </div>
@@ -203,22 +196,11 @@
 
                             <!-- MY CONTRIBUTIONS -->
                             <div class="project-modal-section">
-                                <div
-                                    style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.1) 0%, rgba(219, 39, 119, 0.05) 100%); padding: 40px; border-radius: 20px; border: 1px solid rgba(236, 72, 153, 0.3); margin-bottom: 40px; box-shadow: 0 12px 40px rgba(236, 72, 153, 0.2); position: relative; overflow: hidden;">
-                                    <div
-                                        style="position: absolute; top: -30px; right: -30px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                    </div>
-                                    <div
-                                        style="position: absolute; bottom: -20px; left: -20px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%); border-radius: 50%; opacity: 0.5;">
-                                    </div>
-                                    <div style="position: relative; z-index: 1;">
-                                        <div
-                                            style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
-                                            <div
-                                                style="width: 4px; height: 40px; background: linear-gradient(180deg, #ec4899, transparent); border-radius: 2px;">
-                                            </div>
-                                            <h3 style="color: #ffffff; font-size: 1.5em; font-weight: 600; margin: 0;">
-                                                My Contributions</h3>
+                                <div class="older-summary">
+                                    <div>
+                                        <div>
+                                            <h2>
+                                                My Contributions</h2>
                                         </div>
 
 
@@ -263,7 +245,7 @@
                                 <div class="project-details-card">
                                     <div class="project-details-header">
                                         
-                                        <h3 class="project-details-title">Project Details</h3>
+                                        <h2 class="project-details-title">Project Details</h2>
                                     </div>
                                     <div class="project-details-grid">
                                         <div class="project-detail-item">
@@ -298,15 +280,15 @@
                             <div class="project-modal-section">
                                 <div class="metrics-bar">
                                     <div class="metric-item">
-                                        <span class="metric-number" style="color: #ec4899;">1</span>
+                                        <span class="metric-number">1</span>
                                         <span class="metric-label">Environment</span>
                                     </div>
                                     <div class="metric-item">
-                                        <span class="metric-number" style="color: #ec4899;">50+</span>
+                                        <span class="metric-number">50+</span>
                                         <span class="metric-label">Blueprints</span>
                                     </div>
                                     <div class="metric-item">
-                                        <span class="metric-number" style="color: #ec4899;">100%</span>
+                                        <span class="metric-number">100%</span>
                                         <span class="metric-label">Atmospheric</span>
                                     </div>
                                 </div>
@@ -316,7 +298,7 @@
                             <div class="full-overview-btn-wrapper">
                                 <button id="full-overview-btn" class="full-overview-btn">
                                     <span>Full Overview</span>
-                                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                                    <ion-icon aria-hidden="true" name="arrow-forward-outline"></ion-icon>
                                 </button>
                             </div>
 
@@ -324,19 +306,14 @@
                             <div class="project-full-overview">
 
                                 <!-- OVERVIEW -->
-                                <div class="project-modal-section" style="margin-top: 40px;">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Project Overview</span>
-                                    </h3>
-                                    <div style="display: grid; grid-template-columns: 1fr; gap: 25px;">
-                                        <div
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border-left: 3px solid rgba(236, 72, 153, 0.5);">
-                                            <p class="project-modal-text"
-                                                style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
-                                                <strong
-                                                    style="color: #ffffff; display: block; margin-bottom: 12px; font-size: 1.1em;">The
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Project Overview</span>
+                                    </h2>
+                                    <div>
+                                        <div>
+                                            <p class="project-modal-text">
+                                                <strong class="older-lead">The
                                                     Experience</strong>
                                                 Fresh Color Horror defies traditional horror conventions by replacing
                                                 jump
@@ -348,12 +325,9 @@
                                                 creeping realization of being trapped in something incomprehensible.
                                             </p>
                                         </div>
-                                        <div
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border-left: 3px solid rgba(236, 72, 153, 0.5);">
-                                            <p class="project-modal-text"
-                                                style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
-                                                <strong
-                                                    style="color: #ffffff; display: block; margin-bottom: 12px; font-size: 1.1em;">Design
+                                        <div>
+                                            <p class="project-modal-text">
+                                                <strong class="older-lead">Design
                                                     Philosophy: Psychological Over Visceral</strong>
                                                 Rather than explicit threats, the game uses subtle wrongness to create
                                                 dread. Impossible geometry, color contradictions, and environmental
@@ -366,19 +340,14 @@
                                 </div>
 
                                 <!-- CASE STUDY: THE CHALLENGE -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">The
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>The
                                             Challenge</span>
-                                    </h3>
-                                    <div
-                                        style="background: rgba(236, 72, 153, 0.05); padding: 30px; border-radius: 16px; border-left: 4px solid rgba(236, 72, 153, 0.6); margin-top: 20px;">
-                                        <p class="project-modal-text"
-                                            style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
-                                            <strong style="color: #ffffff; font-weight: 600;">Core Design
+                                    </h2>
+                                    <div>
+                                        <p class="project-modal-text">
+                                            <strong>Core Design
                                                 Objectives:</strong> Create 1 unique environment that evolves from
                                             seemingly
                                             normal to deeply unsettling. Implement atmospheric horror without relying on
@@ -392,31 +361,23 @@
                                 </div>
 
                                 <!-- DESIGN PROCESS -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Design Process</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Design Process</span>
+                                    </h2>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Design Process Details</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
-                                        <div class="project-episode-item"
-                                            style="position: relative; padding-left: 70px; padding-top: 10px;">
-                                            <div
-                                                style="position: absolute; left: 0; top: 25px; width: 50px; height: 50px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.3), rgba(190, 24, 93, 0.2)); border: 2px solid rgba(236, 72, 153, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #ec4899; font-size: 1.3em; box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);">
+                                        <div class="project-episode-item">
+                                            <div class="older-step">
                                                 1</div>
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; font-size: 1.3em; margin-bottom: 15px;">Phase 1:
-                                                Concept Development & Atmosphere Establishment</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                            <h3 class="project-episode-title">Phase 1:
+                                                Concept Development & Atmosphere Establishment</h3>
+                                            <p class="project-episode-description">
                                                 Researched psychological horror theory (Lynch, Ari Aster, Cosmic
                                                 Horror).
                                                 Established color palette emphasizing vibrant contradictions. Defined
@@ -424,47 +385,33 @@
                                                 aesthetic: "Fresh Color" juxtaposed with surreal wrongness. Created mood
                                                 boards emphasizing atmosphere over action.
                                                 <br><br>
-                                                <strong style="color: rgba(255, 255, 255, 0.7);">Deliverables:</strong>
+                                                <strong>Deliverables:</strong>
                                                 Aesthetic documentation, color theory analysis, atmosphere guidelines
                                             </p>
                                         </div>
 
-                                        <div class="project-episode-item"
-                                            style="position: relative; padding-left: 70px; padding-top: 10px;">
-                                            <div
-                                                style="position: absolute; left: 0; top: 25px; width: 50px; height: 50px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.3), rgba(190, 24, 93, 0.2)); border: 2px solid rgba(236, 72, 153, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #ec4899; font-size: 1.3em; box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);">
+                                        <div class="project-episode-item">
+                                            <div class="older-step">
                                                 2</div>
-                                            <div
-                                                style="position: absolute; left: 24px; top: 75px; width: 2px; height: calc(100% - 50px); background: linear-gradient(180deg, rgba(236, 72, 153, 0.6), transparent); opacity: 0.5;">
-                                            </div>
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; font-size: 1.3em; margin-bottom: 15px;">Phase 2:
-                                                Environment Blockout & Progression Design</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                            <h3 class="project-episode-title">Phase 2:
+                                                Environment Blockout & Progression Design</h3>
+                                            <p class="project-episode-description">
                                                 Built 1 greybox environment with distinct visual language. Designed
                                                 progression arc from familiar to impossible. Mapped pacing of horror
                                                 escalation across play session. Established environmental puzzle
                                                 framework.
                                                 <br><br>
-                                                <strong style="color: rgba(255, 255, 255, 0.7);">Deliverables:</strong>
+                                                <strong>Deliverables:</strong>
                                                 Environment blockouts, progression flowchart, pacing documentation
                                             </p>
                                         </div>
 
-                                        <div class="project-episode-item"
-                                            style="position: relative; padding-left: 70px; padding-top: 10px;">
-                                            <div
-                                                style="position: absolute; left: 0; top: 25px; width: 50px; height: 50px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.3), rgba(190, 24, 93, 0.2)); border: 2px solid rgba(236, 72, 153, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #ec4899; font-size: 1.3em; box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);">
+                                        <div class="project-episode-item">
+                                            <div class="older-step">
                                                 3</div>
-                                            <div
-                                                style="position: absolute; left: 24px; top: 75px; width: 2px; height: calc(100% - 50px); background: linear-gradient(180deg, rgba(236, 72, 153, 0.6), transparent); opacity: 0.5;">
-                                            </div>
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; font-size: 1.3em; margin-bottom: 15px;">Phase 3:
-                                                Blueprint Systems & Interactive Storytelling</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                            <h3 class="project-episode-title">Phase 3:
+                                                Blueprint Systems & Interactive Storytelling</h3>
+                                            <p class="project-episode-description">
                                                 Implemented environmental story triggers and sequences. Built
                                                 interactive
                                                 puzzle systems communicating narrative. Developed sound-based horror
@@ -472,22 +419,18 @@
                                                 management
                                                 tracking psychological progression.
                                                 <br><br>
-                                                <strong style="color: rgba(255, 255, 255, 0.7);">Deliverables:</strong>
+                                                <strong>Deliverables:</strong>
                                                 Functional Blueprint systems, interactive sequences, narrative
                                                 documentation
                                             </p>
                                         </div>
 
-                                        <div class="project-episode-item"
-                                            style="position: relative; padding-left: 70px; padding-top: 10px;">
-                                            <div
-                                                style="position: absolute; left: 0; top: 25px; width: 50px; height: 50px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.3), rgba(190, 24, 93, 0.2)); border: 2px solid rgba(236, 72, 153, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #ec4899; font-size: 1.3em; box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);">
+                                        <div class="project-episode-item">
+                                            <div class="older-step">
                                                 4</div>
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; font-size: 1.3em; margin-bottom: 15px;">Phase 4:
-                                                Visual Refinement & Atmospheric Polish</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
+                                            <h3 class="project-episode-title">Phase 4:
+                                                Visual Refinement & Atmospheric Polish</h3>
+                                            <p class="project-episode-description">
                                                 Enhanced environments with surreal visual elements. Implemented custom
                                                 post-processing for reality distortion effects. Refined lighting
                                                 creating
@@ -495,7 +438,7 @@
                                                 supporting
                                                 atmosphere. Fine-tuned pacing ensuring sustained tension throughout.
                                                 <br><br>
-                                                <strong style="color: rgba(255, 255, 255, 0.7);">Deliverables:</strong>
+                                                <strong>Deliverables:</strong>
                                                 Polished environments, atmospheric effects, final build
                                             </p>
                                         </div>
@@ -503,28 +446,23 @@
                                 </div>
 
                                 <!-- VISUAL DOCUMENTATION -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Visual Documentation</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Visual Documentation</span>
+                                    </h2>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Visual Documentation</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
                                         <div class="project-episode-item">
-                                            <h4 class="project-episode-title" style="color: #ffffff;">Environment
+                                            <h3 class="project-episode-title">Environment
                                                 Evolution
-                                                Chart</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                <strong style="color: #ffffff;">Visual Progression:</strong> Visual
+                                                Chart</h3>
+                                            <p class="project-episode-description">
+                                                <strong>Visual Progression:</strong> Visual
                                                 progression showing transformation from normal to impossible.
                                                 Documentation
                                                 of how environment evolves to create psychological horror through visual
@@ -535,12 +473,11 @@
                                         </div>
 
                                         <div class="project-episode-item">
-                                            <h4 class="project-episode-title" style="color: #ffffff;">Color Palette
+                                            <h3 class="project-episode-title">Color Palette
                                                 Analysis
-                                            </h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                <strong style="color: #ffffff;">Color Theory:</strong> Breakdown of how
+                                            </h3>
+                                            <p class="project-episode-description">
+                                                <strong>Color Theory:</strong> Breakdown of how
                                                 vibrant colors interact with grotesque imagery to create unease.
                                                 Documentation of color psychology and visual contradiction as narrative
                                                 device.
@@ -550,11 +487,10 @@
                                         </div>
 
                                         <div class="project-episode-item">
-                                            <h4 class="project-episode-title" style="color: #ffffff;">Blueprint System
-                                                Architecture</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                <strong style="color: #ffffff;">System Overview:</strong> Overview of
+                                            <h3 class="project-episode-title">Blueprint System
+                                                Architecture</h3>
+                                            <p class="project-episode-description">
+                                                <strong>System Overview:</strong> Overview of
                                                 how
                                                 environmental triggers, narrative progression, and player states
                                                 interact.
@@ -566,41 +502,33 @@
                                         </div>
 
                                         <div class="project-episode-item">
-                                            <h4 class="project-episode-title" style="color: #ffffff;">Audio Landscape
+                                            <h3 class="project-episode-title">Audio Landscape
                                                 Map
-                                            </h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                <strong style="color: #ffffff;">Sound Design Strategy:</strong> Sound
+                                            </h3>
+                                            <p class="project-episode-description">
+                                                <strong>Sound Design Strategy:</strong> Sound
                                                 design
                                                 strategy showing how ambient audio builds psychological tension.
                                                 Documentation of audio-visual synchronization creating horror moments.
                                                 <br><br>
-                                            <div
-                                                style="background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.3); border-radius: 8px; padding: 20px; margin-top: 15px;">
-                                                <h5 style="color: #ec4899; margin-bottom: 10px; font-size: 1.1em;">Sonic
-                                                    Architecture Layers</h5>
-                                                <ul
-                                                    style="list-style: none; padding: 0; margin: 0; color: rgba(255, 255, 255, 0.8);">
-                                                    <li
-                                                        style="margin-bottom: 10px; padding-left: 20px; position: relative;">
-                                                        <span
-                                                            style="position: absolute; left: 0; color: #ec4899;">, </span>
+                                            <div class="older-note">
+                                                <h4>Sonic
+                                                    Architecture Layers</h4>
+                                                <ul>
+                                                    <li>
+                                                        <span>, </span>
                                                         <strong>The Real:</strong> High-fidelity foley and naturalistic
                                                         ambience anchored in reality.
                                                     </li>
-                                                    <li
-                                                        style="margin-bottom: 10px; padding-left: 20px; position: relative;">
-                                                        <span
-                                                            style="position: absolute; left: 0; color: #ec4899;">, </span>
+                                                    <li>
+                                                        <span>, </span>
                                                         <strong>The Bleed:</strong> Low-frequency oscillators (LFO)
                                                         modulate
                                                         ambient pitch, introducing subtle dissonance as the environment
                                                         shifts.
                                                     </li>
-                                                    <li style="padding-left: 20px; position: relative;">
-                                                        <span
-                                                            style="position: absolute; left: 0; color: #ec4899;">, </span>
+                                                    <li>
+                                                        <span>, </span>
                                                         <strong>The Nightmare:</strong> Fully synthesized, non-diegetic
                                                         soundscapes featuring reversed reverb tails and granular
                                                         synthesis,
@@ -615,52 +543,47 @@
                                 </div>
 
                                 <!-- TECHNICAL IMPLEMENTATION -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Technical Implementation</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Technical Implementation</span>
+                                    </h2>
 
                                     <div class="project-episode-item">
-                                        <h4 class="project-episode-title" style="color: #ffffff;">Tools & Technologies
-                                        </h4>
-                                        <p class="project-episode-description"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                            <strong style="color: #ffffff;">Primary Tools:</strong> Unreal Engine 5,
+                                        <h3 class="project-episode-title">Tools & Technologies
+                                        </h3>
+                                        <p class="project-episode-description">
+                                            <strong>Primary Tools:</strong> Unreal Engine 5,
                                             Blueprint Visual Scripting, Blueprints
                                             <br><br>
-                                            <strong style="color: #ffffff;">Additional Tools:</strong> Wwise (advanced
+                                            <strong>Additional Tools:</strong> Wwise (advanced
                                             audio), Material Editor, Post-Processing
                                         </p>
                                     </div>
 
                                     <div class="project-episode-item">
-                                        <h4 class="project-episode-title" style="color: #ffffff;">Level Design Systems &
-                                            Tools</h4>
-                                        <p class="project-episode-description"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                            <strong style="color: #ffffff;">Environmental Story Trigger System:</strong>
+                                        <h3 class="project-episode-title">Level Design Systems &
+                                            Tools</h3>
+                                        <p class="project-episode-description">
+                                            <strong>Environmental Story Trigger System:</strong>
                                             Built modular system for environmental triggers that respond to player
                                             presence
                                             and actions. System supports complex narrative progression through
                                             environmental
                                             interaction.
                                             <br><br>
-                                            <strong style="color: #ffffff;">Interactive Narrative Blueprint
+                                            <strong>Interactive Narrative Blueprint
                                                 Framework:</strong> Developed framework for interactive narratives using
                                             Blueprints. Framework supports non-linear progression and multiple narrative
                                             paths.
                                             <br><br>
-                                            <strong style="color: #ffffff;">Atmospheric Effect Management
+                                            <strong>Atmospheric Effect Management
                                                 System:</strong>
                                             Created system for managing atmospheric effects including lighting,
                                             post-processing, and audio. System enables dynamic atmosphere changes based
                                             on
                                             player progression.
                                             <br><br>
-                                            <strong style="color: #ffffff;">Player Psychological State Tracking
+                                            <strong>Player Psychological State Tracking
                                                 System:</strong> Implemented system tracking player psychological state
                                             throughout experience. System influences environmental reactions and
                                             narrative
@@ -668,37 +591,35 @@
                                         </p>
                                     </div>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Additional Technical Details</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
                                         <div class="project-episode-item">
-                                            <h4 class="project-episode-title" style="color: #ffffff;">Advanced Blueprint
-                                                Implementation</h4>
-                                            <p class="project-episode-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7;">
-                                                <strong style="color: #ffffff;">Custom Post-Processing for Reality
+                                            <h3 class="project-episode-title">Advanced Blueprint
+                                                Implementation</h3>
+                                            <p class="project-episode-description">
+                                                <strong>Custom Post-Processing for Reality
                                                     Distortion:</strong> Developed custom post-processing effects
                                                 creating
                                                 reality distortion. Effects include color shifts, geometry warping, and
                                                 visual glitches that enhance psychological horror.
                                                 <br><br>
-                                                <strong style="color: #ffffff;">Dynamic Environmental Reaction to Player
+                                                <strong>Dynamic Environmental Reaction to Player
                                                     Presence:</strong> Implemented system where environments react
                                                 dynamically to player presence. System creates unease through subtle
                                                 environmental changes that respond to player actions.
                                                 <br><br>
-                                                <strong style="color: #ffffff;">Audio-Synchronized Visual
+                                                <strong>Audio-Synchronized Visual
                                                     Effects:</strong>
                                                 Created system synchronizing audio and visual effects to create horror
                                                 moments. System enables precise timing of audio-visual synchronization
                                                 for
                                                 maximum psychological impact.
                                                 <br><br>
-                                                <strong style="color: #ffffff;">Non-linear Narrative
+                                                <strong>Non-linear Narrative
                                                     Progression:</strong>
                                                 Developed Blueprint logic supporting non-linear narrative progression.
                                                 System enables multiple narrative paths while maintaining cohesive
@@ -710,56 +631,38 @@
                                 </div>
 
                                 <!-- GOALS & FEATURES -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="font-size: 1.8em; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Goals & Features</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Goals & Features</span>
+                                    </h2>
 
-                                    <div
-                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 30px;">
-                                        <div class="project-goals-card"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; position: relative; overflow: hidden;">
-                                            <div
-                                                style="position: absolute; top: -50%; right: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, transparent 70%); opacity: 0; transition: opacity 0.4s ease; pointer-events: none;">
-                                            </div>
-                                            <h4 class="h4"
-                                                style="color: #ffffff; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; font-weight: 500; position: relative; z-index: 1;">
-                                                <span
-                                                    style="font-size: 1.2em; transition: transform 0.3s ease; display: none;"></span>
+                                    <div>
+                                        <div class="project-goals-card">
+                                            <h3 class="h4">
                                                 Project Goals
-                                            </h4>
-                                            <ul class="project-goals-list"
-                                                style="margin: 0; position: relative; z-index: 1; color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                                <li><strong style="color: #ffffff;">Developed</strong> psychological
+                                            </h3>
+                                            <ul class="project-goals-list">
+                                                <li><strong>Developed</strong> psychological
                                                     horror
                                                     experience without relying on jump scares</li>
-                                                <li><strong style="color: #ffffff;">Created</strong> 1 unique
+                                                <li><strong>Created</strong> 1 unique
                                                     environment
                                                     conveying surreal narrative</li>
-                                                <li><strong style="color: #ffffff;">Implemented</strong> comprehensive
+                                                <li><strong>Implemented</strong> comprehensive
                                                     Blueprint systems enabling interactive storytelling</li>
-                                                <li><strong style="color: #ffffff;">Established</strong> visual language
+                                                <li><strong>Established</strong> visual language
                                                     communicating dread through contradiction</li>
-                                                <li><strong style="color: #ffffff;">Delivered</strong> complete solo
+                                                <li><strong>Delivered</strong> complete solo
                                                     project
                                                     from concept through polished experience</li>
                                             </ul>
                                         </div>
-                                        <div class="project-features-card"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; position: relative; overflow: hidden;">
-                                            <div
-                                                style="position: absolute; top: -50%; right: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, transparent 70%); opacity: 0; transition: opacity 0.4s ease; pointer-events: none;">
-                                            </div>
-                                            <h4 class="h4"
-                                                style="color: #ffffff; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; font-weight: 500; position: relative; z-index: 1;">
+                                        <div class="project-features-card">
+                                            <h3 class="h4">
                                                 
                                                 Key Features
-                                            </h4>
-                                            <ul class="project-features-list"
-                                                style="margin: 0; position: relative; z-index: 1; color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
+                                            </h3>
+                                            <ul class="project-features-list">
                                                 <li>1 unique environment with distinct visual language</li>
                                                 <li>Psychological horror through atmosphere and surrealism</li>
                                                 <li>Complete Blueprint-driven interactive narrative systems</li>
@@ -776,90 +679,62 @@
                                 </div>
 
                                 <!-- METRICS -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Project Metrics & Impact</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Project Metrics & Impact</span>
+                                    </h2>
 
-                                    <div
-                                        style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; margin-bottom: 30px; border: 1px solid rgba(236, 72, 153, 0.2); transition: all 0.4s ease;">
-                                        <h4 class="h4"
-                                            style="color: #ffffff; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; font-size: 1.3em; font-weight: 500;">
+                                    <div>
+                                        <h3 class="h4">
                                             
                                             Key
                                             Achievements
-                                        </h4>
-                                        <ul class="project-features-list"
-                                            style="margin: 0; list-style: none; padding: 0;">
-                                            <li class="project-achievements-item"
-                                                style="margin-bottom: 12px; padding-left: 30px; position: relative; cursor: pointer;">
+                                        </h3>
+                                        <ul class="project-features-list">
+                                            <li class="project-achievements-item">
                                                 
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); font-size: 1.05em; transition: color 0.3s ease;">1
+                                                <strong>1
                                                     fully realized environment</strong> with distinct visual identity
                                             </li>
-                                            <li class="project-achievements-item"
-                                                style="margin-bottom: 12px; padding-left: 30px; position: relative; cursor: pointer;">
+                                            <li class="project-achievements-item">
                                                 
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); font-size: 1.05em; transition: color 0.3s ease;">50+
+                                                <strong>50+
                                                     interactive Blueprint elements</strong> creating emergent
                                                 storytelling
                                             </li>
-                                            <li class="project-achievements-item"
-                                                style="padding-left: 30px; position: relative; cursor: pointer;">
+                                            <li class="project-achievements-item">
                                                 
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); font-size: 1.05em; transition: color 0.3s ease;">100%
+                                                <strong>100%
                                                     Blueprint implementation</strong> for narrative progression
                                             </li>
                                         </ul>
                                     </div>
 
-                                    <div class="project-metrics-grid"
-                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px;">
-                                        <div class="project-metric-item"
-                                            style="text-align: center; padding: 20px; background: rgba(236, 72, 153, 0.05); border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
+                                    <div class="project-metrics-grid">
+                                        <div class="project-metric-item">
                                             
-                                            <span class="project-metric-value"
-                                                style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">1</span>
-                                            <span class="project-metric-label"
-                                                style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Environment</span>
+                                            <span class="project-metric-value">1</span>
+                                            <span class="project-metric-label">Environment</span>
                                         </div>
-                                        <div class="project-metric-item"
-                                            style="text-align: center; padding: 20px; background: rgba(236, 72, 153, 0.05); border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
+                                        <div class="project-metric-item">
                                             
-                                            <span class="project-metric-value"
-                                                style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">50+</span>
-                                            <span class="project-metric-label"
-                                                style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Blueprints</span>
+                                            <span class="project-metric-value">50+</span>
+                                            <span class="project-metric-label">Blueprints</span>
                                         </div>
-                                        <div class="project-metric-item"
-                                            style="text-align: center; padding: 20px; background: rgba(236, 72, 153, 0.05); border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
+                                        <div class="project-metric-item">
                                             
-                                            <span class="project-metric-value"
-                                                style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">100%</span>
-                                            <span class="project-metric-label"
-                                                style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Atmospheric</span>
+                                            <span class="project-metric-value">100%</span>
+                                            <span class="project-metric-label">Atmospheric</span>
                                         </div>
-                                        <div class="project-metric-item"
-                                            style="text-align: center; padding: 20px; background: rgba(236, 72, 153, 0.05); border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
+                                        <div class="project-metric-item">
                                             
-                                            <span class="project-metric-value"
-                                                style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">100%</span>
-                                            <span class="project-metric-label"
-                                                style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Psychological</span>
+                                            <span class="project-metric-value">100%</span>
+                                            <span class="project-metric-label">Psychological</span>
                                         </div>
-                                        <div class="project-metric-item"
-                                            style="text-align: center; padding: 20px; background: rgba(236, 72, 153, 0.05); border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
+                                        <div class="project-metric-item">
                                             
-                                            <span class="project-metric-value"
-                                                style="display: block; font-size: 2em; font-weight: 700; color: #ffffff; margin-bottom: 8px;">100%</span>
-                                            <span class="project-metric-label"
-                                                style="font-size: 0.9em; color: rgba(255, 255, 255, 0.7); text-transform: uppercase; letter-spacing: 1px;">Solo
+                                            <span class="project-metric-value">100%</span>
+                                            <span class="project-metric-label">Solo
                                                 Project</span>
                                         </div>
                                     </div>
@@ -867,32 +742,25 @@
                                 </div>
 
                                 <!-- CHALLENGES & SOLUTIONS -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Challenges & Solutions</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Challenges & Solutions</span>
+                                    </h2>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Challenges & Solutions</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
                                         <div class="project-episode-item challenge-item">
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; margin-bottom: 20px;">
-                                                Creating Horror Without Jump Scares</h4>
+                                            <h3 class="project-episode-title">
+                                                Creating Horror Without Jump Scares</h3>
                                             <div class="challenge-problem">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Problem:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Horror genre heavily relies on sudden frights; building tension
                                                     without
                                                     them is unconventional. Creating effective horror through purely
@@ -901,12 +769,10 @@
                                                     games.</p>
                                             </div>
                                             <div class="challenge-solution">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Solution:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Studied atmospheric horror films (Lynch, Ari Aster), focused on
                                                     sound
                                                     design, environmental inconsistencies, and visual contradiction as
@@ -916,27 +782,22 @@
                                         </div>
 
                                         <div class="project-episode-item challenge-item">
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; margin-bottom: 20px;">
-                                                Maintaining Tension Across Solo Development</h4>
+                                            <h3 class="project-episode-title">
+                                                Maintaining Tension Across Solo Development</h3>
                                             <div class="challenge-problem">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Problem:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Sustaining psychological tension consistently across 1 environment
                                                     without variety in enemy types/threats. Maintaining horror impact
                                                     without traditional horror mechanics proved challenging.</p>
                                             </div>
                                             <div class="challenge-solution">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Solution:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Focused on environmental progression, visual transformation, audio
                                                     landscape, and interactive elements that evolve organically. Created
                                                     pacing system ensuring tension escalates gradually throughout
@@ -945,28 +806,23 @@
                                         </div>
 
                                         <div class="project-episode-item challenge-item">
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; margin-bottom: 20px;">
-                                                Blueprint Complexity for Interactive Narrative</h4>
+                                            <h3 class="project-episode-title">
+                                                Blueprint Complexity for Interactive Narrative</h3>
                                             <div class="challenge-problem">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Problem:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Creating complex narrative systems entirely through visual scripting
                                                     requires careful architecture. Blueprints became difficult to manage
                                                     and
                                                     debug as complexity grew.</p>
                                             </div>
                                             <div class="challenge-solution">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Solution:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Developed modular Blueprint patterns using Blueprint interfaces and
                                                     inheritance. Created reusable narrative components with clear naming
                                                     conventions. Established clear data flow between systems ensuring
@@ -975,28 +831,23 @@
                                         </div>
 
                                         <div class="project-episode-item challenge-item">
-                                            <h4 class="project-episode-title"
-                                                style="color: #ffffff; margin-bottom: 20px;">
-                                                Balancing Accessibility with Horror Impact</h4>
+                                            <h3 class="project-episode-title">
+                                                Balancing Accessibility with Horror Impact</h3>
                                             <div class="challenge-problem">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Problem:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Too
                                                     accessible dilutes horror; too obscure frustrates players. Finding
                                                     balance between guiding players and maintaining mystery proved
                                                     challenging.</p>
                                             </div>
                                             <div class="challenge-solution">
-                                                <strong
-                                                    style="color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-weight: 500;">
+                                                <strong class="older-lead">
                                                     Solution:
                                                 </strong>
-                                                <p
-                                                    style="margin: 0; color: rgba(255, 255, 255, 0.7); line-height: 1.7;">
+                                                <p>
                                                     Implemented environmental guidance systems using visual language.
                                                     Placed
                                                     narrative clues in visible locations. Allowed multiple solutions to
@@ -1009,25 +860,18 @@
                                 </div>
 
                                 <!-- DESIGN ELEMENTS -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Design Elements</span>
-                                    </h3>
-                                    <div class="project-areas-grid"
-                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                                        <div class="project-area-item"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Design Elements</span>
+                                    </h2>
+                                    <div class="project-areas-grid">
+                                        <div class="project-area-item">
+                                            <div>
                                                 
-                                                <h4 class="project-area-name" style="margin: 0; color: #ffffff;">Color
-                                                    Contradiction System</h4>
+                                                <h3 class="project-area-name">Color
+                                                    Contradiction System</h3>
                                             </div>
-                                            <p class="project-area-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7; margin: 0;">
+                                            <p class="project-area-description">
                                                 Vibrant, fresh colors masking surreal, wrong imagery. Visual dissonance
                                                 creating psychological unease. Color as narrative device communicating
                                                 reality breakdown. Color palette designed to create cognitive dissonance
@@ -1036,16 +880,13 @@
                                             </p>
                                         </div>
 
-                                        <div class="project-area-item"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                                        <div class="project-area-item">
+                                            <div>
                                                 
-                                                <h4 class="project-area-name" style="margin: 0; color: #ffffff;">
-                                                    Environmental Progression</h4>
+                                                <h3 class="project-area-name">
+                                                    Environmental Progression</h3>
                                             </div>
-                                            <p class="project-area-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7; margin: 0;">
+                                            <p class="project-area-description">
                                                 Linear yet non-obvious player path through transforming environments.
                                                 Subtle
                                                 wrongness gradually becoming overt impossibility. Player awareness
@@ -1055,16 +896,13 @@
                                             </p>
                                         </div>
 
-                                        <div class="project-area-item"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                                        <div class="project-area-item">
+                                            <div>
                                                 
-                                                <h4 class="project-area-name" style="margin: 0; color: #ffffff;">
-                                                    Audio-Visual Synchronization</h4>
+                                                <h3 class="project-area-name">
+                                                    Audio-Visual Synchronization</h3>
                                             </div>
-                                            <p class="project-area-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7; margin: 0;">
+                                            <p class="project-area-description">
                                                 Sound design as primary horror tool. Audio-visual moments creating
                                                 synchronization-based dread. Silence and contrast as tension builders.
                                                 Audio
@@ -1074,17 +912,14 @@
                                             </p>
                                         </div>
 
-                                        <div class="project-area-item"
-                                            style="background: rgba(236, 72, 153, 0.05); padding: 25px; border-radius: 16px; border: 1px solid rgba(236, 72, 153, 0.2);">
-                                            <div
-                                                style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                                        <div class="project-area-item">
+                                            <div>
                                                 
-                                                <h4 class="project-area-name" style="margin: 0; color: #ffffff;">
+                                                <h3 class="project-area-name">
                                                     Interactive
-                                                    Narrative</h4>
+                                                    Narrative</h3>
                                             </div>
-                                            <p class="project-area-description"
-                                                style="color: rgba(255, 255, 255, 0.8); line-height: 1.7; margin: 0;">
+                                            <p class="project-area-description">
                                                 Player actions triggering environmental responses. Puzzles revealing
                                                 story
                                                 through interaction. Progression felt through environmental
@@ -1098,49 +933,41 @@
                                 </div>
 
                                 <!-- RESULTS & IMPACT -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Results & Impact</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Results & Impact</span>
+                                    </h2>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Results & Impact</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Successful Atmospheric Design:</strong>
+                                        <p class="project-modal-text">
+                                            <strong>Successful Atmospheric Design:</strong>
                                             Achieved
                                             effective psychological horror through purely atmospheric means, proving
                                             jump
                                             scares unnecessary for horror impact. Players reported sustained unease and
                                             dread throughout experience.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Technical Achievement:</strong> Implemented
+                                        <p class="project-modal-text">
+                                            <strong>Technical Achievement:</strong> Implemented
                                             Blueprint systems enabling complex interactive narrative
                                             without
                                             traditional programming. Demonstrates visual scripting mastery in complex
                                             systems.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Artistic Innovation:</strong> The "Fresh
+                                        <p class="project-modal-text">
+                                            <strong>Artistic Innovation:</strong> The "Fresh
                                             Color
                                             Horror" aesthetic proved novel and memorable, differentiating the project
                                             within
                                             crowded horror genre. Visual contradiction became primary narrative device.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">What I learned:</strong> This project gave me
+                                        <p class="project-modal-text">
+                                            <strong>What I learned:</strong> This project gave me
                                             practice with Blueprint scripting, environmental storytelling and managing
                                             the scope of a solo horror prototype. I explored how colour and atmosphere
                                             could create tension without relying on gore.
@@ -1149,24 +976,19 @@
                                 </div>
 
                                 <!-- FINAL THOUGHTS -->
-                                <div class="project-modal-section"
-                                    style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(236, 72, 153, 0.2);">
-                                    <h3 class="project-modal-section-title"
-                                        style="border-bottom-color: rgba(236, 72, 153, 0.3);">
-                                         <span
-                                            style="color: #ffffff;">Lessons Learned</span>
-                                    </h3>
+                                <div class="project-modal-section">
+                                    <h2 class="project-modal-section-title">
+                                         <span>Lessons Learned</span>
+                                    </h2>
 
-                                    <button class="levels-toggle-btn"
-                                        style="background: rgba(236, 72, 153, 0.1); border-color: rgba(236, 72, 153, 0.3); color: #ec4899;">
+                                    <button class="levels-toggle-btn">
                                         <span>Show Lessons Learned</span>
-                                        <ion-icon name="chevron-down-outline"></ion-icon>
+                                        <ion-icon aria-hidden="true" name="chevron-down-outline"></ion-icon>
                                     </button>
 
                                     <div class="project-levels-section">
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Psychological Horror Design:</strong>
+                                        <p class="project-modal-text">
+                                            <strong>Psychological Horror Design:</strong>
                                             Creating
                                             effective horror through purely atmospheric means required different
                                             approach
@@ -1174,18 +996,16 @@
                                             understanding psychological tension proved essential for creating sustained
                                             unease without jump scares.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Advanced Blueprint Visual
+                                        <p class="project-modal-text">
+                                            <strong>Advanced Blueprint Visual
                                                 Scripting:</strong>
                                             Developing complex interactive narratives entirely through Blueprints
                                             required
                                             careful architecture and modular design. Creating reusable components and
                                             establishing clear data flow proved essential for managing complexity.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Environmental Narrative Design:</strong>
+                                        <p class="project-modal-text">
+                                            <strong>Environmental Narrative Design:</strong>
                                             Learning to create complex narratives through environmental design proved
                                             more
                                             effective than explicit storytelling. Environmental storytelling through
@@ -1194,9 +1014,8 @@
                                             engaging
                                             experiences.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Solo Project Management:</strong> Managing
+                                        <p class="project-modal-text">
+                                            <strong>Solo Project Management:</strong> Managing
                                             all
                                             aspects of game development solo required careful planning and
                                             prioritization.
@@ -1205,9 +1024,8 @@
                                             prevented scope creep. This experience improved solo development skills and
                                             project management capabilities.
                                         </p>
-                                        <p class="project-modal-text"
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
-                                            <strong style="color: #ffffff;">Visual direction:</strong> I used bright colour
+                                        <p class="project-modal-text">
+                                            <strong>Visual direction:</strong> I used bright colour
                                             against unsettling spaces to test an alternative to a conventional dark
                                             horror palette. The aim was to create tension through contrast and atmosphere.
                                         </p>
@@ -1216,15 +1034,15 @@
 
                             </div>
                         </div> <!-- End of project-full-overview -->
-                    </div>
-                </div>
 
                 <section class="portfolio-images">
                     <!-- Portfolio images can be added here if available -->
                 </section>
             </div>
-            <section class="footer">
-            </section>
+            <nav class="footer next-bar" aria-label="More projects">
+<a class="all-link" href="../portfolio.html">All projects</a>
+<a class="next-link" href="nekokuza.html"><img src="../assets/portfolio-images/nekokuza.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>Nekokuza<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</nav>
         </div>
     </div>
     </div>
@@ -1236,6 +1054,13 @@
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
+            // state for screen readers; runs after the toggle handler in frontend.js
+            document.addEventListener('click', function (e) {
+                const t = e.target.closest('.levels-toggle-btn');
+                if (t) t.setAttribute('aria-expanded', t.classList.contains('active'));
+            });
+            document.querySelectorAll('.levels-toggle-btn, #full-overview-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+
             const overviewBtn = document.getElementById('full-overview-btn');
             const overviewContent = document.querySelector('.project-full-overview');
 
@@ -1243,6 +1068,7 @@
                 overviewBtn.addEventListener('click', function () {
                     overviewContent.classList.toggle('active');
                     this.classList.toggle('active');
+                    this.setAttribute('aria-expanded', this.classList.contains('active'));
 
                     const icon = this.querySelector('ion-icon');
                     if (this.classList.contains('active')) {

@@ -1,0 +1,195 @@
+/* Case studies read as editorial pages: question and clip first, hairline-separated sections, large media. Loaded after refresh.css. */
+.page-content > .case-study {max-width:1120px;padding:clamp(24px,3vw,40px) var(--pad) clamp(40px,5vw,64px);}
+.page-content .case-study > section {margin:0;padding:clamp(32px,4.5vw,56px) 0 0;}
+.page-content .case-study > section + section:not(#clip,#show) {margin-top:clamp(32px,4.5vw,56px);border-top:1px solid var(--line);}
+.page-content .case-study h2 {font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15;margin:0 0 16px;}
+.page-content .case-study h3 {font-family:var(--display);font-weight:700;font-size:1.1875rem;line-height:1.35;color:#fff;margin:28px 0 8px;}
+.page-content .case-study p,.page-content .case-study li {letter-spacing:0;}
+.page-content .case-study section > :is(p,ul,h3) {max-width:72ch;}
+.case-study .eyebrow {margin:0 0 4px;}
+
+/* The design question is a headline, not a box */
+.page-content .case-study > .design-question {padding:0;border:0;border-radius:0;background:none;text-align:left;}
+.page-content .case-study .design-question h2 {max-width:26ch;font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.08;letter-spacing:-.03em;margin:4px 0 10px;text-wrap:balance;}
+.page-content .case-study .design-question p {margin:0;max-width:64ch;text-wrap:pretty;}
+.page-content .case-study .design-question .eyebrow {margin:0;max-width:none;}
+.page-content .case-study > .design-question + section {padding-top:clamp(20px,2.5vw,28px);margin-top:0;border-top:0;}
+
+/* Media: large, quiet frame */
+.page-content .case-study :is(video,iframe) {margin:0;border-radius:12px;border:1px solid var(--line);background:#0c0b0b;}
+.page-content .case-study :is(p,h3) + video {margin-top:20px;}
+.page-content .case-study video {aspect-ratio:16/9;height:auto;}
+.page-content .case-study video[poster] {aspect-ratio:auto;}
+.page-content .case-study img {border-radius:12px;}
+.page-content .case-study :is(.media-note,.reel-role) {max-width:80ch;margin:10px 0 0;line-height:1.6;}
+.page-content .case-study .media-note + p {margin-top:20px;}
+.page-content .case-study .case-gallery {gap:24px 20px;margin-top:24px;}
+.page-content .case-study > .case-gallery,.page-content .case-study section > figure {margin-top:28px;}
+.page-content .case-study figcaption {padding:10px 0 0;text-align:left;}
+
+/* Compact supporting facts */
+.page-content .case-study .contribution-layout {gap:28px clamp(28px,4vw,48px);align-items:start;}
+.page-content .case-study .contribution-notes {padding-top:4px;}
+
+/* Loop: numbered columns on a shared rule */
+.page-content .case-study .loop-steps {grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;max-width:none;}
+.page-content .case-study .loop-steps li {padding:14px 0 0;border:0;border-top:2px solid var(--line);border-radius:0;background:none;font-size:.9375rem;}
+.page-content .case-study .loop-steps strong {font-family:var(--display);font-size:1.125rem;margin-bottom:6px;}
+.page-content .case-study .loop-steps strong::before {content:counter(step);display:block;font-size:2.25rem;line-height:1.1;margin-bottom:6px;white-space:normal;}
+
+/* Rule rows */
+.page-content .case-study .tool-list {margin:20px 0 0;border-bottom:1px solid var(--line);}
+.page-content .case-study .tool-row {grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:8px 32px;padding:18px 0;border-top-color:var(--line);}
+.page-content .case-study .tool-row h3 {margin:0;}
+.page-content .case-study .tool-row p:last-child {margin:0;}
+
+/* Tables */
+.page-content .case-study .table-scroll {margin:22px 0;}
+.page-content .case-study table {font-size:.9375rem;}
+.page-content .case-study :is(th,td) {padding:11px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;}
+.page-content .case-study :is(th,td):first-child {text-align:left;padding-left:0;}
+.page-content .case-study :is(th,td):last-child {padding-right:0;}
+.page-content .case-study tr:first-child > th:not([scope=row]) {color:#fff;border-bottom-color:var(--accent);font-weight:600;}
+.page-content .case-study table.cr-text :is(th,td) {text-align:left;}
+.case-study .cr-good,.case-study .cr-key {color:var(--accent);}
+.case-study .cr-bad {color:#ff9b9b;}
+
+/* Verdant and reel pieces */
+.page-content .case-study ul:not([class]) {margin:0;padding-left:20px;line-height:1.75;color:var(--ink);}
+.case-study ul:not([class]) li + li {margin-top:10px;}
+.page-content .case-study .cr-flow {display:grid;gap:28px;margin:0;padding:0;list-style:none;}
+.page-content .case-study .cr-flow li {position:relative;max-width:none;margin:0;padding:16px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-align:center;line-height:1.45;font-size:.9375rem;color:var(--ink);}
+.cr-flow strong {display:block;margin-bottom:4px;font-family:var(--display);font-size:1.0625rem;color:var(--accent);}
+.cr-flow li + li::before {content:"\2193";position:absolute;left:0;right:0;top:-27px;color:var(--accent);}
+.page-content .case-study .cr-return {max-width:none;margin:12px 0 0;padding:12px;border:1px dashed var(--accent);border-radius:12px;text-align:center;color:var(--accent);}
+.cr-return::before {content:"\21BA";display:block;font-size:1.25rem;line-height:1.2;}
+@media (min-width:600px) {
+  .page-content .case-study .cr-flow {grid-template-columns:repeat(4,minmax(0,1fr));}
+  .cr-flow li + li::before {content:"\2192";left:-22px;right:auto;top:50%;translate:0 -50%;}
+  /* the return path runs from under Vitality back up to Gather */
+  .page-content .case-study .cr-return {position:relative;margin:0 calc(12.5% - 11px);padding:14px 12px;border-style:solid;border-top:0;border-radius:0 0 12px 12px;}
+  .cr-return::before {content:"";position:absolute;left:-6px;top:0;border:5.5px solid transparent;border-top:0;border-bottom:8px solid var(--accent);}
+}
+.page-content .case-study .cr-return + p {margin-top:20px;}
+.page-content .case-study .cr-callout {margin:28px 0;padding:20px 0;border-block:1px solid var(--line);}
+.case-study .cr-callout-head {font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.25;color:#ffd166;max-width:34ch;text-wrap:balance;}
+.case-study .cr-callout-head + div {margin-top:8px;color:var(--ink-soft);line-height:1.6;}
+.page-content .case-study .cr-takeaway {margin-top:24px;font-size:1.125rem;color:#fff;}
+.page-content .case-study .cr-notes {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px 24px;margin:22px 0;}
+.case-study .cr-note {border-top:1px solid var(--line);padding-top:12px;font-size:.875rem;line-height:1.6;color:var(--ink-soft);}
+.case-study .cr-note-name {font-size:.9375rem;font-weight:600;color:var(--accent);margin-bottom:4px;}
+.page-content .case-study .case-gallery + div {margin-top:28px;}
+
+/* Showreel */
+.page-content .case-study > .work-links {margin:0 0 20px;}
+.page-content .case-study .project-modal-section {margin:0;}
+.page-content .case-study .project-modal-media-caption {margin:10px 0 0;}
+.page-content .case-study .cr-reel-frame {margin:0;}
+.page-content .case-study .cr-reel-frame iframe {width:100%;aspect-ratio:16/9;height:auto;display:block;}
+.page-content .case-study .cr-intro {margin-top:28px;}
+.page-content .case-study .cr-intro p {max-width:72ch;margin:0;}
+.page-content .case-study section.reel-entry,.page-content .case-study .reel-entry {background:none;border-width:1px 0 0;border-style:solid;border-color:var(--line);border-radius:0;box-shadow:none;margin:clamp(32px,4.5vw,56px) 0 0;padding:clamp(28px,3.5vw,40px) 0 0;}
+.page-content .case-study .reel-entry figure {margin:20px 0 0;}
+.page-content .case-study .reel-entry :is(video,figure img) {max-width:none;width:100%;}
+.page-content .case-study .reel-preview {aspect-ratio:16/9;margin:16px 0 10px;}
+.page-content .case-study .reel-breakdown {border:0;padding:0;margin:0;}
+.page-content .case-study .full-overview-btn-wrapper {margin:36px 0 0;text-align:left;}
+.page-content .case-study a.full-overview-btn {text-decoration:none;text-transform:none;letter-spacing:0;}
+
+/* Mechanical Fury lower half (role toggle and full overview): spacing and rules instead of painted panels */
+.page-content .cr-legacy {padding:clamp(32px,4.5vw,56px) var(--pad) 48px;max-width:1120px;margin:0 auto;border-top:1px solid var(--line);}
+.page-content .cr-legacy :is(h2,h3,h4,h5) {font-family:var(--display);color:#fff;letter-spacing:-.015em;text-wrap:balance;}
+.page-content .cr-legacy :is(p,li,div) {letter-spacing:0;}
+.cr-legacy :is(p,li,.contribution-text) {line-height:1.7;color:var(--ink);max-width:75ch;}
+.cr-legacy strong {color:#fff;}
+.cr-legacy .cr-divider h2 {font-size:clamp(1.6rem,2.8vw,2.1rem);margin:0 0 8px;}
+.cr-legacy .cr-divider p {margin:0;}
+.cr-legacy .cr-trailer {margin:24px 0 0;}
+.cr-legacy .cr-ratio {position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line);}
+.cr-legacy .cr-fill {position:absolute;inset:0;width:100%;height:100%;border:0;}
+.cr-legacy .cr-caption {margin:10px 0 0;font-size:.875rem;color:var(--ink-soft);}
+.cr-legacy .cr-switch {display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 24px;}
+.page-content .cr-legacy .role-toggle-btn {min-height:44px;padding:10px 20px !important;border-radius:10px;border:1px solid var(--line) !important;background:none !important;color:var(--ink-soft) !important;font:600 .9375rem/1.4 'Hanken Grotesk',sans-serif;cursor:pointer;}
+.page-content .cr-legacy .role-toggle-btn.active {background:#fff !important;border-color:#fff !important;color:#140807 !important;}
+.page-content .cr-legacy button:focus-visible {outline:2px solid #fff;outline-offset:3px;}
+.cr-legacy .cr-block h3 {font-size:1.375rem;margin:0;}
+.cr-legacy .contributions-list-wrapper {margin-top:20px;}
+.cr-legacy .contributions-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 32px;}
+.cr-legacy .contributions-list li {display:block;margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:.9375rem;}
+.cr-legacy .contribution-icon {display:none;}
+.page-content .cr-legacy .metrics-bar {justify-content:flex-start;flex-wrap:wrap;gap:20px 56px;margin:28px 0 0;padding:20px 0;background:none;border:solid var(--line);border-width:1px 0;border-radius:0;box-shadow:none;}
+.page-content .cr-legacy .metric-item {width:auto;text-align:left;border:0;margin:0;padding:0;}
+.cr-legacy .metric-number {font-family:var(--display);font-size:2.25rem;text-shadow:none;margin:0;}
+.cr-legacy :is(.metric-label,.detail-label,.cr-metric-label) {display:block;font-size:.8125rem;text-transform:none;letter-spacing:0;color:var(--ink-soft);}
+.page-content .cr-legacy .project-modal-section {margin:40px 0 0;}
+.page-content .cr-legacy .project-details-card {background:none;border:0;border-radius:0;padding:0;backdrop-filter:none;}
+.cr-legacy .project-details-header {margin-bottom:16px;padding-bottom:0;border:0;}
+.cr-legacy .project-details-icon {display:none;}
+.cr-legacy .project-details-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:18px 24px;}
+.cr-legacy .project-detail-item {gap:2px;border-top:1px solid var(--line);padding-top:10px;}
+.cr-legacy .detail-value {font-size:1rem;}
+.page-content .cr-legacy .full-overview-btn-wrapper {margin:36px 0 0;text-align:left;}
+.page-content .cr-legacy .full-overview-btn {min-height:44px;text-transform:none;letter-spacing:0;}
+.page-content .cr-legacy .cr-chapter {border-top:1px solid var(--line);padding-top:32px;}
+.page-content .cr-legacy .project-modal-section-title {border:0;margin:0 0 16px;padding:0;font-size:1.5rem;text-transform:none;}
+.cr-legacy .project-modal-section-title::after,.cr-legacy .project-modal-section-title > span:empty {display:none;}
+.cr-legacy .cr-prose p {margin:0;}
+.cr-legacy .cr-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 32px;margin-top:16px;}
+.cr-legacy .cr-col {border-top:1px solid var(--line);padding-top:14px;}
+.cr-legacy .cr-col h4 {margin:0 0 8px;font-size:1.0625rem;}
+.cr-legacy .cr-col :is(ul,p) {margin:0;}
+.cr-legacy .cr-col ul {padding-left:20px;}
+.page-content .cr-legacy .project-episode-item {background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;transform:none;margin:0;padding:20px 0;cursor:auto;}
+.page-content .cr-legacy .project-episode-title {font-size:1.125rem;margin:0 0 8px;}
+.page-content .cr-legacy .cr-phase {position:relative;padding-left:40px;}
+.cr-legacy .cr-step {position:absolute;left:0;top:20px;width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:.75rem;font-weight:700;color:#fff;}
+.cr-legacy .cr-rail {display:none;}
+.cr-legacy .cr-inset {margin-top:12px;padding-top:4px;}
+.page-content .cr-legacy .cr-inset h5 {font-size:.9375rem;margin:0 0 4px;}
+.cr-legacy .cr-inset p {margin:0;}
+.page-content .cr-legacy .levels-toggle-btn {min-height:44px;margin:0 0 16px;padding:12px 16px !important;border:1px solid var(--line);border-radius:10px;color:#fff;transform:none;box-shadow:none;}
+.cr-legacy :is(.cr-pair:has(> .cr-figure),.cr-figure) {margin-top:16px;}
+.cr-legacy .cr-figure p {margin:8px 0 0;font-size:.875rem;color:var(--ink-soft);}
+.cr-legacy .cr-shot {display:block;max-width:100%;width:100%;height:auto;border-radius:10px;}
+.cr-legacy .challenge-problem,.cr-legacy .challenge-solution {margin:10px 0 0;}
+.cr-legacy :is(.challenge-problem,.challenge-solution) > strong {color:#fff;display:flex;gap:8px;}
+.cr-legacy :is(.challenge-problem,.challenge-solution) p {margin:2px 0 0;}
+.cr-legacy .cr-metrics {display:flex;flex-wrap:wrap;gap:20px 56px;margin-bottom:8px;}
+.cr-legacy .cr-metric-value {display:block;font-family:var(--display);font-weight:700;font-size:2rem;color:#fff;}
+
+@media (max-width:900px) {
+  .page-content .case-study .loop-steps {grid-template-columns:1fr 1fr;gap:20px 24px;}
+}
+@media (max-width:720px) {
+  .page-content .case-study .tool-row {grid-template-columns:1fr;}
+  .page-content .cr-legacy .cr-phase {padding-left:36px;}
+}
+@media (max-width:480px) {
+  .page-content .case-study .loop-steps {grid-template-columns:1fr;}
+  .page-content .case-study table {font-size:.8125rem;}
+  .page-content .case-study :is(th,td) {padding-inline:6px;}
+}
+.page-content .cr-legacy .project-modal-section-title {font-family:var(--display) !important;font-weight:700;}
+.page-content .cr-legacy :is(.challenge-problem,.challenge-solution),.page-content .cr-legacy :is(.challenge-problem,.challenge-solution):hover {background:none;border:0;border-radius:0;box-shadow:none;padding:0;transform:none;}
+.page-content .cr-legacy :is(.challenge-problem,.challenge-solution) > strong {margin:0;}
+.page-content .cr-legacy .metrics-bar {align-items:flex-start;}
+.page-content .case-study .tool-list:last-child {border-bottom:0;}
+.page-content .case-study .reel-entry h2 {margin:14px 0 14px;}
+@media (max-width:900px) {
+  .page-content .case-study .contribution-layout {grid-template-columns:1fr;gap:24px;}
+  .page-content .case-study .contribution-notes {border-left:0;border-top:1px solid var(--line);padding:16px 0 0;}
+}
+/* Verdant opens like the other case studies: small accent label, large question */
+.page-content .case-study .design-question > h2:first-child {font-family:inherit;font-size:.875rem;font-weight:600;line-height:1.5;letter-spacing:.02em;margin:0 0 6px;color:var(--accent);}
+.page-content .case-study .design-question > h2:first-child + p {max-width:26ch;font-family:var(--display);font-weight:700;font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.12;letter-spacing:-.03em;color:#fff;text-wrap:balance;}
+
+/* Mechanical Fury: one roomy row per contribution, key/value details, nothing capped */
+.page-content .cr-legacy .contributions-list {grid-template-columns:minmax(0,1fr);}
+.page-content .cr-legacy .contributions-list li {padding:18px 0;}
+.page-content .cr-legacy .contributions-list strong {font-size:1rem;}
+.page-content .cr-legacy .project-details-grid {display:block;}
+.page-content .cr-legacy .project-detail-item {display:grid;grid-template-columns:minmax(96px,160px) minmax(0,1fr);gap:16px;padding:12px 0;border:0;border-bottom:1px solid var(--line);}
+.page-content .cr-legacy .detail-value {font-size:.9375rem;color:#fff;}
+.page-content .cr-legacy .project-levels-section.active {max-height:none;}
+@media (max-width:767px) {.page-content .cr-legacy .project-detail-item {grid-template-columns:96px minmax(0,1fr);}}
+.page-content .case-study .project-modal-media-caption {text-align:left !important;font-style:normal;}

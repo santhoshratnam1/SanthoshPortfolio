@@ -34,8 +34,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/css/style.css">
-  <link rel="preload" as="image" href="./assets/avatar/avatar-05.webp" fetchpriority="high">
-  <link rel="preload" as="image" href="./assets/avatar/avatar-05.png" fetchpriority="high">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-22XWBXKG60"></script>
   <script>
@@ -99,9 +97,11 @@
 }
 </script>
 <link rel="stylesheet" href="./assets/css/work-review.css">
+<link rel="stylesheet" href="./assets/css/refresh.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
   <div class="page-wrapper home-page">
     <div class="page-screen">
       <div class="screen-header">
@@ -146,7 +146,7 @@
                 <div class="medium-s menu-item-text">Portfolio</div>
               </div>
               <div class="counter">
-                <div class="medium-xs counter-text">11</div>
+                <div class="medium-xs counter-text">16</div>
                 <div class="counter-background"></div>
               </div>
             </a>
@@ -184,54 +184,30 @@
             <img src="./assets/icons/menu-icon.svg" loading="lazy" alt="Menu" class="mobile-menu-icon open-icon" />
             <img src="./assets/icons/close-icon.svg" loading="lazy" alt="Close" class="mobile-menu-icon close-icon" />
           </div>
-          <div class="page-content">
-            <section class="home-hero">
-              <div class="home-hero-avatar-wrapper">
-                <picture>
-                  <source srcset="./assets/avatar/avatar-05.webp" type="image/webp">
-                  <img alt="Santhosh Ratnam" class="home-hero-avatar" loading="eager" fetchpriority="high"
-                    decoding="async" width="400" height="400" src="./assets/avatar/avatar-05.png" />
-                </picture>
-              </div>
-              <div class="hero-text-col">
-                <div class="chips green-chips hero-availability"><div class="medium-xs">● Open to Technical &amp; Game
-                    Design roles</div></div>
-                <h1 class="h1 hero-h1">Technical &amp; Game Designer</h1>
-                <p class="medium-s color-white-opacity-50 hero-sub">I'm Santhosh Ratnam. I design gameplay mechanics, combat and enemy behaviour,
-                  then implement and test them in Unreal Engine. I build reusable Blueprint systems and tools,
-                  with supporting experience in level design, technical art and VFX.</p>
+          <div class="page-content" id="main" tabindex="-1">
+            <section class="reel-hero" data-reel aria-label="Introduction">
+              <div class="reel-stage"><img class="is-on" src="./assets/previews/mechanical-fury.webp" alt="" fetchpriority="high" /></div>
+              <div class="reel-copy">
+                <div class="chips green-chips hero-availability"><div class="medium-xs">● Open to Technical &amp; Game Design roles</div></div>
+                <h1>Technical &amp; Game Designer</h1>
+                <p>I'm Santhosh Ratnam. I design mechanics, combat and systems, then build and test them in Unreal Engine. I'm also making FIVE, a solo card roguelike in Unity.</p>
                 <div class="hero-cta">
-                  <a href="portfolio/mechanical-fury.html#combat" class="hero-btn hero-btn-primary">Watch combat
-                    <img src="./assets/icons/arrow-up-right-icon.svg" loading="lazy" alt="" /></a>
+                  <a href="portfolio/mechanical-fury.html#combat" class="hero-btn hero-btn-primary">Watch combat <img src="./assets/icons/arrow-up-right-icon.svg" alt="" /></a>
                   <a href="contact.html" class="hero-btn hero-btn-ghost">Get in touch</a>
                 </div>
               </div>
+              <div class="reel-now"><span>Mechanical Fury</span><button type="button" class="reel-toggle" aria-pressed="false" aria-label="Pause the clips" hidden><svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z"/></svg><svg class="i-play" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3l8 5-8 5z"/></svg></button></div>
             </section>
+            <nav class="reel-list" aria-label="Featured projects">
+              <a class="reel-item" href="portfolio/mechanical-fury.html" data-clip="mechanical-fury" data-amb="#b93a12"><b>Mechanical Fury</b><small>Unreal Engine, team project. Combat, a shield boss, level design and designer tools.</small></a>
+              <a class="reel-item" href="portfolio/five.html" data-clip="five" data-amb="#8c1c2c"><b>FIVE</b><small>Unity, ongoing solo project with AI-assisted coding. A card roguelike about one risky call, with a public demo.</small></a>
+              <a class="reel-item" href="portfolio/verdant.html" data-clip="verdant" data-amb="#1f7a45"><b>Verdant</b><small>Unreal Engine, solo prototype. A crafting economy, and how I found its real problem.</small></a>
+              <a class="reel-item" href="portfolio/nekomancer-jam.html" data-clip="nekomancer-jam" data-amb="#7a4167"><b>NEKOMANCER</b><small>Solo entry for the 2026 Epic AI MegaJam, made in Unreal Engine 5.8.</small></a>
+              <a class="reel-item" href="portfolio/showreel.html#laser-system-test" data-clip="prototypes" data-amb="#17697a"><b>Technical Design &amp; POCs</b><small>Unreal Blueprints. Hazards, targeting and a reusable health component, with graphs.</small></a>
+            </nav>
 
-
-
-
-            <section class="design-focus" aria-labelledby="design-focus-title">
-              <header><p class="focus-label">Selected work</p><h2 id="design-focus-title">Game systems and playable results</h2></header>
-              <div class="focus-layout">
-                <nav class="focus-projects" aria-label="Featured projects">
-                  <a href="portfolio/mechanical-fury.html"><span>Mechanical Fury</span><small>Combat, enemy AI, interactions and production tools</small><span class="focus-arrow" aria-hidden="true">↗</span></a>
-                  <a href="portfolio/showreel.html"><span>Technical Design &amp; POCs</span><small>Gameplay prototypes and Blueprint implementation samples</small><span class="focus-arrow" aria-hidden="true">↗</span></a>
-                  <a class="focus-all" href="portfolio.html">View all projects <span aria-hidden="true">↗</span></a>
-                </nav>
-                <div class="focus-method">
-                  <h3>How I work</h3>
-                  <p>I define the mechanic and player behaviour it should support, build a playable version, and tune it through testing.</p>
-                  <p>I expose useful settings so designers can adjust the result without rebuilding the logic.</p>
-                  <p class="focus-support">Supporting skills: level design, technical art and VFX.</p>
-                </div>
-              </div>
-            </section>
-
-            <!-- Industry endorsement -->
-            <section class="endorse-section">
-              <div class="endorse-card">
-                <a class="endorse-video" href="https://www.youtube.com/watch?v=vzlB8JqXEDc" target="_blank"
+            <section class="home-section home-split reveal" aria-labelledby="endorse-title">
+              <a class="endorse-video" href="https://www.youtube.com/watch?v=vzlB8JqXEDc" target="_blank"
                   rel="noopener" aria-label="Watch Vaibhav Chavan's feedback on YouTube">
                   <img src="https://i.ytimg.com/vi/vzlB8JqXEDc/hqdefault.jpg" alt="Vaibhav Chavan feedback"
                     loading="lazy" />
@@ -239,142 +215,33 @@
                     <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M8 5v14l11-7z" /></svg>
                   </span>
                 </a>
-                <div class="endorse-meta">
-                  <div class="chips green-chips"><div class="medium-xs">Industry Feedback</div></div>
-                  <h2 class="h2 endorse-title">A game director reviewed my portfolio</h2>
-                  <p class="medium-s color-white-opacity-50"><strong>Vaibhav Chavan</strong>, Founder and Game Director
-                    at Underdogs India, reviewed my portfolio and design work. Here's what he had to say.</p>
-                </div>
+              <div>
+                <h2 id="endorse-title">A game director reviewed my portfolio</h2>
+                <p><strong>Vaibhav Chavan</strong>, Founder and Game Director at Underdogs India, reviewed my portfolio and design work. Here's what he had to say.</p>
               </div>
             </section>
 
-            <section class="quick-links-section">
-              <div class="quick-links-row">
-                <a class="quick-link-block yellow-link-block " href="about.html"
-                  style="background-color:rgba(255,196,39,0.1)">
-                  <div class="chips yellow-chips">
-                    <div class="medium-xs">About</div>
-                  </div>
-                  <h2 class="h2 quick-link-block-heading">The Story Behind My Work</h2>
-                  <div class="quick-link-block-icon-wrapper yellow-icon-wrapper">
-                    <img alt="" class="quick-link-block-icon" loading="lazy" src="./assets/icons/about-icon.svg" />
-                  </div>
-                  <div class="quick-link-border yellow-border"></div>
-                  <div class="quick-link-block-glow-wrapper">
-                    <div class="quick-link-block-glow yellow-glow" style="background-color:rgba(255,196,39,0.2)"></div>
-                  </div>
-                </a>
-                <a class="quick-link-block purple-link-block " href="portfolio.html"
-                  style="background-color:rgba(230, 57, 70, 0.1)">
-                  <div class="chips purple-chips">
-                    <div class="medium-xs">Portfolio</div>
-                  </div>
-                  <h2 class="h2 quick-link-block-heading">Selected Work</h2>
-                  <div class="quick-link-block-icon-wrapper purple-icon-wrapper">
-                    <img alt="" class="quick-link-block-icon" loading="lazy" src="./assets/icons/portfolio-icon.svg" />
-                  </div>
-                  <div class="quick-link-border purple-border"></div>
-                  <div class="quick-link-block-glow-wrapper">
-                    <div class="quick-link-block-glow purple-glow" style="background-color:rgba(230, 57, 70, 0.2)">
-                    </div>
-                  </div>
-                </a>
+            <section class="home-section home-split reveal" aria-labelledby="work-title">
+              <div>
+                <h2 id="work-title">How I work</h2>
+                <p>I define the mechanic and player behaviour it should support, build a playable version, and tune it through testing.</p>
+                <p>I expose useful settings so designers can adjust the result without rebuilding the logic.</p>
+                <p class="soft">Supporting skills: level design, technical art and VFX.</p>
               </div>
-              <div class="quick-links-row">
-                <a class="quick-link-block green-link-block " href="services.html"
-                  style="background-color:rgba(46,241,113,0.1)">
-                  <div class="chips green-chips">
-                    <div class="medium-xs">Skills</div>
-                  </div>
-                  <h2 class="h2 quick-link-block-heading">What I Bring to the Team</h2>
-                  <div class="quick-link-block-icon-wrapper green-icon-wrapper">
-                    <img alt="" class="quick-link-block-icon" loading="lazy" src="./assets/icons/services-icon.svg" />
-                  </div>
-                  <div class="quick-link-border green-border"></div>
-                  <div class="quick-link-block-glow-wrapper">
-                    <div class="quick-link-block-glow green-glow" style="background-color:rgba(46,241,113,0.2)"></div>
-                  </div>
-                </a>
-                <a class="quick-link-block blue-link-block " href="contact.html"
-                  style="background-color:rgba(32,215,255,0.1)">
-                  <div class="chips blue-chips">
-                    <div class="medium-xs">Contact</div>
-                  </div>
-                  <h2 class="h2 quick-link-block-heading">Let's Talk</h2>
-                  <div class="quick-link-block-icon-wrapper blue-icon-wrapper">
-                    <img alt="" class="quick-link-block-icon" loading="lazy" src="./assets/icons/contact-icon.svg" />
-                  </div>
-                  <div class="quick-link-border blue-border"></div>
-                  <div class="quick-link-block-glow-wrapper">
-                    <div class="quick-link-block-glow blue-glow" style="background-color:rgba(32,215,255,0.2)"></div>
-                  </div>
-                </a>
-              </div>
+              <a class="cover-fan" href="portfolio.html">
+                <span class="fan"><img src="./assets/portfolio-images/thiruvizha-portrait.webp" alt="" loading="lazy" /><img src="./assets/portfolio-images/ragball-portrait.webp" alt="" loading="lazy" /><img src="./assets/portfolio-images/nekomancer-jam-portrait.webp" alt="" loading="lazy" /></span>
+                <span>View all projects</span>
+              </a>
             </section>
 
-            <!-- Featured Recent Project Section - macOS Style -->
-            <section class="featured-recent-section">
-              <div class="featured-header">
-                <h2 class="featured-title">Featured Project</h2>
-                <p class="featured-subtitle">Game design &amp; technical implementation</p>
+            <section class="home-close reveal" aria-labelledby="close-title">
+              <div>
+                <h2 id="close-title">Ready for my next quest</h2>
+                <p>If your team needs someone who builds fun, player-focused experiences, I'd love to talk.</p>
               </div>
-
-              <div class="featured-single">
-                <a href="portfolio/mechanical-fury.html" class="featured-card-single">
-                  <div class="featured-card-inner">
-                    <div class="featured-image-single">
-                      <picture>
-                        <source srcset="./assets/portfolio-images/mechanical-fury.webp" type="image/webp">
-                        <img src="./assets/portfolio-images/mechanical-fury.png" alt="Mechanical Fury" loading="lazy"
-                          decoding="async" width="1200" height="675"
-                          style="object-fit: cover; background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);" />
-                      </picture>
-                      <div class="featured-overlay"></div>
-                    </div>
-                    <div class="featured-content-single">
-                      <div class="featured-tags">
-                        <span class="featured-tag">Game &amp; Technical Design</span>
-                        <span class="featured-tag">Unreal Engine 5</span>
-                        <span class="featured-tag">Movement Shooter</span>
-                      </div>
-                      <h3 class="featured-project-title-single">Mechanical Fury</h3>
-                      <p class="featured-description-single">My work on this movement shooter includes combat and enemy AI, arena and boss encounters, Blueprint interactions, and procedural tools. The case study shows playable results alongside my level-design process.</p>
-                      <div class="featured-stats-single">
-                        <div class="featured-stat">
-                          <span class="stat-value">20+</span>
-                          <span class="stat-label">Encounters</span>
-                        </div>
-                        <div class="featured-stat">
-                          <span class="stat-value">12</span>
-                          <span class="stat-label">Arenas</span>
-                        </div>
-                        <div class="featured-stat">
-                          <span class="stat-value">Tools</span>
-                          <span class="stat-label">Designer controls</span>
-                        </div>
-                      </div>
-                      <div class="featured-cta">
-                        <span>View project and contributions</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                          <path d="M7 13L13 7M13 7H7M13 7V13" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-                </a>
-              </div>
-
-              <div class="featured-footer">
-                <a href="portfolio.html" class="featured-view-all">
-                  <span>View All Projects</span>
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                      stroke-linejoin="round" />
-                  </svg>
-                </a>
-              </div>
+              <a href="contact.html" class="hero-btn hero-btn-primary">Get in touch</a>
             </section>
+
 
           </div>
         </div>
@@ -384,6 +251,7 @@
   <script src="./assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>
   <script src="./assets/js/animation.js" type="text/javascript"></script>
   <script src="./assets/js/frontend.js" type="text/javascript"></script>
+  <script src="./assets/js/refresh.js"></script>
 </body>
 
 </html>

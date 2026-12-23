@@ -6,15 +6,15 @@
   <meta charset="UTF-8" />
   <title>Santhosh Ratnam | Portfolio</title>
   <meta
-    content="Explore a selection of my top digital projects, where creativity and innovation blend to create something special. Each project reflects my dedication to impactful solutions."
+    content="Game, systems and technical design by Santhosh Ratnam: Unreal Engine and Unity projects with gameplay clips, design reasoning and implementation notes."
     name="description" />
   <meta content="Santhosh Ratnam | Portfolio" property="og:title" />
   <meta
-    content="Explore a selection of my top digital projects, where creativity and innovation blend to create something special. Each project reflects my dedication to impactful solutions."
+    content="Game, systems and technical design by Santhosh Ratnam: Unreal Engine and Unity projects with gameplay clips, design reasoning and implementation notes."
     property="og:description" />
   <meta content="Santhosh Ratnam | Portfolio" property="twitter:title" />
   <meta
-    content="Explore a selection of my top digital projects, where creativity and innovation blend to create something special. Each project reflects my dedication to impactful solutions."
+    content="Game, systems and technical design by Santhosh Ratnam: Unreal Engine and Unity projects with gameplay clips, design reasoning and implementation notes."
     property="twitter:description" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio.html" />
@@ -136,6 +136,41 @@
         "name": "Technical Design & POCs",
         "description": "Unreal Blueprint interactions, enemy behavior and procedural tools, with a breakdown of contributions",
         "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/showreel.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "position": 12,
+        "name": "FIVE",
+        "description": "Ongoing solo card roguelike in Unity",
+        "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/five.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "position": 13,
+        "name": "Verdant",
+        "description": "Crafting economy and restoration prototype in Unreal Engine 5",
+        "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/verdant.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "position": 14,
+        "name": "NEKOMANCER",
+        "description": "Solo entry for the 2026 Epic AI MegaJam, made in Unreal Engine 5.8",
+        "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/nekomancer-jam.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "position": 15,
+        "name": "ONE SHOT",
+        "description": "Daily physics game for the Reddit Games with a Hook hackathon",
+        "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/one-shot.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "position": 16,
+        "name": "Thiruvizha",
+        "description": "Work in progress: five South Indian festival games for the browser",
+        "url": "https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/thiruvizha.html"
       }
     ]
   },
@@ -146,9 +181,12 @@
 }
 </script>
 <link rel="stylesheet" href="./assets/css/work-review.css">
+<link rel="stylesheet" href="./assets/css/refresh.css">
+<link rel="stylesheet" href="./assets/css/refresh-portfolio.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
   <div class="page-wrapper portfolio-page">
     <div class="page-screen">
       <div class="screen-header">
@@ -187,7 +225,7 @@
                 <div class="medium-s menu-item-text">Portfolio</div>
               </div>
               <div class="counter">
-                <div class="medium-xs counter-text">11</div>
+                <div class="medium-xs counter-text">16</div>
                 <div class="counter-background"></div>
               </div>
             </a>
@@ -221,7 +259,7 @@
             <img src="./assets/icons/menu-icon.svg" loading="lazy" alt="Menu" class="mobile-menu-icon open-icon" />
             <img src="./assets/icons/close-icon.svg" loading="lazy" alt="Close" class="mobile-menu-icon close-icon" />
           </div>
-          <div class="page-content">
+          <div class="page-content" id="main" tabindex="-1">
             <section class="portfolio-hero">
               <div class="chips purple-chips">
                 <div class="medium-xs">Portfolio</div>
@@ -229,45 +267,42 @@
               <div class="hero-text-grid">
                 <h1 id="portfolio-heading" class="h1 max-width-400-tablet-320-mobile-280">Selected Game Design &
                   Technical Work</h1>
-                <p id="portfolio-description" class="medium-s color-white-opacity-50 max-width-296-tablet-400">A curated
-                  look at my gameplay systems, prototypes, and interactive projects. These works demonstrate my
-                  problem-solving, iteration process, and design thinking.</p>
+                <p id="portfolio-description" class="medium-s color-white-opacity-50 max-width-296-tablet-400">Playable work in Unreal Engine and Unity. Each project page shows the design question, what I did, and what changed after testing.</p>
               </div>
             </section>
 
             <section class="review-path">
-              <p class="eyebrow">Portfolio</p>
-              <h2>Selected work</h2>
-              <p>Explore gameplay recordings, design breakdowns and implementation samples.</p>
+              <h2>Short on time? Start here</h2>
               <nav class="work-links" aria-label="Recommended projects">
-                <a href="portfolio/mechanical-fury.html">Mechanical Fury — combat, levels &amp; tools</a>
-                <a href="portfolio/showreel.html#laser-system-test">Technical Design &amp; POCs — Blueprint systems</a>
-                <a href="portfolio/showreel.html">Gameplay reel</a>
+                <a href="portfolio/mechanical-fury.html#combat">Combat: the Bulldozer boss in 19 seconds</a>
+                <a href="portfolio/five.html">Systems design: FIVE, my ongoing solo game</a>
+                <a href="portfolio/verdant.html">Economy design: Verdant</a>
+                <a href="portfolio/showreel.html#laser-system-test">Technical design: Blueprint systems</a>
               </nav>
             </section>
             <!-- Portfolio Navigation Tabs -->
             <div class="portfolio-nav-wrapper">
-              <div class="portfolio-nav">
-                <div class="nav-item active" data-filter="all">All</div>
-                <div class="nav-item" data-filter="game-project">Game Projects</div>
-                <div class="nav-item" data-filter="others">Others</div>
+              <div class="portfolio-nav" role="group" aria-label="Filter projects">
+                <button type="button" class="nav-item active" aria-pressed="true" data-filter="all">All</button>
+                <button type="button" class="nav-item" aria-pressed="false" data-filter="game-project">Games</button>
+                <button type="button" class="nav-item" aria-pressed="false" data-filter="game-jam">Game jams</button>
+                <button type="button" class="nav-item" aria-pressed="false" data-filter="others">Documents</button>
               </div>
             </div>
 
             <div class="collection-list-wrapper">
               <div role="list" class="collection-list">
-                <div role="listitem" class="collection-item" data-category="game-project">
+                <div role="listitem" class="collection-item tile-lead tile-mf" data-category="game-project">
                   <a href="portfolio/mechanical-fury.html" class="portfolio-item">
-                    <picture>
-                      <source srcset="./assets/portfolio-images/mechanical-fury.webp" type="image/webp">
-                      <img src="./assets/portfolio-images/mechanical-fury.png" loading="lazy" alt="Mechanical Fury"
-                        class="portfolio-item-cover" decoding="async" width="600" height="400"
+                    <div class="tile-art has-clip" data-clip="mechanical-fury">
+                      <img src="./assets/previews/mechanical-fury.webp" loading="lazy" alt="Mechanical Fury"
+                        class="portfolio-item-cover" decoding="async" width="960" height="540"
                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                         style="object-fit: cover;" />
-                    </picture>
                     <div
                       style="display: none; width: 100%; height: 100%; background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%); align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 1.2em;">
                       Mechanical Fury
+                    </div>
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Mechanical Fury</div>
@@ -277,12 +312,26 @@
                   <div style="background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);" class="portfolio-item-bg">
                   </div>
                 </div>
-                <div role="listitem" class="collection-item" data-category="game-project">
-                  <a href="portfolio/showreel.html#laser-system-test" class="portfolio-item" aria-label="Technical Design &amp; POCs: gameplay systems and Blueprint prototypes">
-                    <div class="portfolio-item-cover technical-prototype-cover">
+                <div role="listitem" class="collection-item tile-lead tile-five" data-category="game-project">
+                  <a href="portfolio/five.html" class="portfolio-item">
+                    <div class="tile-art has-clip" data-clip="five">
+                      <img src="./assets/portfolio-images/five-portrait.webp" loading="lazy" alt="FIVE cover: a masked host in a wide hat holds out a parcel tied with red ribbon" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
+                    </div>
+                    <div class="portfolio-item-info">
+                      <div class="medium-s">FIVE<span class="card-status">In development</span></div>
+                      <div class="medium-xs color-white-opacity-50">Solo game · Systems design</div>
+                    </div>
+                  </a>
+                </div>
+                <div role="listitem" class="collection-item tile-lead tile-tech" data-category="game-project">
+                  <a href="portfolio/showreel.html#laser-system-test" class="portfolio-item">
+                    <div class="tile-art has-clip" data-clip="prototypes">
+                      <div class="portfolio-item-cover technical-prototype-cover">
+                      <img class="tech-shot" src="./assets/previews/prototypes.webp" alt="" loading="lazy" decoding="async" width="960" height="540" />
                       <div class="prototype-cover-heading"><span>Unreal Engine · Blueprints</span><strong>Technical design<br>&amp; prototypes</strong></div>
                       <div class="prototype-cover-graph"><img src="./assets/laser-system-test/damage-handling.png" loading="lazy" decoding="async" alt="Blueprint damage-handling prototype with health checks and an invulnerability timer" width="1919" height="1006" /></div>
                       <div class="prototype-cover-caption">Health &amp; damage systems<br>Hazards &amp; targeting</div>
+                    </div>
                     </div>
                     <div class="portfolio-item-info">
                       <div class="medium-s">Technical Design &amp; POCs</div>
@@ -292,8 +341,43 @@
                   <div style="background: linear-gradient(135deg, #e63946 0%, #8b1e2b 100%);" class="portfolio-item-bg">
                   </div>
                 </div>
+                <div role="listitem" class="collection-item tile-lead" data-category="game-project">
+                  <a href="portfolio/verdant.html" class="portfolio-item">
+                    <div class="tile-art has-clip" data-clip="verdant">
+                      <img src="./assets/previews/verdant.webp" loading="lazy" alt="Verdant" class="portfolio-item-cover" width="960" height="540">
+                    </div>
+                    <div class="portfolio-item-info"><div class="medium-s">Verdant</div><div class="medium-xs color-white-opacity-50">Systems &amp; Economy Design</div></div></a>
+                </div>
+                <div role="listitem" class="collection-item tile-lead" data-category="game-project game-jam">
+                  <a href="portfolio/nekomancer-jam.html" class="portfolio-item">
+                    <div class="tile-art has-clip" data-clip="nekomancer-jam">
+                      <img src="./assets/previews/nekomancer-jam.webp" loading="lazy" alt="NEKOMANCER: the scene freezes into a storybook page where the player places a bridge" class="portfolio-item-cover" decoding="async" width="960" height="540" />
+                    </div>
+                    <div class="portfolio-item-info">
+                      <div class="medium-s">NEKOMANCER</div>
+                      <div class="medium-xs color-white-opacity-50">Epic AI MegaJam 2026</div>
+                    </div>
+                  </a>
+                </div>
+                <div role="listitem" class="collection-item tile-lead" data-category="game-project">
+                  <a href="portfolio/thiruvizha.html" class="portfolio-item">
+                    <div class="tile-art has-clip" data-clip="thiruvizha">
+                      <img src="./assets/previews/thiruvizha.webp" loading="lazy" alt="Thiruvizha: a pixel art kabaddi match in front of a festival crowd" class="portfolio-item-cover" decoding="async" width="960" height="540" />
+                    </div>
+                    <div class="portfolio-item-info">
+                      <div class="medium-s">Thiruvizha<span class="card-status">In progress</span></div>
+                      <div class="medium-xs color-white-opacity-50">Browser festival games</div>
+                    </div>
+                  </a>
+                </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
-                  <a href="portfolio/verdant.html" class="portfolio-item"><img src="./assets/portfolio-images/verdant-portrait.webp" loading="lazy" alt="Verdant" class="portfolio-item-cover" width="1000" height="1200"><div class="portfolio-item-info"><div class="medium-s">Verdant</div><div class="medium-xs color-white-opacity-50">Systems &amp; Economy Design</div></div></a>
+                  <a href="portfolio/one-shot.html" class="portfolio-item">
+                    <img src="./assets/portfolio-images/one-shot-portrait.webp" loading="lazy" alt="ONE SHOT: a hand-drawn level with a ball, pegs and a goal ring" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
+                    <div class="portfolio-item-info">
+                      <div class="medium-s">ONE SHOT</div>
+                      <div class="medium-xs color-white-opacity-50">Reddit hackathon 2026</div>
+                    </div>
+                  </a>
                 </div>
                 <div role="listitem" class="collection-item" data-category="game-project">
                   <a href="portfolio/frenemies.html" class="portfolio-item">
@@ -315,7 +399,7 @@
                   </a>
                   <div style="background-color:#f59e0b" class="portfolio-item-bg"></div>
                 </div>
-                <div role="listitem" class="collection-item " data-category="game-project">
+                <div role="listitem" class="collection-item " data-category="game-project game-jam">
                   <a href="portfolio/ragball.html" class="portfolio-item ">
                     <img src="./assets/portfolio-images/ragball-portrait.webp" loading="lazy" alt="Ragball" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
                     <div class="portfolio-item-info">
@@ -325,7 +409,7 @@
                   </a>
                   <div style="background-color:#10b981" class="portfolio-item-bg"></div>
                 </div>
-                <div role="listitem" class="collection-item " data-category="game-project">
+                <div role="listitem" class="collection-item tile-lastgame " data-category="game-project">
                   <a href="portfolio/fresh-color-horror.html" class="portfolio-item ">
                     <img src="./assets/portfolio-images/fleshcolorhorror-portrait.webp" loading="lazy" alt="Flesh Colour Horror" class="portfolio-item-cover" decoding="async" width="1000" height="1200" />
                     <div class="portfolio-item-info">
@@ -417,10 +501,10 @@
       </div>
     </div>
   </div>
-  </div>
   <script src="./assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>
   <script src="./assets/js/animation.js" type="text/javascript"></script>
   <script src="./assets/js/frontend.js" type="text/javascript"></script>
+  <script src="./assets/js/refresh.js"></script>
 
   <!-- Portfolio Filter Script -->
   <script>
@@ -431,22 +515,23 @@
       // Function to apply filter
       function applyFilter(filterValue) {
         // Remove active class from all nav items
-        navItems.forEach(n => n.classList.remove('active'));
+        navItems.forEach(n => { n.classList.remove('active'); n.setAttribute('aria-pressed', 'false'); });
 
         // Add active class to the matching nav item
         navItems.forEach(item => {
           if (item.getAttribute('data-filter') === filterValue) {
             item.classList.add('active');
+            item.setAttribute('aria-pressed', 'true');
           }
         });
 
         // Filter portfolio items
         portfolioItems.forEach(portfolioItem => {
-          const category = portfolioItem.getAttribute('data-category');
+          const categories = portfolioItem.getAttribute('data-category').split(' ');
 
           if (filterValue === 'all') {
             portfolioItem.style.display = 'block';
-          } else if (category === filterValue) {
+          } else if (categories.includes(filterValue)) {
             portfolioItem.style.display = 'block';
           } else {
             portfolioItem.style.display = 'none';

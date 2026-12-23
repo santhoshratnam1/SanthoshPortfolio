@@ -82,3 +82,55 @@
   .role-toggle-btn{padding:10px 16px !important;}
   .project-modal-content .project-modal-section-title{font-size:1.35rem;}
 }
+
+/* Project pages built on .case-study: a design question first, then the evidence. */
+.project-facts {display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:.875rem;line-height:1.6;color:#ffffffbf;}
+.cms-item-hero .hero-cta {margin-top:24px;}
+.case-study a.hero-btn,.cms-item-hero a.hero-btn {text-decoration:none;}
+.design-question {text-align:center;padding:28px 24px;border:1px solid var(--accent,#ffffff40);border-radius:16px;background:#ffffff0a;}
+.case-study .design-question h2 {margin:4px 0 8px;font-size:clamp(1.5rem,3.2vw,2.1rem);}
+.case-study .design-question p {margin:0 auto;max-width:62ch;text-wrap:balance;}
+.case-study .design-question .eyebrow {color:var(--accent,#ffffffa6);margin-bottom:6px;}
+.case-study section > p,.case-study .contribution-layout > div > p {max-width:75ch;}
+.loop-steps {margin:0;padding:0;list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;}
+.loop-steps li {counter-increment:step;padding:16px 18px;border:1px solid #ffffff1f;border-radius:12px;background:#ffffff0a;font-family:'Hanken Grotesk',system-ui,sans-serif;line-height:1.65;color:#ffffffd9;}
+.loop-steps strong {display:block;color:#fff;}
+.loop-steps strong::before {content:counter(step) "  ";color:var(--accent,#fff);white-space:pre;}
+.table-scroll {overflow-x:auto;margin:20px 0;}
+.table-scroll:focus-visible {outline:2px solid #fff;outline-offset:4px;}
+.case-study table {width:100%;border-collapse:collapse;font-family:'Hanken Grotesk',system-ui,sans-serif;color:#ffffffd9;font-variant-numeric:tabular-nums;}
+.case-study caption {text-align:left;font-size:.875rem;color:#ffffffa6;padding-bottom:8px;}
+.case-study th,.case-study td {padding:10px 14px;border-bottom:1px solid #ffffff1f;text-align:right;}
+.case-study th:first-child {text-align:left;}
+.case-study thead th {color:#fff;border-bottom-color:var(--accent,#ffffff40);}
+.case-study tbody th {font-weight:500;}
+.case-study .tool-list + figure {margin-top:20px;}
+
+/* Skills page: each skill points at the work that shows it. */
+.evidence-grid {display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;}
+.evidence-grid h3 {font-size:1.125rem;color:#fff;margin:12px 0 4px;}
+.evidence-list {list-style:none;margin:0;padding:0;}
+.evidence-list li {border-top:1px solid #ffffff1f;padding:14px 0;font-family:'Hanken Grotesk',system-ui,sans-serif;line-height:1.65;color:#ffffffd9;}
+.evidence-list strong {display:block;color:#fff;font-weight:600;}
+.evidence-list a {color:#fff;text-decoration:underline;text-underline-offset:4px;}
+.evidence-list a:focus-visible {outline:2px solid #fff;outline-offset:4px;}
+@media(max-width:720px){.evidence-grid{grid-template-columns:1fr}}
+
+/* Filters are buttons, so they work from the keyboard. */
+.portfolio-nav button.nav-item {border:0;margin:0;appearance:none;-webkit-appearance:none;line-height:1.4;}
+.portfolio-nav button.nav-item:focus-visible {outline:2px solid #fff;outline-offset:2px;}
+.card-status {display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid #ffffff40;border-radius:999px;font-size:.6875rem;line-height:1.6;color:#ffffffcc;vertical-align:1px;}
+.cms-item-hero .hero-cta {justify-content:flex-start;}
+.page-content > .case-study,.page-content > .project-modal-content {margin:0 auto;width:100%;box-sizing:border-box;}
+.case-study section > p + p,.contribution-layout p + p {margin-top:12px;}
+.case-study p + .case-gallery,.case-study p + video {margin-top:20px;}
+.cms-item-hero .hero-btn {justify-content:center;}
+
+/* Optional spoiler: closed until the reader opens it. */
+.case-study .spoiler {margin-top:16px;border:1px dashed var(--accent,#ffffff59);border-radius:12px;padding:0 18px;}
+.case-study .spoiler summary {color:#fff;font-family:'Hanken Grotesk',system-ui,sans-serif;}
+.case-study .spoiler[open] {padding-bottom:16px;}
+.case-study .spoiler summary:focus-visible {outline-offset:-6px;border-radius:12px;margin:0 -18px;padding:16px 18px;}
+
+/* Small coloured labels in page headers: same hue, light enough to read (4.5:1). */
+.cms-item-hero .chips .medium-xs,.portfolio-hero .chips .medium-xs {color:color-mix(in srgb,currentColor 60%,white);}

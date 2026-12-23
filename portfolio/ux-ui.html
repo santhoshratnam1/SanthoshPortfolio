@@ -51,9 +51,12 @@
         }
     </style>
 <link rel="stylesheet" href="../assets/css/work-review.css">
+<link rel="stylesheet" href="../assets/css/refresh.css">
+<link rel="stylesheet" href="../assets/css/refresh-docs.css">
 </head>
 
-<body>
+<body class="doc-page doc-ux-ui">
+<a class="skip-link" href="#main">Skip to content</a>
     <div class="page-wrapper cms-item-page" style="background: linear-gradient(135deg, #007AFF 0%, #5856D6 100%);">
         <div class="page-screen">
             <div class="screen-header">
@@ -90,7 +93,7 @@
                                 <div class="medium-s menu-item-text">Portfolio</div>
                             </div>
                             <div class="counter">
-                                <div class="medium-xs counter-text">11</div>
+                                <div class="medium-xs counter-text">16</div>
                                 <div class="counter-background"></div>
                             </div>
                         </a>
@@ -126,9 +129,10 @@
                         <img src="../assets/icons/close-icon.svg" loading="lazy" alt="Close"
                             class="mobile-menu-icon close-icon" />
                     </div>
-                    <div class="page-content">
+                    <div class="page-content" id="main" tabindex="-1">
                         <section class="cms-item-hero"
                             style="background: linear-gradient(135deg, rgba(0, 122, 255, 0.1) 0%, rgba(88, 86, 214, 0.1) 100%);">
+<div class="hero-art" style="--art:85% 40%"><img src="../assets/portfolio-images/ui_ux.webp" alt="" decoding="async"></div>
                             <a href="../portfolio.html?filter=others" class="secondary-button">
                                 <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                     class="secondary-button-icon" style="transform: rotate(-90deg);" />
@@ -137,56 +141,45 @@
                             <div class="cms-item-content-wrapper">
                                 <div class="cms-item-content">
                                     <div class="chips-wrapper">
-                                        <div class="chips"
-                                            style="border-color: rgba(0, 122, 255, 0.3); background-color: rgba(0, 122, 255, 0.1); color: #007AFF;">
+                                        <div class="chips">
                                             <div class="medium-xs">Figma</div>
                                         </div>
-                                        <div class="chips"
-                                            style="border-color: rgba(0, 122, 255, 0.3); background-color: rgba(0, 122, 255, 0.1); color: #007AFF;">
+                                        <div class="chips">
                                             <div class="medium-xs">Adobe XD</div>
                                         </div>
                                     </div>
                                     <div class="cms-item-name-and-description">
                                         <h1 class="h1">UX/UI Design Project</h1>
-                                        <p class="medium-s color-white-opacity-50" style="color: #007AFF;">UX/UI Doc</p>
-                                        <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 15px;">
-                                            <span
-                                                style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Role:</strong>
+                                        <p class="medium-s color-white-opacity-50">UX/UI Doc</p>
+                                        <div class="doc-facts">
+                                            <span><strong>Role:</strong>
                                                 UI/UX Designer</span>
-                                            <span
-                                                style="color: rgba(255, 255, 255, 0.7); font-size: 14px;"><strong>Tools:</strong>
+                                            <span><strong>Tools:</strong>
                                                 Figma, Adobe XD</span>
                                         </div>
                                     </div>
-                                </div>
                                 <div class="cms-page-button-wrapper">
                                     <a href="https://drive.google.com/file/d/1NgQCma4x8wtg-5ZPcrEXWMZkqBpnvRBD/view?usp=sharing"
-                                        target="_blank" class="primary-button"
-                                        style="background: rgba(0, 122, 255, 0.85); color: #fff; border: 1px solid rgba(0, 122, 255, 0.3); border-radius: 7px; box-shadow: 0 1px 3px rgba(0, 122, 255, 0.3), 0 2px 8px rgba(0, 122, 255, 0.2); font-weight: 500; font-size: 13px; padding: 6px 16px;">
+                                        target="_blank" class="primary-button doc-download">
                                         <div class="medium-s">Download</div>
                                         <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
-                                            class="primary-button-icon"
-                                            style="opacity: 1; filter: brightness(0) invert(1);" />
+                                            class="primary-button-icon" />
                                     </a>
+                                </div>
                                 </div>
                             </div>
                         </section>
 
                         <!-- PROJECT CONTENT -->
-                        <div class="project-modal-content"
-                            style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                        <div class="project-modal-content">
 
                             <!-- OVERVIEW -->
-                            <div class="project-modal-section" style="margin-top: 40px;">
-                                <h3 class="project-modal-section-title"
-                                    style="border-bottom-color: rgba(0, 122, 255, 0.3);">
-                                     <span
-                                        style="color: #ffffff;">Overview</span>
-                                </h3>
-                                <div
-                                    style="background: rgba(0, 122, 255, 0.05); padding: 30px; border-radius: 16px; border-left: 4px solid rgba(0, 122, 255, 0.6); margin-top: 20px;">
-                                    <p class="project-modal-text"
-                                        style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
+                            <div class="project-modal-section">
+                                <h2 class="project-modal-section-title">
+                                     <span>Overview</span>
+                                </h2>
+                                <div>
+                                    <p class="project-modal-text">
                                         This project showcases my approach to creating intuitive and engaging user
                                         interfaces for games. Focus on player experience, accessibility, and visual
                                         clarity guided every design decision.
@@ -195,32 +188,25 @@
                             </div>
 
                             <!-- KEY FEATURES -->
-                            <div class="project-modal-section"
-                                style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(0, 122, 255, 0.2);">
-                                <h3 class="project-modal-section-title"
-                                    style="border-bottom-color: rgba(0, 122, 255, 0.3);">
-                                     <span
-                                        style="color: #ffffff;">Key Features</span>
-                                </h3>
-                                <div style="margin-top: 20px;">
-                                    <ul style="list-style: none; padding: 0; margin: 0;">
-                                        <li
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; margin-bottom: 12px; padding-left: 30px; position: relative;">
+                            <div class="project-modal-section">
+                                <h2 class="project-modal-section-title">
+                                     <span>Key Features</span>
+                                </h2>
+                                <div>
+                                    <ul>
+                                        <li>
                                             
                                             Intuitive navigation system with clear visual hierarchy
                                         </li>
-                                        <li
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; margin-bottom: 12px; padding-left: 30px; position: relative;">
+                                        <li>
                                             
                                             Responsive design adapting to different screen sizes
                                         </li>
-                                        <li
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; margin-bottom: 12px; padding-left: 30px; position: relative;">
+                                        <li>
                                             
                                             Accessibility features including colorblind modes
                                         </li>
-                                        <li
-                                            style="color: rgba(255, 255, 255, 0.8); line-height: 1.8; padding-left: 30px; position: relative;">
+                                        <li>
                                             
                                             Consistent visual language across all UI elements
                                         </li>
@@ -229,17 +215,12 @@
                             </div>
 
                             <!-- FINAL THOUGHTS -->
-                            <div class="project-modal-section"
-                                style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(0, 122, 255, 0.2);">
-                                <h3 class="project-modal-section-title"
-                                    style="border-bottom-color: rgba(0, 122, 255, 0.3);">
-                                     <span
-                                        style="color: #ffffff;">Final Thoughts</span>
-                                </h3>
-                                <div
-                                    style="background: rgba(0, 122, 255, 0.05); padding: 30px; border-radius: 16px; border-left: 4px solid rgba(0, 122, 255, 0.6); margin-top: 20px;">
-                                    <p class="project-modal-text"
-                                        style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.8);">
+                            <div class="project-modal-section">
+                                <h2 class="project-modal-section-title">
+                                     <span>Final Thoughts</span>
+                                </h2>
+                                <div>
+                                    <p class="project-modal-text">
                                         This project strengthened my understanding of player-centered design and the
                                         importance of iterative testing. The experience taught me valuable lessons about
                                         balancing aesthetics with functionality.
@@ -253,8 +234,10 @@
                             <!-- Portfolio images can be added here if available -->
                         </section>
                     </div>
-                    <section class="footer">
-                    </section>
+                    <nav class="footer next-bar" aria-label="More projects">
+<a class="all-link" href="../portfolio.html">All projects</a>
+<a class="next-link" href="overlord.html"><img src="../assets/portfolio-images/overlord.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>OverLord<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</nav>
                 </div>
             </div>
         </div>

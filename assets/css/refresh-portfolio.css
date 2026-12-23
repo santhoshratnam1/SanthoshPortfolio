@@ -1,0 +1,91 @@
+/* Portfolio grid: six lead projects as large tiles, the rest as a denser shelf of covers */
+.portfolio-page .portfolio-hero {padding:20px var(--pad);}
+.portfolio-page .portfolio-hero .h1 {margin-top:0;}
+
+/* Start here: one quiet row */
+.portfolio-page .page-content > .review-path {margin:14px var(--pad) 0;padding:0;background:none;border:0;border-radius:0;}
+.portfolio-page .review-path h2 {font-size:1rem;letter-spacing:0;margin:0 0 2px;}
+.portfolio-page .review-path .work-links {margin:0;gap:0 20px;}
+.portfolio-page .review-path .work-links a {font-size:.8125rem;padding:10px 0;color:var(--ink);text-decoration-color:rgba(255,255,255,.35);}
+.portfolio-page .review-path .work-links a:hover {color:#fff;text-decoration-color:#e63946;}
+.portfolio-page .portfolio-nav-wrapper {margin:12px 0;padding:0 var(--pad);}
+.portfolio-page .portfolio-nav .nav-item {font-size:.8125rem;}
+
+.portfolio-page .collection-list-wrapper {padding:0 var(--pad) var(--pad);container:grid/inline-size;}
+.portfolio-page .collection-list {display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-auto-flow:row dense;gap:28px 14px;}
+.portfolio-page .collection-item {grid-column:span 2;min-width:0;padding:0;transform:none;}
+.portfolio-page .collection-item.tile-lead {grid-column:span 5;}
+.portfolio-page .collection-item.tile-mf {grid-column:1/-1;}
+.portfolio-page .collection-item.tile-five {grid-row:span 2;grid-column:span 6;}
+/* The two tiles stacked beside FIVE are narrower, so its tile is near the shape of the key art
+   (the dark bands above and below it in the file are then cropped away) */
+.portfolio-page .collection-item:is(.tile-tech,.tile-tech + .tile-lead) {grid-column:span 4;}
+.portfolio-page .portfolio-item-bg {display:none;}
+.portfolio-page .portfolio-item {height:100%;gap:10px;border-radius:14px;transform:none;}
+.portfolio-page .portfolio-item:focus-visible {outline:2px solid #fff;outline-offset:4px;}
+.portfolio-page .portfolio-item-cover {border-radius:14px;}
+.portfolio-page img.portfolio-item-cover {display:block;}
+/* FIVE is a tall tile: show its 16:9 clip whole rather than a centre crop */
+.portfolio-page .tile-five .tile-art video {object-fit:contain;background:#0a0b0e;}
+
+/* The wrapper owns the shape, so still, clip and border line up */
+.portfolio-page .tile-art {aspect-ratio:16/9;border-radius:14px;background:#191d20;isolation:isolate;}
+.portfolio-page .tile-art .portfolio-item-cover {position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;}
+.portfolio-page .tile-art > div:not(.portfolio-item-cover) {position:absolute;inset:0;}
+.portfolio-page .tile-mf .tile-art {aspect-ratio:2/1;}
+.portfolio-page .tile-mf img {object-position:50% 40%;}
+.portfolio-page .tile-five .tile-art {flex:1;aspect-ratio:auto;min-height:320px;}
+
+/* Technical design tile: a gameplay frame fills it, the cover's words sit on a shade at the bottom */
+.portfolio-page .tile-tech .technical-prototype-cover {justify-content:flex-end;}
+.portfolio-page .tile-tech .tech-shot {position:absolute;top:-10%;left:0;width:125%;height:125%;max-width:none;object-fit:cover;}
+.portfolio-page .tile-tech .technical-prototype-cover::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,10,.94) 36%,rgba(7,9,10,.7) 50%,transparent 68%);}
+.portfolio-page .tile-tech .prototype-cover-graph {display:none;}
+.portfolio-page .tile-tech .prototype-cover-heading {padding:0 5% 2%;}
+.portfolio-page .tile-tech .prototype-cover-heading span {font-size:.75rem;margin:0 0 2px;color:#e4ece8;}
+.portfolio-page .tile-tech .prototype-cover-heading strong {font-size:max(1.05rem,4.5cqw);}
+.portfolio-page .tile-tech .prototype-cover-caption {position:relative;z-index:1;padding:0 5% 4%;font-size:.75rem;line-height:1.45;color:#e4ece8;}
+
+/* Name and role sit under the art */
+.portfolio-page .portfolio-item-info {flex-flow:row wrap;justify-content:space-between;align-items:baseline;align-content:flex-start;gap:2px 12px;padding:0 4px;}
+.portfolio-page .portfolio-item-info > div {font-size:.875rem;line-height:1.35;}
+.portfolio-page .portfolio-item-info > div + div {font-size:.75rem;color:var(--ink-soft);}
+.portfolio-page .tile-lead .portfolio-item-info > div:first-child {font-family:var(--display);font-weight:700;font-size:1.0625rem;letter-spacing:-.01em;}
+.portfolio-page .tile-mf .portfolio-item-info > div:first-child {font-size:1.5rem;}
+.portfolio-page .collection-item:not(.tile-mf) .portfolio-item-info {flex-direction:column;align-items:flex-start;justify-content:flex-start;}
+.portfolio-page .card-status {margin-left:10px;padding:0;border:0;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:.75rem;font-weight:500;letter-spacing:0;color:var(--ink-soft);vertical-align:baseline;}
+
+/* Game jams holds only two entries: show them as equals */
+.portfolio-page .collection-list:has(> .tile-mf[style*="none"]) > [data-category~="game-jam"] {grid-column:span 5;}
+.portfolio-page .collection-list:has(> .tile-mf[style*="none"]) > [data-category~="game-jam"] .portfolio-item > img.portfolio-item-cover {aspect-ratio:16/9;object-position:50% 35%;}
+
+@container grid (max-width:640px) {
+  .portfolio-page .collection-list {gap:24px 12px;width:100%;}
+  .portfolio-page .collection-item {grid-column:span 5;}
+  .portfolio-page .collection-item.tile-lead:is(*,.tile-five,.tile-tech,.tile-tech + .tile-lead) {grid-column:1/-1;}
+  .portfolio-page .collection-item.tile-five {grid-row:auto;}
+  .portfolio-page .tile-five .tile-art {flex:none;aspect-ratio:16/13;min-height:0;}
+  .portfolio-page .tile-mf .tile-art {aspect-ratio:16/9;}
+  .portfolio-page .portfolio-item-info {flex-direction:column;}
+  .portfolio-page .collection-list:has(> .tile-mf[style*="none"]) > [data-category~="game-jam"] {grid-column:1/-1;}
+  /* odd number of small covers in Games and Documents: the last one takes the row */
+  .portfolio-page .collection-list:has(> [data-category="others"][style*="none"]):has(> .tile-mf:not([style*="none"])) > .tile-lastgame,
+  .portfolio-page .collection-list:has(> .tile-mf[style*="none"]) > [data-category="others"]:last-child {grid-column:1/-1;}
+  .portfolio-page .collection-list:has(> [data-category="others"][style*="none"]):has(> .tile-mf:not([style*="none"])) > .tile-lastgame img {aspect-ratio:16/9;}
+  .portfolio-page .collection-list:has(> .tile-mf[style*="none"]) > [data-category="others"]:last-child img {aspect-ratio:16/9;object-position:50% 0;}
+}
+/* Header: two-line title with the intro beside it, so the first tile starts higher */
+@media (min-width:1200px) {
+  .portfolio-page .portfolio-hero .hero-text-grid {grid-template-columns:auto minmax(0,1fr);align-items:end;column-gap:32px;}
+  .portfolio-page .portfolio-hero .hero-text-grid .h1 {max-width:11.6em;font-size:clamp(2.4rem,3.4vw,3rem);text-wrap:balance;}
+  .portfolio-page .portfolio-hero .hero-text-grid .medium-s {align-self:end;max-width:42ch;}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .portfolio-page .portfolio-item-cover {transition:transform .5s var(--ease);}
+}
+/* Smaller desktop windows: tighten so the four links stay on one line */
+@media (min-width:1200px) and (max-width:1399px) {
+  .portfolio-page .page-content > .review-path {margin-inline:24px;}
+  .portfolio-page .review-path .work-links {gap:0 14px;}
+  .portfolio-page .review-path .work-links a {font-size:.75rem;}
+}

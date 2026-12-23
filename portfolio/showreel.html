@@ -80,9 +80,12 @@
 }
 </script>
 <link rel="stylesheet" href="../assets/css/work-review.css">
+<link rel="stylesheet" href="../assets/css/refresh.css">
+<link rel="stylesheet" href="../assets/css/refresh-cases.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
     <div class="page-wrapper cms-item-page" style="background: linear-gradient(135deg, #e63946 0%, #8b1e2b 100%);">
         <div class="page-screen">
             <div class="screen-header">
@@ -119,7 +122,7 @@
                                 <div class="medium-s menu-item-text">Portfolio</div>
                             </div>
                             <div class="counter">
-                                <div class="medium-xs counter-text">11</div>
+                                <div class="medium-xs counter-text">16</div>
                                 <div class="counter-background"></div>
                             </div>
                         </a>
@@ -155,9 +158,10 @@
                         <img src="../assets/icons/close-icon.svg" loading="lazy" alt="Close"
                             class="mobile-menu-icon close-icon" />
                     </div>
-                    <div class="page-content">
+                    <div class="page-content" id="main" tabindex="-1">
                         <section class="cms-item-hero"
                             style="background: linear-gradient(135deg, rgba(230, 57, 70, 0.12) 0%, rgba(139, 30, 43, 0.10) 100%);">
+<div class="hero-art" style="--art:50% 50%"><img src="../assets/previews/prototypes.webp" alt="" decoding="async"></div>
                             <a href="../portfolio.html" class="secondary-button">
                                 <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                     class="secondary-button-icon" style="transform: rotate(-90deg);" />
@@ -188,7 +192,7 @@
                             </div>
                         </section>
 
-                        <div class="project-modal-content reel-content" style="padding: 40px 48px; max-width: 1200px; margin: 0 auto;">
+                        <div class="project-modal-content reel-content case-study">
                             <nav class="work-links" aria-label="Showreel sections">
                                 <a href="#mechanical-fury-showcase">Mechanical Fury gameplay</a>
                                 <a href="mechanical-fury.html">Full Mechanical Fury case study</a>
@@ -197,28 +201,23 @@
                                 <a href="../contact.html">Contact</a>
                             </nav>
                             <div class="project-modal-section">
-                                <div style="position: relative; margin-bottom: 30px;">
-                                    <div class="project-modal-media showreel-media"
-                                        style="border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); border: 1px solid rgba(230, 57, 70, 0.3);">
+                                <div>
+                                    <div class="project-modal-media showreel-media cr-reel-frame">
                                         <iframe class="project-modal-video"
                                             src="https://www.youtube-nocookie.com/embed/yg3L5Djh7TY?rel=0"
                                             title="Technical and Systems Design Reel: Santhosh Ratnam"
                                             loading="lazy"
                                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                            allowfullscreen
-                                            style="border-radius: 20px; border: none; width: 100%; aspect-ratio: 16 / 9; height: auto; display: block;"></iframe>
+                                            allowfullscreen></iframe>
                                     </div>
-                                    <p class="project-modal-media-caption"
-                                        style="text-align: center; margin-top: 15px; font-size: 1em; color: rgba(255, 255, 255, 0.7); font-style: italic;">
+                                    <p class="project-modal-media-caption media-note">
                                         4:15 of gameplay and editor demonstrations. The breakdown below separates my implementation work from team contributions.</p>
                                 </div>
                             </div>
 
                             <div class="project-modal-section">
-                                <div
-                                    style="background: rgba(230, 57, 70, 0.06); padding: 25px; border-radius: 16px; border-left: 3px solid rgba(230, 57, 70, 0.6);">
-                                    <p class="project-modal-text"
-                                        style="font-size: 1.05em; line-height: 1.8; margin: 0; color: rgba(255, 255, 255, 0.85);">
+                                <div class="cr-intro">
+                                    <p class="project-modal-text">
                                         I build the logic behind interactions and tools, then test the result in play.
                                         For a quick look at my Unreal work, start with the
                                         <a class="reel-jump" href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=32s" target="_blank" rel="noopener">territorial spider</a>,
@@ -239,12 +238,9 @@
                                 <p><strong>Confidentiality:</strong> Blueprint graphs and visual-scripting screenshots are not shared due to NDA. The footage demonstrates the resulting gameplay rather than the underlying implementation.</p>
 
                                 <h3>Combat, enemy AI, arena and boss</h3>
-                                <p>I designed and implemented the combat gameplay, enemy AI, arena, and boss encounter shown here. The arena combines ramps, raised platforms, open floor space, and obstacles with ground and airborne enemies. The recording follows the player through the fight and into the boss encounter, showing how the combat systems and level layout work together.</p>
-                                <video controls playsinline preload="metadata" aria-label="Mechanical Fury arena combat and boss development footage, without audio">
-                                    <source src="../assets/mechanical-fury-showcase/combat-and-boss.mp4" type="video/mp4">
-                                    <a href="../assets/mechanical-fury-showcase/combat-and-boss.mp4">Download the combat demonstration</a>.
-                                </video>
-                                <p class="reel-role">3:38 · Recording 3 · Arena combat and enemy behavior, followed by the boss encounter in the latter part of the clip.</p>
+                                <p>I designed and implemented the combat gameplay, enemy AI, arena, and boss encounter shown here. The arena combines ramps, raised platforms, open floor space, and obstacles with ground and airborne enemies. The clip shows part of the boss encounter.</p>
+                                <video controls playsinline preload="metadata" poster="../assets/mechanical-fury-showcase/boss-highlight.jpg" aria-label="Mechanical Fury boss highlight in five labelled steps, without audio"><source src="../assets/mechanical-fury-showcase/boss-highlight.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4">Download the highlight</a></video>
+                                <p class="reel-role">19-second labelled highlight, cropped to the game view. No audio. <a href="mechanical-fury.html#combat">More about this fight.</a></p>
 
                                 <h3>A complete level built using Blueprints</h3>
                                 <p>I built the level shown in this recording and implemented its systems using Blueprints, working with models made by the art team. My work covers the level setup and gameplay interactions. The walkthrough moves through illuminated corridors into an interactive chamber, where use prompts and a dialogue sequence connect the space to the player experience.</p>
@@ -366,18 +362,21 @@
 
                             <div class="full-overview-btn-wrapper">
                                 <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY" target="_blank" rel="noopener"
-                                    class="full-overview-btn" style="text-decoration: none;">
+                                    class="full-overview-btn">
                                     <span>Watch on YouTube</span>
-                                    <ion-icon name="logo-youtube"></ion-icon>
+                                    <ion-icon aria-hidden="true" name="logo-youtube"></ion-icon>
                                 </a>
                             </div>
                         </div>
 
                         <section class="portfolio-images"></section>
                     </div>
+                    <nav class="footer next-bar" aria-label="More projects">
+<a class="all-link" href="../portfolio.html">All projects</a>
+<a class="next-link" href="verdant.html"><img src="../assets/portfolio-images/verdant-portrait.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>Verdant<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</nav>
                 </div>
             </div>
-            <section class="footer"></section>
         </div>
     </div>
     <script src="../assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>

@@ -318,9 +318,11 @@
 
             if (target.length) {
                 e.preventDefault();
-                jQuery('html, body').animate({
-                    scrollTop: target.offset().top - 100
-                }, 600);
+                // The page scrolls inside .page-content on desktop and in the window on phones.
+                var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                target[0].scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+                if (!target.is('a, button, input, [tabindex]')) target.attr('tabindex', '-1');
+                target[0].focus({ preventScroll: true });
             }
         });
 

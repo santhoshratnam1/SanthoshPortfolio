@@ -51,9 +51,12 @@
     }
   </style>
 <link rel="stylesheet" href="./assets/css/work-review.css">
+<link rel="stylesheet" href="./assets/css/refresh.css">
+<link rel="stylesheet" href="./assets/css/refresh-info.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
   <div class="page-wrapper services-page">
     <div class="page-screen">
       <div class="screen-header">
@@ -92,7 +95,7 @@
                 <div class="medium-s menu-item-text">Portfolio</div>
               </div>
               <div class="counter">
-                <div class="medium-xs counter-text">11</div>
+                <div class="medium-xs counter-text">16</div>
                 <div class="counter-background"></div>
               </div>
             </a>
@@ -126,12 +129,7 @@
             <img src="./assets/icons/menu-icon.svg" loading="lazy" alt="Menu" class="mobile-menu-icon open-icon" />
             <img src="./assets/icons/close-icon.svg" loading="lazy" alt="Close" class="mobile-menu-icon close-icon" />
           </div>
-          <div class="page-content">
-            <section class="review-path">
-              <p class="eyebrow">Skills in practice</p>
-              <h2>Skills and project examples</h2>
-              <nav class="work-links" aria-label="Skill demonstrations"><a href="portfolio/mechanical-fury.html#combat">Combat &amp; enemy AI</a><a href="portfolio/mechanical-fury.html#level-work">Level implementation</a><a href="portfolio/mechanical-fury.html#production-tools">Designer-facing tools</a><a href="portfolio/showreel.html#laser-system-test">Blueprint systems</a></nav>
-            </section>
+          <div class="page-content" id="main" tabindex="-1">
             <section class="services-hero">
               <div class="chips-and-hero-text">
                 <div class="chips green-chips">
@@ -163,7 +161,28 @@
                 </div>
               </div>
             </section>
-            <section class="services-content-block" aria-label="Primary and supporting disciplines"><div class="services-cards-row"><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/game-design-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Game design</h2><p class="medium-s color-white-opacity-50">I design gameplay mechanics, combat encounters and enemy behaviour. I use playable prototypes to test the rules, pacing and player feedback.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Mechanics</div></div><div class="chips green-chips"><div class="medium-xs">Combat</div></div><div class="chips green-chips"><div class="medium-xs">Enemy behaviour</div></div><div class="chips green-chips"><div class="medium-xs">Playtesting</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/visual-scripting-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Technical design</h2><p class="medium-s color-white-opacity-50">I implement gameplay in Blueprints, break systems into reusable parts, and expose controls for designers to tune. My work includes interaction logic, hazard systems and production tools.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Unreal Blueprints</div></div><div class="chips green-chips"><div class="medium-xs">Prototyping</div></div><div class="chips green-chips"><div class="medium-xs">Reusable systems</div></div><div class="chips green-chips"><div class="medium-xs">Designer tools</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article></div><div class="services-cards-row"><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/level-design-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Level design</h2><p class="medium-s color-white-opacity-50">Supporting discipline: I build and iterate playable spaces around the mechanics, including encounter layouts, traversal routes and player guidance.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Encounter layouts</div></div><div class="chips green-chips"><div class="medium-xs">Traversal</div></div><div class="chips green-chips"><div class="medium-xs">Blockouts</div></div><div class="chips green-chips"><div class="medium-xs">Player guidance</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/system-tool-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Technical art & VFX</h2><p class="medium-s color-white-opacity-50">Supporting disciplines: I create materials, shaders and effects that communicate gameplay states, interactions and combat feedback.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Materials</div></div><div class="chips green-chips"><div class="medium-xs">Shaders</div></div><div class="chips green-chips"><div class="medium-xs">Niagara & Cascade</div></div><div class="chips green-chips"><div class="medium-xs">Gameplay feedback</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article></div></section>
+            <section class="services-content-block" aria-label="Primary and supporting disciplines"><div class="services-cards-row"><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/game-design-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Game design</h2><p class="medium-s color-white-opacity-50">I design mechanics, combat, economies and the rules that connect them. I test them early in something playable and change what does not hold up.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Mechanics</div></div><div class="chips green-chips"><div class="medium-xs">Combat</div></div><div class="chips green-chips"><div class="medium-xs">Enemy behaviour</div></div><div class="chips green-chips"><div class="medium-xs">Systems &amp; economy</div></div><div class="chips green-chips"><div class="medium-xs">Playtesting</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/visual-scripting-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Technical design</h2><p class="medium-s color-white-opacity-50">I implement gameplay in Blueprints, break systems into reusable parts, and expose controls for designers to tune. My work includes interaction logic, hazard systems and production tools.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Unreal Blueprints</div></div><div class="chips green-chips"><div class="medium-xs">Prototyping</div></div><div class="chips green-chips"><div class="medium-xs">Reusable systems</div></div><div class="chips green-chips"><div class="medium-xs">Designer tools</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article></div><div class="services-cards-row"><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/level-design-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Level design</h2><p class="medium-s color-white-opacity-50">Supporting discipline: I build and iterate playable spaces around the mechanics, including encounter layouts, traversal routes and player guidance.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Encounter layouts</div></div><div class="chips green-chips"><div class="medium-xs">Traversal</div></div><div class="chips green-chips"><div class="medium-xs">Blockouts</div></div><div class="chips green-chips"><div class="medium-xs">Player guidance</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article><article class="service-card"><div class="service-card-info"><div class="service-card-icon-wrapper"><img src="./assets/icons/system-tool-icon.svg" loading="lazy" alt="" class="service-card-icon"></div><div class="service-card-text"><h2 class="h2">Technical art & VFX</h2><p class="medium-s color-white-opacity-50">Supporting disciplines: I create materials, shaders and effects that communicate gameplay states, interactions and combat feedback.</p></div></div><div class="service-card-chips"><div class="chips green-chips"><div class="medium-xs">Materials</div></div><div class="chips green-chips"><div class="medium-xs">Shaders</div></div><div class="chips green-chips"><div class="medium-xs">Niagara & Cascade</div></div><div class="chips green-chips"><div class="medium-xs">Gameplay feedback</div></div></div><div class="service-card-border"></div><div class="service-card-glow-wrapper"><div class="service-card-glow"></div></div></article></div></section>
+            <section class="review-path" aria-labelledby="evidence-title">
+              <h2 id="evidence-title">Where you can see it</h2>
+              <div class="evidence-grid">
+                <div><h3>Game design</h3>
+                  <ul class="evidence-list">
+                    <li><strong>Combat and bosses</strong>A shield boss that has to be hit from behind. <a href="portfolio/mechanical-fury.html#combat">Mechanical Fury</a></li>
+                    <li><strong>Rules and risk</strong>One call, Show, that every other rule in the game feeds. <a href="portfolio/five.html">FIVE</a></li>
+                    <li><strong>Economy and progression</strong>Found that waiting, not cost, was slowing the late game, and fixed it without changing a price. <a href="portfolio/verdant.html">Verdant</a></li>
+                    <li><strong>Balancing</strong>Used simulated runs to cut hopeless losses, and wrote down what did not improve. <a href="portfolio/five.html">FIVE</a></li>
+                    <li><strong>Theme into mechanic</strong>Reworked a passive joke into something the player does. <a href="portfolio/nekomancer-jam.html">NEKOMANCER</a></li>
+                  </ul></div>
+                <div><h3>Technical design</h3>
+                  <ul class="evidence-list">
+                    <li><strong>Reusable Blueprint systems</strong>A health component with damage checks, invulnerability and events, kept separate from the hazards. <a href="portfolio/showreel.html#laser-system-test">Hazard prototype</a></li>
+                    <li><strong>Tools for designers</strong>Scaffold, wall, crate and container builders with settings in the Details panel. <a href="portfolio/mechanical-fury.html#production-tools">Level-building tools</a></li>
+                    <li><strong>Data-driven tuning</strong>The simulation and the Unreal build read the same tables, so they cannot drift apart. <a href="portfolio/verdant.html">Verdant</a></li>
+                    <li><strong>Interaction logic</strong>Floor buttons that drive a claw through Blueprints and Timelines. <a href="portfolio/mechanical-fury.html#level-work">Claw machine</a></li>
+                    <li><strong>Repeatable test cases</strong>Seeded deals, so I can replay and check a confusing hand. The code is written by AI agents. <a href="portfolio/five.html">FIVE</a></li>
+                  </ul></div>
+              </div>
+            </section>
             <section class="stack-block">
               <div class="heading-and-description-grid">
                 <h2 class="h2 max-width-320-tablet-240">Tools I use</h2>
@@ -238,7 +257,7 @@
             </section>
             <section class="content-grid-block testimonials last-content-grid-block">
               <h2 class="h2 testimonials-title max-width-240-tablet-200-mobile-184">Testimonials</h2>
-              <ul class="testimonials-list has-scrollbar">
+              <ul class="testimonials-list has-scrollbar" tabindex="0">
                 <li class="testimonials-item">
                   <div class="content-card" data-testimonials-item>
                     <figure class="testimonials-avatar-box">
@@ -249,7 +268,7 @@
                       </picture>
                     </figure>
                     <div class="testimonials-content">
-                      <h4 class="h4 testimonials-item-title" data-testimonials-title>Quinlan Henshaw</h4>
+                      <h3 class="h4 testimonials-item-title" data-testimonials-title>Quinlan Henshaw</h3>
                       <div class="testimonials-text" data-testimonials-text>
                         <p>Great work, Ragball plays very well and has a lot of systems in place to achieve the gameplay
                           you were going for. Some of the stuff you added last minute should be a reminder going forward
@@ -269,7 +288,7 @@
                       </picture>
                     </figure>
                     <div class="testimonials-content">
-                      <h4 class="h4 testimonials-item-title" data-testimonials-title>Spencer Bokrossy</h4>
+                      <h3 class="h4 testimonials-item-title" data-testimonials-title>Spencer Bokrossy</h3>
                       <div class="testimonials-text" data-testimonials-text>
                         <p>Solid concept, simple and effective. The art style could have used more info, I like the
                           example, but having it localized to a single source makes it hard to tell how your game is
@@ -289,7 +308,7 @@
                       </picture>
                     </figure>
                     <div class="testimonials-content">
-                      <h4 class="h4 testimonials-item-title" data-testimonials-title>Jace Nielsen</h4>
+                      <h3 class="h4 testimonials-item-title" data-testimonials-title>Jace Nielsen</h3>
                       <div class="testimonials-text" data-testimonials-text>
                         <p>Very excellent job polishing up the level. It feels like it's in a shippable state.</p>
                       </div>
@@ -305,7 +324,7 @@
                       </picture>
                     </figure>
                     <div class="testimonials-content">
-                      <h4 class="h4 testimonials-item-title" data-testimonials-title>Omar Chapa</h4>
+                      <h3 class="h4 testimonials-item-title" data-testimonials-title>Omar Chapa</h3>
                       <div class="testimonials-text" data-testimonials-text>
                         <p>Excellent work trying to recreate some pokemon movement and systems, everything worked as
                           expected, keep creating awesome stuff.</p>
@@ -330,7 +349,7 @@
                   </figure>
                 </div>
                 <div class="modal-content">
-                  <h4 class="h3 modal-title" data-modal-title>Quinlan Henshaw</h4>
+                  <h3 class="h3 modal-title" data-modal-title>Quinlan Henshaw</h3>
                   <div data-modal-text>
                     <p>Great work, Ragball plays very well and has a lot of systems in place to achieve the gameplay you
                       were going for.</p>
