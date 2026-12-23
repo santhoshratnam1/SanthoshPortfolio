@@ -52,6 +52,10 @@
 <link rel="stylesheet" href="./assets/css/work-review.css">
 <link rel="stylesheet" href="./assets/css/refresh.css">
 <link rel="stylesheet" href="./assets/css/refresh-info.css">
+<meta property="og:image" content="https://santhoshratnam1.github.io/SanthoshPortfolio/assets/share/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Santhosh Ratnam, Technical and Game Designer">
 </head>
 
 <body>
@@ -128,9 +132,6 @@
           <div class="page-content" id="main" tabindex="-1">
             <section class="contact-hero">
               <div class="chips-and-hero-text">
-                <div class="chips blue-chips">
-                  <div class="medium-xs">Contact</div>
-                </div>
                 <div class="hero-text">
                   <h1 class="h1 max-width-400-tablet-320-mobile-280">Ready for My Next Quest</h1>
                   <p class="medium-s color-white-opacity-50 max-width-360-tablet-400">Currently seeking new
@@ -176,15 +177,13 @@
                         <img src="assets/icons/check-icon.svg" loading="lazy" alt="Done" class="success-message-icon" />
                       </div>
                       <div class="success-message-text">
-                        <h3 class="h3 max-width-160">Quest Accepted!</h3>
-                        <p class="medium-s color-white-opacity-50">Your message has entered our guild hall.</p>
-                        <p class="medium-s color-white-opacity-50" style="margin-top: 8px;">⚔️ A team member is gearing
-                          up to respond</p>
+                        <h3 class="h3">Quest accepted!</h3>
+                        <p>Your message is on its way. I'll reply by email.</p>
                       </div>
                     </div>
                   </div>
-                  <div class="error-message -fail" style="display: none;" id="error-message">
-                    <div class="medium-s color-white-opacity-50">Oops, something went wrong! Try again.</div>
+                  <div class="error-message -fail" style="display: none;" id="error-message" role="alert">
+                    <p>That didn't send. Your message is still here: try again, or <a href="mailto:santhoshratnam1@gmail.com">send it as an email</a>.</p>
                   </div>
                 </div>
                 <div class="contact-block-glow-wrapper">
@@ -193,7 +192,8 @@
               </div>
               <div class="contact-blocks">
                 <div class="socials-block">
-                  <h3 class="h3">Follow me</h3>
+                  <h3 class="h3">Reach me directly</h3>
+                  <p class="contact-address"><a href="mailto:santhoshratnam1@gmail.com">santhoshratnam1@gmail.com</a><button type="button" data-copy="santhoshratnam1@gmail.com" hidden aria-live="polite">Copy</button></p>
                   <div class="social-buttons-grid">
                     <a href="https://www.linkedin.com/in/santhoshdesigner09/" target="_blank" class="social-button ">
                       <div class="social-button-glow-wrapper">
@@ -245,6 +245,7 @@
   <script src="assets/js/animation.js" type="text/javascript"></script>
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="assets/js/frontend.js" type="text/javascript"></script>
+<script src="./assets/js/refresh.js"></script>
 </body>
 
 </html>

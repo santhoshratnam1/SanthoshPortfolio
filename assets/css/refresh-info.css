@@ -141,3 +141,21 @@
 .contact-page .social-label {position:relative;z-index:1;color:#fff;font-size:.9375rem;font-weight:600;}
 .services-page .service-card-chips {gap:4px 18px;}
 .services-page .service-card-chips .chips:not(:last-child)::after {content:none;}
+/* Second pass */
+.contact-page .contact-address {display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 4px;font-size:1.0625rem;font-weight:600;color:#fff;overflow-wrap:anywhere;}
+.contact-page .contact-address a {text-decoration:underline;text-decoration-color:rgba(32,215,255,.6);text-underline-offset:4px;}
+.contact-page .contact-address button {min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:none;color:#fff;font:600 .8125rem 'Hanken Grotesk',sans-serif;cursor:pointer;transition:border-color .2s;}
+.contact-page .contact-address button:hover {border-color:#20d7ff;}
+.contact-page .contact-banner .primary-button {align-self:flex-start;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;transition:background .2s,color .2s;}
+.contact-page .contact-banner .primary-button .medium-s {color:inherit;font-weight:600;}
+.contact-page .contact-banner .primary-button:hover {background:#fff;color:#0a0a0a;}
+.contact-page .contact-banner .primary-button:hover img {filter:brightness(0);}
+.contact-page .error-message {margin-top:14px;text-align:left;justify-content:flex-start;padding:14px 16px;border:1px solid #ff8f7a;border-radius:10px;background:rgba(255,110,90,.12);}
+.contact-page :is(.error-message,.success-message) p {margin:0;color:#fff;font-size:.9375rem;line-height:1.6;}
+.contact-page .error-message a {text-decoration:underline;text-underline-offset:3px;}
+.contact-page .success-message h3 {margin:0 0 6px;}
+.contact-page .success-message {outline:none;}
+@media (max-width:767px) {
+  .about-page .chips-wrapper {grid-template-columns:1fr 1fr;gap:0 20px;}
+  .about-page .award-block {padding:18px 20px;gap:6px;}
+}

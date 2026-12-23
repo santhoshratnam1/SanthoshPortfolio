@@ -89,3 +89,13 @@
   .portfolio-page .review-path .work-links {gap:0 14px;}
   .portfolio-page .review-path .work-links a {font-size:.75rem;}
 }
+/* Second pass: more air between header, short cuts, filters and work */
+.portfolio-page .portfolio-hero {padding:clamp(24px,3vw,36px) var(--pad) clamp(18px,2vw,26px);}
+.portfolio-page .page-content > .review-path {margin-top:22px;}
+.portfolio-page .portfolio-nav-wrapper {margin:20px 0 18px;}
+.portfolio-page .nav-item .n {margin-left:5px;font-variant-numeric:tabular-nums;opacity:.72;}
+.portfolio-page .tile-mf .tile-art {aspect-ratio:1.9;}
+.portfolio-page .tile-mf img {object-position:50% 70%;}
+.portfolio-page .portfolio-item:hover .portfolio-item-info > div:first-child {color:var(--tone);}
+.portfolio-page .portfolio-item-info > div:first-child {transition:color .2s;}
+@media (max-width:991px) {.portfolio-page .nav-item .n {display:none;}}

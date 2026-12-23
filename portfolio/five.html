@@ -27,6 +27,13 @@
 <link rel="stylesheet" href="../assets/css/work-review.css">
 <link rel="stylesheet" href="../assets/css/refresh.css">
 <link rel="stylesheet" href="../assets/css/refresh-cases.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta property="og:image" content="https://santhoshratnam1.github.io/SanthoshPortfolio/assets/share/five.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FIVE key art">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body style="background: linear-gradient(135deg, #7f1d1d 0%, #1c0a12 100%); min-height: 100vh; margin: 0; padding: 0; overflow-x: hidden;">
@@ -148,17 +155,17 @@
                         </section>
 
                         <div class="case-study" style="--accent: #f29188;">
-<section class="design-question"><p class="eyebrow">The design question</p><h2>Your hand is low. Is it the lowest?</h2><p>Call Show now, or take one more turn and risk someone getting there first.</p></section>
+<section class="design-question"><p class="eyebrow">The design question</p><h2 id="your-hand-is-low-is-it">Your hand is low. Is it the lowest?</h2><p>Call Show now, or take one more turn and risk someone getting there first.</p></section>
 <section id="show">
 <video controls playsinline preload="metadata" poster="../assets/five/the-show-decision.jpg" aria-label="FIVE gameplay: a Show at eight loses to a hand of six, then an item reveals a rival total before the next call"><source src="../assets/five/the-show-decision.mp4" type="video/mp4"><a href="../assets/five/the-show-decision.mp4">Download the clip</a></video>
 <p class="media-note">47 seconds, with sound and captions. Edited Unity gameplay, December 2026. The hands are staged to show the decision.</p>
 </section>
 <section class="contribution-layout">
-<div><h2>Where it comes from</h2><p>At home in Chennai we played a game called 5 Cards. You could say "Show" if you thought you had the lowest hand. What stayed with me was the moment someone who looked ready to call decided to wait. FIVE is a single-player roguelike built around that hesitation.</p></div>
+<div><h2 id="where-it-comes-from">Where it comes from</h2><p>At home in Chennai we played a game called 5 Cards. You could say "Show" if you thought you had the lowest hand. What stayed with me was the moment someone who looked ready to call decided to wait. FIVE is a single-player roguelike built around that hesitation.</p></div>
 <aside class="contribution-notes" aria-label="Role and tools"><h3>Solo project</h3><p>I work on FIVE alone. I set the rules, rivals, economy and difficulty targets, direct the art and interface, and decide what changes after testing.</p><p>AI agents write the code to my design and feedback. The art, writing and dialogue are AI-assisted too.</p></aside>
 </section>
 <section>
-<h2>The core loop</h2>
+<h2 id="the-core-loop">The core loop</h2>
 <ol class="loop-steps">
 <li><strong>Trade.</strong> Throw a card, then take one from the pile or your own stock. Lower is better.</li>
 <li><strong>Cancel.</strong> Match the rank on the pile to drop cards out of your hand. This also builds Charge.</li>
@@ -167,7 +174,7 @@
 </ol>
 </section>
 <section>
-<h2>Rules that feed the decision</h2>
+<h2 id="rules-that-feed-the-decision">Rules that feed the decision</h2>
 <div class="tool-list">
 <article class="tool-row"><h3>A wrong Show costs 50</h3><div><p>Half of what ends a run. One bad call hurts, and two with no recovery between them finish you. If it cost less, calling early would be the easy answer.</p></div></article>
 <article class="tool-row"><h3>Tells</h3><div><p>Most rivals keep one card face up. You always know something about a hand, and rarely enough. Some elite tables take even that away.</p></div></article>
@@ -176,7 +183,7 @@
 </div>
 </section>
 <section id="chapter-2">
-<h2>Chapter II is in development</h2>
+<h2 id="chapter-ii-is-in-development">Chapter II is in development</h2>
 <p>Chapter II is not in the public demo. The section below shows its boss, so skip it if you would rather find out by playing.</p>
 <details class="spoiler">
 <summary><strong>Optional spoiler:</strong> show the Chapter II boss (22-second clip)</summary>
@@ -186,7 +193,7 @@
 </details>
 </section>
 <section>
-<h2>Iteration: harder, with fewer hopeless losses</h2>
+<h2 id="iteration-harder-with-fewer-hopeless-losses">Iteration: harder, with fewer hopeless losses</h2>
 <p>In December I wanted a chapter to take a few tries, and losses to feel close. The rules run without Unity, so simulated players can play hundreds of runs on the same code the game uses.</p>
 <p>They showed the problem was somewhere else. In 41% of Chapter I losses the player had dealt less than 30% of the table's Target. Those runs were already lost when the table started, because of debt carried in from the one before.</p>
 <p>Raising Targets or cutting recovery on their own did not make losses any closer. What helped was a fairer start and a harder finish: clearing a table now heals 30 debt instead of 20, and rivals close ranks at 40% of the Target instead of 75%.</p>
@@ -200,12 +207,12 @@
 <p>Only half of the goal is met. Near misses, where one good Show would have won, did not become more common. A simulation also cannot say whether a loss feels fair, so the next step is watching people play before I touch the numbers again.</p>
 </section>
 <section>
-<h2>Structure that helps me tune</h2>
+<h2 id="structure-that-helps-me-tune">Structure that helps me tune</h2>
 <p>AI agents write the code. What helps my design work is how it is split: the card rules are plain C#, separate from the Unity scenes, and every deal comes from a seed. I can go back to a deal that confused a player and check the result of a Show in the rules, then run the real scene and its buttons through the Unity Test Framework. That tells me whether the score was wrong or the animation made the right score hard to follow.</p>
 <p>Each chapter is a ScriptableObject with its road, rivals and numbers, so balance changes stay in data.</p>
 </section>
 <section>
-<h2>Where it stands</h2>
+<h2 id="where-it-stands">Where it stands</h2>
 <p>The Chapter I demo for Windows is on <a href="https://lucifer12095.itch.io/five" target="_blank" rel="noopener">itch.io</a>. Chapter II plays from start to finish in development builds and is still being tuned.</p>
 </section>
                         </div>
@@ -222,5 +229,6 @@
     <script src="../assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>
     <script src="../assets/js/animation.js" type="text/javascript"></script>
     <script src="../assets/js/frontend.js" type="text/javascript"></script>
+<script src="../assets/js/refresh.js"></script>
 </body>
 </html>

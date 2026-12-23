@@ -193,3 +193,13 @@
 .page-content .cr-legacy .project-levels-section.active {max-height:none;}
 @media (max-width:767px) {.page-content .cr-legacy .project-detail-item {grid-template-columns:96px minmax(0,1fr);}}
 .page-content .case-study .project-modal-media-caption {text-align:left !important;font-style:normal;}
+/* Wide screens: section titles sit beside the text, clips and galleries take the full width */
+@media (min-width:1280px) {
+  .page-content > .case-study {max-width:1240px;width:100%;margin-inline:0;}
+  .page-content .case-study > section:not(.design-question,.contribution-layout,#clip,#show) {display:grid;grid-template-columns:minmax(0,232px) minmax(0,1fr);column-gap:40px;}
+  .page-content .case-study > section:not(.design-question,.contribution-layout,#clip,#show) > * {grid-column:2;min-width:0;}
+  .page-content .case-study > section:not(.design-question,.contribution-layout,#clip,#show) > :is(h2,.eyebrow,.reel-role:first-child) {grid-column:1;}
+  .page-content .case-study > section:not(.design-question,.contribution-layout,#clip,#show) > h2,
+  .page-content .case-study .contribution-layout h2 {font-size:1.625rem;letter-spacing:-.02em;text-wrap:balance;}
+  .page-content .case-study > section:not(.design-question,.contribution-layout,#clip,#show) > :is(video,figure,.case-gallery,video + p,video + .media-note) {grid-column:1/-1;}
+}

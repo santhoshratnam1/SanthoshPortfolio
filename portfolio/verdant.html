@@ -26,6 +26,15 @@
 <link rel="stylesheet" href="../assets/css/work-review.css">
 <link rel="stylesheet" href="../assets/css/refresh.css">
 <link rel="stylesheet" href="../assets/css/refresh-cases.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta property="og:image" content="https://santhoshratnam1.github.io/SanthoshPortfolio/assets/share/verdant.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Verdant gameplay in Unreal Engine">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://santhoshratnam1.github.io/SanthoshPortfolio/portfolio/verdant.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Verdant is a crafting economy and restoration progression prototype in Unreal Engine 5. Data-driven resource chain, restoration-gated progression, a passive refinery, and a legibility pass that made the loop readable without changing a balance number.">
 </head>
 
 <body style="background: linear-gradient(135deg, #16a34a 0%, #4d7c0f 100%); min-height: 100vh; margin: 0; padding: 0; overflow-x: hidden;">
@@ -142,7 +151,7 @@
                         <div class="case-study" style="--accent: #4ade80;">
 
                             <section class="design-question">
-                                <h2>The design question</h2>
+                                <h2 id="the-design-question">The design question</h2>
                                 <p>
                                     Spend your resources on the world instead of on yourself, and watch the world pay you back
                                 </p>
@@ -158,7 +167,7 @@
 </section>
 
                                                         <section>
-<h2>The fantasy</h2>
+<h2 id="the-fantasy">The fantasy</h2>
                                     <p>
                                         You arrive at a river bend that used to be farmland. The reeds have taken it back, there is rusted machinery in the silt, and the soil is dead. Nobody is going to fix it. You are going to fix it.
                                     </p>
@@ -171,7 +180,7 @@
                                 </section>
 
                                                         <section>
-<h2>The core loop</h2>
+<h2 id="the-core-loop">The core loop</h2>
                                     <ol class="cr-flow">
 <li><strong>GATHER</strong> raw nodes</li>
 <li><strong>REFINERY</strong> runs by itself</li>
@@ -185,7 +194,7 @@
                                 </section>
 
                                                         <section>
-<h2>The economy</h2>
+<h2 id="the-economy">The economy</h2>
                                     <p>
                                         Three raw resources feed a two-step refine chain into four gated restoration projects. Read in raw material, which is the only honest way to read a crafting economy:
                                     </p>
@@ -214,7 +223,7 @@
                                 </section>
 
                                                         <section>
-<h2>What tuning it taught me</h2>
+<h2 id="what-tuning-it-taught-me">What tuning it taught me</h2>
                                     <p>
                                         The economy runs in a simulation that reads the same CSV tables the game imports, so the model and the build cannot drift apart. Five seeds, restoration-first play.
                                     </p>
@@ -269,7 +278,7 @@
                                 </section>
 
                                                         <section>
-<h2>The second finding: it worked, and nobody could play it</h2>
+<h2 id="the-second-finding-it-worked-and">The second finding: it worked, and nobody could play it</h2>
                                     <p>
                                         The loop closed in engine. Gather, refine, restore, the barrel grew, vitality went up. Then I sat down to play it and could not tell what to do next. If the designer cannot read the system, the system is not designed yet. So I tore down how six cozy games teach the same loop: Stardew Valley, Animal Crossing, Terra Nil, Spiritfarer, My Time at Portia, Dinkum. Every one of them does three things Verdant did not.
                                     </p>
@@ -301,7 +310,7 @@
                                 </section>
 
                             <section>
-<h2>Everything is a knob</h2>
+<h2 id="everything-is-a-knob">Everything is a knob</h2>
                                     <p>
                                         No balance value lives in Blueprint. The whole economy is six data tables plus a string table for every line of on-screen text, so a designer with no engine access can rebalance the game from spreadsheets and re-run the simulation to see what it did to session length, before the build is even opened.
                                     </p>
@@ -316,7 +325,7 @@
                                 </section>
 
                                                         <section>
-<h2>In engine</h2>
+<h2 id="in-engine">In engine</h2>
                                     <div class="case-gallery">
                                         <figure><img src="../assets/portfolio-images/verdant/spawn.jpg" loading="lazy" alt="Minute zero" /><figcaption><strong class="cr-key">Minute zero.</strong> One goal, its price in raw material, and every node labelled with what it becomes.</figcaption></figure>
                                         <figure><img src="../assets/portfolio-images/verdant/near-card.jpg" loading="lazy" alt="The shortfall, in things you can go and find" /><figcaption><strong class="cr-key">The shortfall, in things you can go and find.</strong> Walk close and the project card does the maths: 8 more Cord is 24 Fiber.</figcaption></figure>
@@ -332,7 +341,7 @@
                                 </section>
 
                             <section>
-<h2>What is not in this build</h2>
+<h2 id="what-is-not-in-this-build">What is not in this build</h2>
                                     <p>
                                         This is a prototype, not a game, and the gaps are deliberate.
                                     </p>
@@ -345,7 +354,7 @@
                                 </section>
 
                                                         <section>
-<h2>What I'd do next</h2>
+<h2 id="what-id-do-next">What I'd do next</h2>
                                     <ul>
                                         <li><strong>Update V1, the Keeper&#39;s Farm.</strong> Designed and costed: plots, water, a store, coins, land you buy and clear, a lodge you upgrade, day and night, rain and drought, birds and rats. Four sinks on one wallet, with the rule that coins buy comfort and only the forest buys progress. Building it in slices.</li>
                                         <li><strong>Validate the tool crossover.</strong> Tools and restoration draw on the same resources, so buying a sickle slows this project down to speed every future one up. That is the only place a player can actually be wrong. The simulation never buys one, so the crossover point is designed and <em>unmeasured</em>. If it lands after the final project, the tool tree is decoration and should be cut or made cheaper.</li>
@@ -368,5 +377,6 @@
     <script src="../assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>
     <script src="../assets/js/animation.js" type="text/javascript"></script>
     <script src="../assets/js/frontend.js" type="text/javascript"></script>
+<script src="../assets/js/refresh.js"></script>
 </body>
 </html>

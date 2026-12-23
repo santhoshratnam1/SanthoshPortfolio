@@ -319,30 +319,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Quick Link Blocks - All animations handled by CSS transitions for smooth performance
   // No JavaScript needed - CSS :hover handles glow opacity, transform, filter, and background-color
 
-  // Mobile Menu Toggle
-  document.querySelectorAll('.mobile-menu-icon-wrapper').forEach(function (iconWrapper) {
-    const sideMenu = document.querySelector('.side-menu');
-    const closeIcon = document.querySelector('.mobile-menu-icon.close-icon');
-    const openIcon = document.querySelector('.mobile-menu-icon.open-icon');
-    let isOpen = false;
-    if (sideMenu) {
-      AnimEngine.onClick(iconWrapper, function () {
-        if (!isOpen) {
-          sideMenu.style.display = 'flex';
-          AnimEngine.tween(sideMenu, { "translateX": 0 }, { "duration": 500, "easing": "easeOutCubic", "delay": 0 });
-          if (closeIcon) AnimEngine.tween(closeIcon, { "opacity": 0.65 }, { "duration": 350, "easing": "easeOutCubic", "delay": 0 });
-          if (openIcon) AnimEngine.tween(openIcon, { "opacity": 0 }, { "duration": 350, "easing": "easeOutCubic", "delay": 0 });
-          isOpen = true;
-        } else {
-          AnimEngine.tween(sideMenu, { "translateX": 100 }, { "duration": 500, "easing": "easeOutCubic", "delay": 0 });
-          if (closeIcon) AnimEngine.tween(closeIcon, { "opacity": 0 }, { "duration": 350, "easing": "easeOutCubic", "delay": 0 });
-          if (openIcon) AnimEngine.tween(openIcon, { "opacity": 0.65 }, { "duration": 350, "easing": "easeOutCubic", "delay": 0 });
-          setTimeout(function () { sideMenu.style.display = 'none'; }, 500);
-          isOpen = false;
-        }
-      });
-    }
-  });
+  // The mobile menu is handled in frontend.js
 
   // Award Block Hover
   document.querySelectorAll('.award-block').forEach(function (el) {

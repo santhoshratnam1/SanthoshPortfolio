@@ -157,9 +157,7 @@
     function initMobileMenu() {
         if (typeof jQuery === 'undefined') return;
 
-        var $menuIcon = jQuery('.mobile-menu-icon');
-        var $openIcon = jQuery('.mobile-menu-icon.open-icon');
-        var $closeIcon = jQuery('.mobile-menu-icon.close-icon');
+        var $menuIcon = jQuery('.mobile-menu-icon-wrapper');
         var $sideMenu = jQuery('.side-menu');
         var $pageContent = jQuery('.page-content-wrapper');
 
@@ -167,26 +165,23 @@
 
         log('Initializing mobile menu...');
 
-        // Toggle menu on icon click
+        // The whole button toggles the menu; the icons follow the menu-open class in CSS
         $menuIcon.on('click', function () {
-            $sideMenu.toggleClass('menu-open');
-            $pageContent.toggleClass('menu-open');
-            $openIcon.toggle();
-            $closeIcon.toggle();
+            var open = !$sideMenu.hasClass('menu-open');
+            $sideMenu.toggleClass('menu-open', open);
+            $pageContent.toggleClass('menu-open', open);
         });
 
         // Function to close menu
         function closeMobileMenu() {
             $sideMenu.removeClass('menu-open');
             $pageContent.removeClass('menu-open');
-            $openIcon.show();
-            $closeIcon.hide();
         }
 
         // Close menu when clicking outside (desktop behavior)
         jQuery(document).on('click', function (e) {
             var isMobile = window.innerWidth <= 991;
-            var clickedOnMenu = jQuery(e.target).closest('.side-menu, .mobile-menu-icon').length;
+            var clickedOnMenu = jQuery(e.target).closest('.side-menu, .mobile-menu-icon-wrapper').length;
 
             // On desktop, close when clicking outside menu
             if (!isMobile && $sideMenu.hasClass('menu-open') && !clickedOnMenu) {
@@ -207,7 +202,7 @@
                     var $target = jQuery(e.target);
 
                     // Don't close if clicking on menu or menu icon
-                    if ($target.closest('.mobile-menu-icon, .side-menu').length) {
+                    if ($target.closest('.mobile-menu-icon-wrapper, .side-menu').length) {
                         return;
                     }
 
@@ -244,8 +239,6 @@
             if (window.innerWidth > 991) {
                 $sideMenu.removeClass('menu-open');
                 $pageContent.removeClass('menu-open');
-                $openIcon.show();
-                $closeIcon.hide();
             }
         });
 
@@ -406,29 +399,21 @@
             $successMsg.hide();
             $errorMsg.hide();
 
-            // Check if EmailJS is loaded
-            if (typeof emailjs === 'undefined') {
+            // If sending fails, keep what they typed and offer it as a ready-made email
+            var fail = function () {
+                $errorMsg.find('a').attr('href', 'mailto:santhoshratnam1@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + name) +
+                    '&body=' + encodeURIComponent(message + '\n\n' + name + '\n' + email));
                 $errorMsg.show();
                 $button.val(originalValue).prop('disabled', false);
-                alert('Email service not configured. Please set up EmailJS with your public key.');
-                return;
-            }
+            };
+
+            // The mail service can be missing (blocked or offline)
+            if (typeof emailjs === 'undefined') { fail(); return; }
 
             // EmailJS service configuration
             var serviceId = 'service_9ev801i'; // Your Service ID from EmailJS
             var templateId = 'template_um013l4'; // Your Template ID from EmailJS
             var publicKey = '5VHngTIbvXsUizZvl'; // Your Public Key from EmailJS Account
-
-            // If keys are not set, show instructions (this should not trigger now)
-            if (!serviceId || !templateId || !publicKey || templateId === 'YOUR_TEMPLATE_ID' || publicKey === 'YOUR_PUBLIC_KEY') {
-                $button.val(originalValue).prop('disabled', false);
-                alert('Please configure EmailJS:\n\n1. Sign up at https://www.emailjs.com/\n2. Create an email service\n3. Create an email template\n4. Update the keys in FrontEnd.js\n\nFor now, using mailto as fallback...');
-
-                // Fallback to mailto
-                var mailtoLink = 'mailto:santhoshratnam1@gmail.com?subject=Contact Form: ' + encodeURIComponent(name) + '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message);
-                window.location.href = mailtoLink;
-                return;
-            }
 
             // Initialize EmailJS with public key
             emailjs.init(publicKey);
@@ -445,30 +430,14 @@
             emailjs.send(serviceId, templateId, templateParams)
                 .then(function (response) {
                     // Success
-                    // Hide form inputs and button
-                    jQuery('#name, #email, #message, #submit-btn').slideUp(300, function () {
-                        jQuery(this).hide();
-                    });
-
-                    // Show success message
-                    $successMsg.slideDown(300);
                     $form[0].reset();
                     $button.val(originalValue).prop('disabled', false);
-
-                    // Scroll to success message
-                    jQuery('html, body').animate({
-                        scrollTop: $successMsg.offset().top - 100
-                    }, 500);
+                    $form.hide();
+                    $successMsg.show().attr('tabindex', '-1')[0].focus();
                 }, function (error) {
                     // Error
                     console.error('EmailJS error:', error);
-                    $errorMsg.show();
-                    $button.val(originalValue).prop('disabled', false);
-
-                    // Fallback to mailto on error
-                    var mailtoLink = 'mailto:santhoshratnam1@gmail.com?subject=Contact Form: ' + encodeURIComponent(name) + '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message);
-                    alert('Email service error. Opening your email client as fallback...');
-                    window.location.href = mailtoLink;
+                    fail();
                 });
         });
 
