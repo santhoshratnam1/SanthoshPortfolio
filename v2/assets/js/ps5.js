@@ -46,10 +46,10 @@
       blurb: 'Party arena action built for a game jam — arena design, gameplay flow, and a custom "squash & stretch" character controller. British Columbia Game Jam 2022, 1st place.'
     },
     {
-      title: 'Fresh Color Horror', kicker: 'Level Designer · Unreal Engine 4',
+      title: 'Flesh Color Horror', kicker: 'Level Designer · Unreal Engine 4',
       tags: ['Horror', 'UE4', 'VFX'],
       grad: ['#ec4899', '#9d174d'], img: IMG + 'fleshcolorhorror',
-      video: 'mQvzlEEW-CA', case: '../portfolio/fresh-color-horror.html', stats: [],
+      video: 'mQvzlEEW-CA', case: '../portfolio/flesh-color-horror.html', stats: [],
       blurb: 'A complete single-player horror level — greybox to polish, scripted scare sequences, pacing curves for tension and release, and custom Niagara VFX.'
     },
     {

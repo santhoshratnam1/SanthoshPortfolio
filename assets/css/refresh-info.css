@@ -78,11 +78,21 @@
   .services-page .evidence-list a {justify-self:end;text-align:right;}
 }
 
-/* Skills: tool levels as plain words */
-.services-page .stack-grid .tech-stack-block {cursor:default;}
-.services-page .tech-stack-block .tech-stack-tier {padding:0;border:0;background:none;text-transform:none;letter-spacing:0;font-size:.8125rem;font-weight:500;color:var(--ink);}
-.services-page .tech-stack-block[data-tier="Core"] .tech-stack-tier {color:#2ef171;font-weight:700;}
-.services-page .tech-stack-block[data-tier="Familiar"] .tech-stack-tier {color:var(--ink-soft);}
+/* Skills: each tool beside the work made with it */
+.kit {list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line);}
+.kit li {display:grid;gap:8px;padding:20px 0;border-top:1px solid var(--line);}
+.page-content .kit h3 {margin:0;font-family:var(--display);font-size:1.3rem;font-weight:700;line-height:1.2;text-wrap:balance;}
+.page-content .kit p {margin:0;max-width:44ch;font-size:.9375rem;line-height:1.6;color:var(--ink);}
+.kit-work {display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:6px;}
+.kit-work a {display:inline-flex;align-items:center;gap:12px;color:#fff;font-size:.875rem;font-weight:600;line-height:1.25;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .2s;}
+.kit-work img {flex:none;width:60px;height:60px;border-radius:8px;object-fit:cover;object-position:50% 0;transition:transform .3s var(--ease);}
+.kit-work a:focus-visible {outline:2px solid #fff;outline-offset:4px;border-radius:8px;}
+@media (hover:hover) {.kit-work a:hover {text-decoration-color:currentColor;} .kit-work a:hover img {transform:scale(1.06);}}
+@media (min-width:800px) {
+  .kit li {grid-template-columns:minmax(180px,3fr) minmax(0,8fr);gap:0 32px;padding:24px 0;}
+  .page-content .kit p {max-width:60ch;}
+  .kit-work {grid-column:2;gap:12px 28px;margin-top:14px;}
+}
 
 /* Testimonials: all four, in full */
 .services-page .content-grid-block.testimonials {padding:40px var(--pad) 56px;}
