@@ -32,7 +32,6 @@
     <link rel="preload" href="../assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../assets/css/fonts.css">
     <link rel="stylesheet" href="../assets/css/style.css">
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-22XWBXKG60"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
@@ -103,8 +102,8 @@
                 <div class="side-menu">
                     <div class="person-block">
                         <a href="../index.html" class="person-avatar-wrapper">
-                            <img src="../assets/avatar/avatar-03.png" loading="lazy" alt="Santhosh Ratnam"
-                                class="person-avatar" width="1080" height="1008" />
+                            <img src="../assets/small/avatar-03-160.webp" alt="Santhosh Ratnam"
+                                class="person-avatar" width="160" height="149" />
                             <div class="status-indicator"></div>
                         </a>
                         <div class="person-info">
@@ -149,22 +148,22 @@
                     <div class="side-menu-button-wrapper">
                         <a href="../assets/Shanmuga_Ratnam_CV.pdf" target="_blank" class="primary-button">
                             <div class="medium-s">Download Resume</div>
-                            <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
-                                class="primary-button-icon" style="opacity: 1; filter: brightness(0) invert(1);" width="24" height="24" />
+                            <img src="../assets/icons/arrow-up-right-icon.svg" alt=""
+                                class="primary-button-icon" width="24" height="24" />
                         </a>
                     </div>
                 </div>
                 <div class="page-content-wrapper">
                     <div class="mobile-menu-icon-wrapper">
-                        <img src="../assets/icons/menu-icon.svg" loading="lazy" alt="Menu"
+                        <img src="../assets/icons/menu-icon.svg" alt="Menu"
                             class="mobile-menu-icon open-icon" width="24" height="24" />
-                        <img src="../assets/icons/close-icon.svg" loading="lazy" alt="Close"
+                        <img src="../assets/icons/close-icon.svg" alt="Close"
                             class="mobile-menu-icon close-icon" width="24" height="24" />
                     </div>
                     <div class="page-content" id="main" tabindex="-1">
                         <section class="cms-item-hero"
                             style="background: linear-gradient(135deg, rgba(230, 57, 70, 0.12) 0%, rgba(139, 30, 43, 0.10) 100%);">
-<div class="hero-art" style="--art:50% 50%"><img src="../assets/previews/prototypes.webp" alt="" decoding="async" width="960" height="540"></div>
+<div class="hero-art" style="--art:50% 50%"><img src="../assets/previews/prototypes.webp" alt="" width="960" height="540" fetchpriority="high"></div>
                             <a href="../portfolio.html" class="secondary-button">
                                 <img src="../assets/icons/arrow-up-right-icon.svg" loading="lazy" alt=""
                                     class="secondary-button-icon" style="transform: rotate(-90deg);" width="24" height="24" />
@@ -206,12 +205,7 @@
                             <div class="project-modal-section">
                                 <div>
                                     <div class="project-modal-media showreel-media cr-reel-frame">
-                                        <iframe class="project-modal-video"
-                                            src="https://www.youtube-nocookie.com/embed/yg3L5Djh7TY?rel=0"
-                                            title="Technical and Systems Design Reel: Santhosh Ratnam"
-                                            loading="lazy"
-                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                            allowfullscreen></iframe>
+                                        <a class="endorse-video" data-yt="yg3L5Djh7TY" data-title="Technical and Systems Design Reel: Santhosh Ratnam" href="https://www.youtube.com/watch?v=yg3L5Djh7TY" aria-label="Play: Technical and Systems Design Reel: Santhosh Ratnam"><img src="../assets/small/yt-yg3L5Djh7TY.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="endorse-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span></a>
                                     </div>
                                     <p class="project-modal-media-caption media-note">
                                         4:15 of gameplay and editor demonstrations. The breakdown below separates my implementation work from team contributions.</p>
@@ -242,12 +236,12 @@
 
                                 <h3>Combat, enemy AI, arena and boss</h3>
                                 <p>I designed and implemented the combat gameplay, enemy AI, arena, and boss encounter shown here. The arena combines ramps, raised platforms, open floor space, and obstacles with ground and airborne enemies. The clip shows part of the boss encounter.</p>
-                                <video controls playsinline preload="metadata" poster="../assets/mechanical-fury-showcase/boss-highlight.jpg" aria-label="Mechanical Fury boss highlight in five labelled steps, without audio"><source src="../assets/mechanical-fury-showcase/boss-highlight.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4">Download the highlight</a></video><nav class="moments" aria-label="Jump to a moment in the clip"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=0" data-t="0"><span>0:00</span> Name card</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=2.9" data-t="2.9"><span>0:02</span> On-screen tip</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=6.9" data-t="6.9"><span>0:06</span> Closing in</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=11" data-t="11"><span>0:11</span> Arena</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=14.6" data-t="14.6"><span>0:14</span> Grapple past the shield</a></nav>
+                                <video controls playsinline preload="none" poster="../assets/mechanical-fury-showcase/boss-highlight.webp" aria-label="Mechanical Fury boss highlight in five labelled steps, without audio"><source src="../assets/mechanical-fury-showcase/boss-highlight.mp4" type="video/mp4"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4">Download the highlight</a></video><nav class="moments" aria-label="Jump to a moment in the clip"><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=0" data-t="0"><span>0:00</span> Name card</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=2.9" data-t="2.9"><span>0:02</span> On-screen tip</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=6.9" data-t="6.9"><span>0:06</span> Closing in</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=11" data-t="11"><span>0:11</span> Arena</a><a href="../assets/mechanical-fury-showcase/boss-highlight.mp4#t=14.6" data-t="14.6"><span>0:14</span> Grapple past the shield</a></nav>
                                 <p class="reel-role">19-second labelled highlight, cropped to the game view. No audio. <a href="mechanical-fury.html#combat">More about this fight.</a></p>
 
                                 <h3>A complete level built using Blueprints</h3>
                                 <p>I built the level shown in this recording and implemented its systems using Blueprints, working with models made by the art team. My work covers the level setup and gameplay interactions. The walkthrough moves through illuminated corridors into an interactive chamber, where use prompts and a dialogue sequence connect the space to the player experience.</p>
-                                <video controls playsinline preload="metadata" poster="../assets/mechanical-fury-showcase/level-and-interactions.jpg" aria-label="Mechanical Fury Blueprint-built level and interaction walkthrough, without audio">
+                                <video controls playsinline preload="none" poster="../assets/mechanical-fury-showcase/level-and-interactions.webp" aria-label="Mechanical Fury Blueprint-built level and interaction walkthrough, without audio">
                                     <source src="../assets/mechanical-fury-showcase/level-and-interactions.mp4" type="video/mp4">
                                     <a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4">Download the level walkthrough</a>.
                                 </video><nav class="moments" aria-label="Jump to a moment in the clip"><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4#t=8" data-t="8"><span>0:08</span> Corridor</a><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4#t=21" data-t="21"><span>0:21</span> The door opens</a><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4#t=30" data-t="30"><span>0:30</span> Using the console</a><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4#t=34" data-t="34"><span>0:34</span> Dialogue</a><a href="../assets/mechanical-fury-showcase/level-and-interactions.mp4#t=79" data-t="79"><span>1:19</span> The way out</a></nav>
@@ -255,7 +249,7 @@
 
                                 <h3>Claw-machine interaction prototype</h3>
                                 <p>I built the Blueprint-and-Timeline logic linking directional floor buttons to a movable claw. The prototype brings together player input, movement, button feedback, and object pickup. This test-space recording shows the controls in use and the claw moving a container before the player explores the surrounding setup.</p>
-                                <video controls playsinline preload="metadata" poster="../assets/mechanical-fury-showcase/claw-prototype.jpg" aria-label="Mechanical Fury claw-machine interaction prototype, without audio">
+                                <video controls playsinline preload="none" poster="../assets/mechanical-fury-showcase/claw-prototype.webp" aria-label="Mechanical Fury claw-machine interaction prototype, without audio">
                                     <source src="../assets/mechanical-fury-showcase/claw-prototype.mp4" type="video/mp4">
                                     <a href="../assets/mechanical-fury-showcase/claw-prototype.mp4">Download the interaction prototype</a>.
                                 </video><nav class="moments" aria-label="Jump to a moment in the clip"><a href="../assets/mechanical-fury-showcase/claw-prototype.mp4#t=10" data-t="10"><span>0:10</span> The set-up</a><a href="../assets/mechanical-fury-showcase/claw-prototype.mp4#t=14" data-t="14"><span>0:14</span> Moving the claw</a><a href="../assets/mechanical-fury-showcase/claw-prototype.mp4#t=50" data-t="50"><span>0:50</span> Picking up a container</a><a href="../assets/mechanical-fury-showcase/claw-prototype.mp4#t=61" data-t="61"><span>1:01</span> Letting go</a></nav>
@@ -268,7 +262,7 @@
                                 <h2 id="laser-title">Hazard and targeting prototype</h2>
                                 <p>I built this prototype in four days for a technical assessment for a games company, unnamed here. I implemented the gameplay systems and assembled a test environment using Unreal’s third-person template: laser hazards, a targeting turret, health and damage handling, and visual feedback.</p>
                                 <p>The design focus was making hazards readable and configurable. The test space brings together timed laser gates, moving and rotating obstacles, healing areas, and cover around a turret, so I could try the systems together rather than only in isolation.</p>
-                                <video controls playsinline preload="metadata" poster="../assets/laser-system-test/gameplay.jpg" aria-label="Hazard and targeting prototype gameplay, without audio">
+                                <video controls playsinline preload="none" poster="../assets/laser-system-test/gameplay.webp" aria-label="Hazard and targeting prototype gameplay, without audio">
                                     <source src="../assets/laser-system-test/gameplay.mp4" type="video/mp4">
                                     <a href="../assets/laser-system-test/gameplay.mp4">Download the gameplay demonstration</a>.
                                 </video><nav class="moments" aria-label="Jump to a moment in the clip"><a href="../assets/laser-system-test/gameplay.mp4#t=4" data-t="4"><span>0:04</span> Damage and healing</a><a href="../assets/laser-system-test/gameplay.mp4#t=10" data-t="10"><span>0:10</span> Laser types side by side</a><a href="../assets/laser-system-test/gameplay.mp4#t=26" data-t="26"><span>0:26</span> Moving laser</a><a href="../assets/laser-system-test/gameplay.mp4#t=33" data-t="33"><span>0:33</span> Laser corridor</a><a href="../assets/laser-system-test/gameplay.mp4#t=66" data-t="66"><span>1:06</span> Turret and cover</a><a href="../assets/laser-system-test/gameplay.mp4#t=102" data-t="102"><span>1:42</span> Two characters</a></nav>
@@ -277,42 +271,42 @@
                                 <h3>Health and damage as a reusable component</h3>
                                 <p>I separated health handling from individual hazards. The damage function checks whether the owner is alive and can take damage, clamps the new health value between zero and maximum health, and notifies listeners. A configurable invulnerability timer prevents immediate repeated hits.</p>
                                 <figure>
-                                    <a href="../assets/laser-system-test/damage-handling.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/damage-handling.png" loading="lazy" alt="Health component Blueprint showing damage guards, clamped health, a health-changed event and an invulnerability timer" width="1919" height="1006"></a>
+                                    <a href="../assets/laser-system-test/damage-handling.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-damage-handling-1280.webp" loading="lazy" alt="Health component Blueprint showing damage guards, clamped health, a health-changed event and an invulnerability timer" width="1280" height="671"></a>
                                     <figcaption>Damage handling: validation, health update, notification, and temporary damage protection. Open the image for the original resolution.</figcaption>
                                 </figure>
 
                                 <h3>Laser timing and state changes</h3>
                                 <p>The master laser groups its behavior into states, with timer-driven transitions controlling the cycle. Server-authority checks separate gameplay decisions from visual updates. This gives the hazard a defined rhythm that can be adjusted without rewriting its core logic.</p>
                                 <figure>
-                                    <a href="../assets/laser-system-test/laser-state-overview.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/laser-state-overview.png" loading="lazy" alt="Master laser Blueprint overview with initialization, overlap damage and timer-driven state transitions" width="1919" height="1027"></a>
+                                    <a href="../assets/laser-system-test/laser-state-overview.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-laser-state-overview-1280.webp" loading="lazy" alt="Master laser Blueprint overview with initialization, overlap damage and timer-driven state transitions" width="1280" height="685"></a>
                                     <figcaption>Sample overview of the master laser graph. This shows the organization of the system, not every function or connection in detail.</figcaption>
                                 </figure>
 
                                 <h3>Turret targeting and cover</h3>
                                 <p>I split turret behavior into aiming, debug drawing, target acquisition, line-of-sight checks, and firing. The update graph places acquisition, sight checks, and firing behind an authority check. Target selection compares distances to find the nearest player within range; the test area provides cover to explore that behavior in play.</p>
                                 <figure>
-                                    <a href="../assets/laser-system-test/turret-update.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/turret-update.png" loading="lazy" alt="Turret update Blueprint separating aiming and debug display from server-authoritative targeting, sight checks and firing" width="1913" height="1028"></a>
+                                    <a href="../assets/laser-system-test/turret-update.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-turret-update-1280.webp" loading="lazy" alt="Turret update Blueprint separating aiming and debug display from server-authoritative targeting, sight checks and firing" width="1280" height="688"></a>
                                     <figcaption>Turret update flow: smaller functions keep the main graph readable and separate presentation from authority-controlled behavior.</figcaption>
                                 </figure>
 
                                 <h3>Controls for testing and iteration</h3>
                                 <p>I added a damage label and optional severity tint to the basic hazard’s Construction Script. These expose useful information in the editor while placing and adjusting hazards, without requiring a play session just to inspect their configured damage.</p>
                                 <figure>
-                                    <a href="../assets/laser-system-test/hazard-editor-feedback.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/hazard-editor-feedback.png" loading="lazy" alt="Hazard Construction Script creating a damage label and optional material tint from the damage setting" width="1906" height="1009"></a>
+                                    <a href="../assets/laser-system-test/hazard-editor-feedback.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-hazard-editor-feedback-1280.webp" loading="lazy" alt="Hazard Construction Script creating a damage label and optional material tint from the damage setting" width="1280" height="678"></a>
                                     <figcaption>Editor feedback driven by the damage setting, with separate toggles for debug text and severity tint.</figcaption>
                                 </figure>
                                 <details>
                                     <summary>Additional Blueprint samples</summary>
                                     <figure>
-                                        <a href="../assets/laser-system-test/health-initialization.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/health-initialization.png" loading="lazy" alt="Health component initializes health and binds the owner's damage event behind an authority check" width="1919" height="1033"></a>
+                                        <a href="../assets/laser-system-test/health-initialization.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-health-initialization-1280.webp" loading="lazy" alt="Health component initializes health and binds the owner's damage event behind an authority check" width="1280" height="689"></a>
                                         <figcaption>Health initialization and damage-event binding on the authority side.</figcaption>
                                     </figure>
                                     <figure>
-                                        <a href="../assets/laser-system-test/health-death-event.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/health-death-event.png" loading="lazy" alt="Health component death handler sets the dead flag and broadcasts an OnDeath event" width="1919" height="1031"></a>
+                                        <a href="../assets/laser-system-test/health-death-event.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-health-death-event-1280.webp" loading="lazy" alt="Health component death handler sets the dead flag and broadcasts an OnDeath event" width="1280" height="688"></a>
                                         <figcaption>The death handler sets a flag and broadcasts an event so other logic can respond independently.</figcaption>
                                     </figure>
                                     <figure>
-                                        <a href="../assets/laser-system-test/turret-targeting.png" target="_blank" rel="noopener"><img src="../assets/laser-system-test/turret-targeting.png" loading="lazy" alt="Turret target acquisition compares actor distances against the configured range and selects the nearest candidate" width="1909" height="1004"></a>
+                                        <a href="../assets/laser-system-test/turret-targeting.png" target="_blank" rel="noopener"><img src="../assets/small/laser-system-test-turret-targeting-1280.webp" loading="lazy" alt="Turret target acquisition compares actor distances against the configured range and selects the nearest candidate" width="1280" height="673"></a>
                                         <figcaption>Nearest-target selection within the configured range.</figcaption>
                                     </figure>
                                 </details>
@@ -322,7 +316,7 @@
                             <section class="reel-breakdown" aria-label="Technical contributions in the reel">
                                 <article class="reel-entry">
                                     <h2 id="territorial-spider-ai">Territorial Spider AI</h2>
-                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/spider-ai.jpg" aria-label="Territorial spider AI gameplay excerpt, 36 seconds, without audio"><source src="../assets/reel-excerpts/spider-ai.mp4" type="video/mp4"></video>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/spider-ai.webp" aria-label="Territorial spider AI gameplay excerpt, 36 seconds, without audio"><source src="../assets/reel-excerpts/spider-ai.mp4" type="video/mp4"></video>
                                     <p class="reel-role">36-second gameplay excerpt · No audio</p>
                                     <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=32s" target="_blank" rel="noopener">Watch from 0:32 on YouTube</a>
                                     <p class="reel-role">Solo developer | Unreal Engine 5 | Enemy-behavior prototype</p>
@@ -331,7 +325,7 @@
                                 </article>
                                 <article class="reel-entry">
                                     <h2 id="mechanical-fury-claw-puzzle-and-interaction">Mechanical Fury: claw puzzle and interaction feedback</h2>
-                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/claw-interaction.jpg" aria-label="Claw interaction gameplay excerpt, 40 seconds, without audio"><source src="../assets/reel-excerpts/claw-interaction.mp4" type="video/mp4"></video>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/claw-interaction.webp" aria-label="Claw interaction gameplay excerpt, 40 seconds, without audio"><source src="../assets/reel-excerpts/claw-interaction.mp4" type="video/mp4"></video>
                                     <p class="reel-role">40-second interaction excerpt · No audio</p>
                                     <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=85s" target="_blank" rel="noopener">Watch from 1:25 on YouTube</a>
                                     <p class="reel-role">Gameplay implementation within a team project | Unreal Blueprints and Timelines</p>
@@ -340,7 +334,7 @@
                                 </article>
                                 <article class="reel-entry">
                                     <h2 id="mechanical-fury-procedural-levelbuilding-tools">Mechanical Fury: procedural level-building tools</h2>
-                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/procedural-tools.jpg" aria-label="Procedural level-building tools editor excerpt, 56 seconds, without audio"><source src="../assets/reel-excerpts/procedural-tools.mp4" type="video/mp4"></video>
+                                    <video class="reel-preview" controls playsinline preload="none" poster="../assets/reel-excerpts/procedural-tools.webp" aria-label="Procedural level-building tools editor excerpt, 56 seconds, without audio"><source src="../assets/reel-excerpts/procedural-tools.mp4" type="video/mp4"></video>
                                     <p class="reel-role">56-second editor demonstration · No audio · Blueprint graphs not shown</p>
                                     <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY&amp;t=140s" target="_blank" rel="noopener">Watch from 2:20 on YouTube</a>
                                     <p class="reel-role">Procedural-tool contributions within a team project | Unreal editor</p>
@@ -367,7 +361,7 @@
                                 <a href="https://www.youtube.com/watch?v=yg3L5Djh7TY" target="_blank" rel="noopener"
                                     class="full-overview-btn">
                                     <span>Watch on YouTube</span>
-                                    <ion-icon aria-hidden="true" name="logo-youtube"></ion-icon>
+                                    <img src="../assets/icons/arrow-up-right-icon.svg" alt="" width="20" height="20">
                                 </a>
                             </div>
                         </div>
@@ -376,18 +370,13 @@
                     </div>
                     <nav class="footer next-bar" aria-label="More projects">
 <a class="all-link" href="../portfolio.html">All projects</a>
-<a class="next-link" href="verdant.html"><img src="../assets/portfolio-images/verdant-portrait.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>Verdant<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="next-link" href="verdant.html"><img src="../assets/small/verdant-portrait-160.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span>Next</span>Verdant<svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </nav>
                 </div>
             </div>
         </div>
     </div>
-    <script src="../assets/js/jquery-3.5.1.formatted.js" type="text/javascript"></script>
-    <script src="../assets/js/animation.js" type="text/javascript"></script>
-    <script src="../assets/js/frontend.js" type="text/javascript"></script>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-<script src="../assets/js/refresh.js"></script>
+<script src="../assets/js/refresh.js" defer></script>
 </body>
 
 </html>

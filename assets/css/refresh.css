@@ -108,9 +108,8 @@
 /* Quiet entrance as sections scroll in; browsers without support just show them */
 @media (prefers-reduced-motion:no-preference) {
   @supports (animation-timeline:view()) {
-    .reveal,.case-study > section,.service-card,.exp-item,.tech-stack-block,.award-block {animation:rise both linear;animation-timeline:view();animation-range:entry 0% entry 22%;}
-    @keyframes rise {from {opacity:.7;translate:0 22px;}}
-  }
+    .reveal,.case-study > section,.service-card,.exp-item,.award-block {animation:rise both linear;animation-timeline:view();animation-range:entry 0% entry 22%;}
+    @keyframes rise {from {opacity:.7;translate:0 22px;}}}
 }
 @media (max-width:991px) {
   .home-split {grid-template-columns:1fr;}
@@ -184,8 +183,7 @@
 @media (max-width:767px) {
   @supports (animation-timeline:scroll()) {
     .screen-header::after {content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#ffc427;transform:scaleX(0);transform-origin:0 50%;animation:read linear both;animation-timeline:scroll(root block);}
-    @keyframes read {from {transform:scaleX(0);} to {transform:scaleX(1);}}
-  }
+    @keyframes read {from {transform:scaleX(0);} to {transform:scaleX(1);}}}
 }
 
 /* A cover opens into its project page */
@@ -283,3 +281,19 @@ html {color-scheme:dark;-webkit-tap-highlight-color:rgba(255,255,255,.12);}
   :is(.hero-btn,.primary-button,.nav-item,.reel-toggle,.menu-item,.viewer button,.call button):active,.portfolio-item:active * {scale:none !important;}
   .toc > i {transition:none;}
 }
+
+/* Small movements, no script needed */
+.menu-item-circle,.medium-s.menu-item-text {transition:transform .2s var(--ease);}
+.menu-item:is(:hover,:focus-visible) .menu-item-circle {transform:scale(1);}
+.menu-item:is(:hover,:focus-visible) .medium-s.menu-item-text {transform:none;}
+.person-avatar {transition:rotate .5s var(--ease);}
+.person-avatar-wrapper:is(:hover,:focus-visible) .person-avatar {rotate:-10deg;}
+.primary-button-icon {transition:opacity .25s;}
+.primary-button:is(:hover,:focus-visible) .primary-button-icon {opacity:1;}
+.award-block-glow-wrapper {transition:opacity .5s;}
+.award-block:hover .award-block-glow-wrapper {opacity:1;}
+/* A trailer is a picture until someone presses play */
+.cr-reel-frame .endorse-video {border:1px solid var(--line);border-radius:12px;box-shadow:none;}
+/* The phone menu button and menu sit on solid colour, so there is nothing behind them to blur */
+.mobile-menu-icon-wrapper {-webkit-backdrop-filter:none;backdrop-filter:none;}
+@media (max-width:767px) {.side-menu {-webkit-backdrop-filter:none;backdrop-filter:none;}}

@@ -1,4 +1,4 @@
-/* Recruiter-facing work hierarchy; shared across existing pages. */
+/* Shared page layout for the work */
 .reel-preview {display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#191d20;border-radius:10px;margin:18px 0 12px;}
 .reel-preview:focus-visible {outline:2px solid white;outline-offset:4px;}
 .technical-prototype-cover {position:relative;overflow:hidden;background:#191d20;display:flex;flex-direction:column;justify-content:space-between;container-type:inline-size;}
@@ -34,24 +34,7 @@
 .case-study summary {cursor:pointer;color:#f0b3b9;padding:16px 0;}
 @media(max-width:640px){.case-study{padding:24px 18px}.review-path{padding:22px 18px;margin:20px 0 30px}.tool-row,.case-gallery{grid-template-columns:1fr}.work-links{gap:8px 18px}}
 @media(prefers-reduced-motion:reduce){.work-links a{transition:none}}
-
-/* Use the existing site's typography and surface tokens for added content. */
-.design-focus {margin:28px clamp(18px,4vw,48px) 32px;}
-.design-focus header {margin-bottom:18px;}
-.design-focus .focus-label {font-size:.875rem;color:#ffffffa6;margin:0 0 6px;}
-.design-focus h2 {font-family:'Bricolage Grotesque','Hanken Grotesk',sans-serif;font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.25;color:white;margin:0;}
-.focus-layout {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;border-top:1px solid #ffffff26;padding-top:8px;}
-.focus-projects a {position:relative;display:block;padding:18px 32px 18px 0;border-bottom:1px solid #ffffff26;color:white;text-decoration:none;}
-.focus-projects a > span:first-child {font-size:1.125rem;font-weight:600;}
-.focus-projects small {display:block;font-size:.875rem;line-height:1.6;color:#ffffffa6;margin-top:5px;}
-.focus-projects .focus-arrow {position:absolute;right:4px;top:20px;}
-.focus-projects .focus-all {font-size:.875rem;border-bottom:0;text-decoration:underline;text-underline-offset:4px;padding-bottom:0;}
-.focus-projects a:hover {color:#ffc427;}
-.focus-projects a:focus-visible {outline:2px solid white;outline-offset:4px;}
-.focus-method {padding-top:18px;}
-.focus-method h3,.contribution-notes h3 {font-family:'Bricolage Grotesque','Hanken Grotesk',sans-serif;font-size:1.125rem;line-height:1.4;color:white;margin:0 0 12px;}
-.focus-method p {font-size:.9375rem;line-height:1.75;margin:0 0 12px;}
-.focus-method .focus-support {font-size:.875rem;color:#ffffffa6;}
+.contribution-notes h3 {font-family:'Bricolage Grotesque','Hanken Grotesk',sans-serif;font-size:1.125rem;line-height:1.4;color:white;margin:0 0 12px;}
 .contribution-layout {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;}
 .contribution-notes {border-left:1px solid #ffffff26;padding-left:24px;}
 .case-study .contribution-notes p {font-size:.875rem;line-height:1.7;}
@@ -60,7 +43,7 @@
 .case-study h2 {margin-bottom:12px;font-size:clamp(1.4rem,2.5vw,1.9rem);}
 .case-study #production-tools > h3 {margin-top:18px;}
 .case-study #production-tools > p:last-child {margin-bottom:0;}
-@media(max-width:720px){.focus-layout,.contribution-layout{grid-template-columns:1fr;gap:20px}.contribution-notes{border-left:0;border-top:1px solid #ffffff26;padding:16px 0 0}.focus-method{padding-top:4px}.case-study section{margin-bottom:24px}}
+@media(max-width:720px){.contribution-layout {grid-template-columns:1fr;gap:20px}.contribution-notes{border-left:0;border-top:1px solid #ffffff26;padding:16px 0 0}.case-study section{margin-bottom:24px}}
 .review-path h2,.case-study h2,.case-study h3,.reel-entry h2,.reel-entry h3 {
   font-family:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;
   font-weight:600;
@@ -73,13 +56,8 @@
 .reel-entry {border-radius:16px;background:var(--white-opacity--5,#ffffff0d);}
 .reel-entry a,.reel-jump,.laser-study summary {color:var(--white,white);}
 .case-study .media-note,.reel-entry .reel-role {font-size:.875rem;color:var(--white-opacity--65,#ffffffa6);}
-.supplemental-work {width:calc(100% - 96px);margin:24px auto;padding:20px 24px;border:1px solid #ffffff26;border-radius:16px;background:#ffffff0d;}
-.supplemental-work > summary {display:list-item;font-size:1.125rem;font-weight:600;color:white;}
-.project-modal-content .role-toggle-btn {font-family:inherit;line-height:1.5;}
 @media(max-width:640px){
-  .supplemental-work{width:calc(100% - 36px);padding:18px;}
   .project-modal-content{padding:24px 18px !important;}
-  .role-toggle-btn{padding:10px 16px !important;}
   .project-modal-content .project-modal-section-title{font-size:1.35rem;}
 }
 

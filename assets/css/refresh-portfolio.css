@@ -85,7 +85,6 @@
 }
 /* Smaller desktop windows: tighten so the four links stay on one line */
 @media (min-width:1200px) and (max-width:1399px) {
-  .portfolio-page .page-content > .review-path {margin-inline:24px;}
   .portfolio-page .review-path .work-links {gap:0 14px;}
   .portfolio-page .review-path .work-links a {font-size:.75rem;}
 }
@@ -99,3 +98,15 @@
 .portfolio-page .portfolio-item:hover .portfolio-item-info > div:first-child {color:var(--tone);}
 .portfolio-page .portfolio-item-info > div:first-child {transition:color .2s;}
 @media (max-width:991px) {.portfolio-page .nav-item .n {display:none;}}
+
+/* Game breakdowns: four examples and the way to the rest */
+.portfolio-page .bd-teaser {padding:clamp(28px,4vw,48px) var(--pad);border-top:1px solid var(--line);}
+.portfolio-page .bd-teaser h2 {margin:0 0 8px;font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;letter-spacing:-.025em;}
+.portfolio-page .bd-teaser p {margin:0;max-width:62ch;font-size:1rem;line-height:1.6;color:var(--ink);}
+.portfolio-page .bd-teaser ul {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px;margin:24px 0 28px;padding:0;list-style:none;}
+.portfolio-page .bd-teaser li a {display:flex;flex-direction:column;gap:4px;color:#fff;}
+.portfolio-page .bd-teaser img {width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:8px;transition:filter .25s;}
+.portfolio-page .bd-teaser a:hover img {filter:brightness(1.14);}
+.portfolio-page .bd-teaser span {font-size:.8125rem;color:var(--ink-soft);}
+.portfolio-page .bd-teaser b {font-size:1rem;font-weight:600;line-height:1.35;text-wrap:balance;}
+@media (max-width:767px) {.portfolio-page .bd-teaser ul {grid-template-columns:repeat(2,minmax(0,1fr));}}

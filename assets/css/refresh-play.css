@@ -44,8 +44,7 @@
 @media (prefers-reduced-motion:no-preference) {
   @supports (animation-timeline:view()) {
     .mins-bar {animation:grow both linear;animation-timeline:view();animation-range:entry 20% cover 32%;transform-origin:0 50%;}
-    @keyframes grow {from {clip-path:inset(-60px 100% -10px 0);} to {clip-path:inset(-60px -40px -10px 0);}}
-  }
+    @keyframes grow {from {clip-path:inset(-60px 100% -10px 0);} to {clip-path:inset(-60px -40px -10px 0);}}}
 }
 
 .page-content .case-study .reel-entry a[href*="watch?v"] {display:inline-block;padding-block:8px;}

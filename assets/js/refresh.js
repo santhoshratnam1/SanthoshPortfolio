@@ -1,6 +1,6 @@
-// Home reel, hover clips, section links, picture viewer. No library; every link works without it.
+// The site's only script: menu, reel, hover clips, section links, picture viewer, contact form. No library; every link works without it.
 (function () {
-  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches || !!(navigator.connection && navigator.connection.saveData);
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches, calm = still || !!(navigator.connection && navigator.connection.saveData);
   var root = (document.currentScript.src || '').replace(/js\/refresh\.js.*$/, 'previews/');
 
   function clip(name) {
@@ -10,6 +10,8 @@
     v.poster = root + name + '.webp'; v.src = root + name + '.mp4';
     return v;
   }
+  // Lets go of a clip's decoder and buffer
+  function drop(v) { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); }
 
   // Home: one clip after another; hover or focus a project to jump to it
   var hero = document.querySelector('[data-reel]');
@@ -20,16 +22,17 @@
     var run = function () { var v = layers[on]; if (!v) return; if (paused || !visible) v.pause(); else v.play().catch(function () {}); };
     var show = function (i) {
       if (i === on) return;
-      if (layers[on]) { layers[on].pause(); layers[on].classList.remove('is-on'); items[on].classList.remove('is-on'); }
-      on = i;
-      if (!layers[i]) {
-        var v = layers[i] = clip(items[i].dataset.clip);
-        v.addEventListener('ended', function () { show((on + 1) % items.length); });
-        v.addEventListener('timeupdate', function () { items[i].style.setProperty('--p', v.currentTime / v.duration || 0); });
-        stage.appendChild(v); v.offsetWidth; // paint once at opacity 0 so the fade runs
+      if (layers[on]) {
+        var old = layers[on]; layers[on] = null;
+        old.pause(); items[on].classList.remove('is-on');
+        setTimeout(drop, 800, old); // the next clip fades in over it first
       }
-      layers[i].currentTime = 0;
-      layers[i].classList.add('is-on'); items[i].classList.add('is-on');
+      on = i;
+      var v = layers[i] = clip(items[i].dataset.clip);
+      v.addEventListener('ended', function () { if (on === i) show((i + 1) % items.length); });
+      v.addEventListener('timeupdate', function () { items[i].style.setProperty('--p', v.currentTime / v.duration || 0); });
+      stage.appendChild(v); v.offsetWidth; // paint once at opacity 0 so the fade runs
+      v.classList.add('is-on'); items[i].classList.add('is-on');
       label.textContent = items[i].querySelector('b').textContent;
       page.style.setProperty('--amb', items[i].dataset.amb);
       run();
@@ -41,15 +44,17 @@
     var mark = function () { toggle.setAttribute('aria-pressed', paused); toggle.setAttribute('aria-label', paused ? 'Play the clips' : 'Pause the clips'); };
     toggle.addEventListener('click', function () { paused = !paused; mark(); run(); });
     new IntersectionObserver(function (e) { visible = e[0].isIntersecting; run(); }).observe(hero);
-    toggle.hidden = false; mark(); show(0);
+    toggle.hidden = false; mark();
+    // The page comes first, then the film
+    if (document.readyState === 'complete') show(0); else addEventListener('load', function () { if (on < 0) show(0); });
   }
 
   // Cards with data-clip on the cover: play while hovered or focused
   if (!calm && matchMedia('(hover: hover)').matches) {
     document.querySelectorAll('.has-clip[data-clip]').forEach(function (box) {
       var link = box.closest('a') || box, v;
-      var go = function () { if (!v) { v = clip(box.dataset.clip); v.loop = true; box.appendChild(v); } v.play().then(function () { box.classList.add('is-playing'); }, function () {}); };
-      var stop = function () { if (v) { v.pause(); box.classList.remove('is-playing'); } };
+      var go = function () { if (!v) { v = clip(box.dataset.clip); v.loop = true; box.appendChild(v); } var now = v; now.play().then(function () { if (now === v) box.classList.add('is-playing'); }, function () {}); };
+      var stop = function () { if (v) { var old = v; v = null; old.pause(); box.classList.remove('is-playing'); setTimeout(drop, 400, old); } };
       link.addEventListener('pointerenter', go); link.addEventListener('pointerleave', stop);
       link.addEventListener('focus', go); link.addEventListener('blur', stop);
     });
@@ -90,7 +95,7 @@
     main.querySelectorAll('.case-study :is(.case-gallery, figure) img').forEach(function (img) {
       if (img.closest('a')) return;
       var a = document.createElement('a');
-      a.href = img.currentSrc || img.src; img.before(a); a.append(img);
+      a.href = img.dataset.full || img.currentSrc || img.src; img.before(a); a.append(img);
     });
     var shots = [].filter.call(main.querySelectorAll('.case-study a'), function (a) { return a.querySelector('img') && /\.(png|webp|jpe?g)$/i.test(a.pathname); });
     if (shots.length) {
@@ -182,17 +187,45 @@
     b.insertAdjacentHTML('beforeend', ' <span class="n">' + n + '</span>');
   });
 
-  // The phone menu icon works from the keyboard and says whether the menu is open
+  // Phone menu: works by touch and keyboard, and says whether it is open
   var btn = document.querySelector('.mobile-menu-icon-wrapper');
   if (btn && menu) {
     btn.setAttribute('role', 'button'); btn.tabIndex = 0; btn.setAttribute('aria-label', 'Menu');
     btn.querySelectorAll('img').forEach(function (i) { i.alt = ''; });
-    var press = function () { btn.click(); };
-    var state = function () { btn.setAttribute('aria-expanded', menu.classList.contains('menu-open')); };
-    btn.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); press(); } });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('menu-open')) { press(); btn.focus(); } });
-    new MutationObserver(state).observe(menu, { attributes: true, attributeFilter: ['class'] }); state();
+    var isOpen = function () { return menu.classList.contains('menu-open'); };
+    var setMenu = function (open) {
+      menu.classList.toggle('menu-open', open); btn.parentNode.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', open);
+    };
+    setMenu(false);
+    btn.addEventListener('click', function () { setMenu(!isOpen()); });
+    btn.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setMenu(!isOpen()); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOpen()) { setMenu(false); btn.focus(); } });
+    document.addEventListener('click', function (e) { if (isOpen() && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false); });
+    matchMedia('(min-width:768px)').addEventListener('change', function () { setMenu(false); });
+    addEventListener('pagehide', function () { setMenu(false); }); // Back never returns to an open menu
   }
+
+  // Links to a place on this page glide there and take the keyboard with them
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]'), to = a && a.hash.length > 1 && document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!to || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    to.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+    if (!to.matches('a,button,input,[tabindex]')) to.tabIndex = -1;
+    to.focus({ preventScroll: true });
+  });
+
+  // A YouTube player weighs over a megabyte, so it loads when someone presses play. Without script the picture is a link.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-yt]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0'; f.title = a.dataset.title;
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    a.replaceWith(f); f.focus();
+  });
 
   // Contact: copy the address
   document.querySelectorAll('[data-copy]').forEach(function (b) {
@@ -202,4 +235,41 @@
       navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); });
     });
   });
+
+  // Contact form: sends with EmailJS; if that fails, what they typed becomes a ready-made email
+  var form = document.getElementById('email-form');
+  if (form) {
+    var send = document.getElementById('submit-btn'), sent = document.getElementById('success-message'), failed = document.getElementById('error-message'), sendText = send.value;
+    var busy = function (on) { send.disabled = on; send.value = on ? 'Sending\u2026' : sendText; };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.elements.name.value, email = form.elements.email.value, message = form.elements.message.value;
+      busy(true); failed.style.display = 'none';
+      var fail = function () {
+        failed.querySelector('a').href = 'mailto:santhoshratnam1@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + name) + '&body=' + encodeURIComponent(message + '\n\n' + name + '\n' + email);
+        failed.style.display = 'block'; busy(false);
+      };
+      if (!window.emailjs) return fail(); // blocked or offline
+      emailjs.send('service_9ev801i', 'template_um013l4', { from_name: name, from_email: email, message: message, to_email: 'santhoshratnam1@gmail.com' }, '5VHngTIbvXsUizZvl').then(function () {
+        form.reset(); busy(false); form.style.display = 'none';
+        sent.style.display = 'block'; sent.tabIndex = -1; sent.focus();
+      }, fail);
+    });
+  }
+
+  // After the page is on screen: visitor counts, and the next page made ready while the pointer rests on its link
+  var later = function () {
+    if (window.dataLayer) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-22XWBXKG60'; document.head.append(g); }
+    if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
+      var r = document.createElement('script'); r.type = 'speculationrules';
+      r.textContent = JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*.html*' }, { not: { selector_matches: '[target=_blank]' } }] }, eagerness: 'moderate' }] });
+      document.head.append(r);
+    }
+    // Films near the screen look up their length; nothing else is fetched until play
+    var near = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.preload = 'metadata'; near.unobserve(e.target); } }); });
+    document.querySelectorAll('video[controls]').forEach(function (v) { near.observe(v); });
+  };
+  var idle = function () { (window.requestIdleCallback || setTimeout)(later, { timeout: 3000 }); };
+  var loaded = function () { if (document.readyState === 'complete') idle(); else addEventListener('load', idle); };
+  if (document.prerendering) document.addEventListener('prerenderingchange', loaded, { once: true }); else loaded();
 })();
