@@ -45,8 +45,9 @@
     toggle.addEventListener('click', function () { paused = !paused; mark(); run(); });
     new IntersectionObserver(function (e) { visible = e[0].isIntersecting; run(); }).observe(hero);
     toggle.hidden = false; mark();
-    // The page comes first, then the film
-    if (document.readyState === 'complete') show(0); else addEventListener('load', function () { if (on < 0) show(0); });
+    // The page is painted first, then the film starts (also when the page waits unseen in the background)
+    var film = function () { requestAnimationFrame(function () { setTimeout(function () { if (on < 0) show(0); }, 150); }); };
+    if (document.readyState === 'complete') film(); else addEventListener('load', film);
   }
 
   // Cards with data-clip on the cover: play while hovered or focused
