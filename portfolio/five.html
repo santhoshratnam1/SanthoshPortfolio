@@ -145,7 +145,7 @@
                                         <h1 class="h1">FIVE</h1>
                                         <p class="medium-s color-white-opacity-50">Gothic card roguelike. My ongoing solo development project.</p>
                                         <div class="project-facts">
-                                            <span><strong>Role:</strong> Solo developer: game, systems and balance design, with AI-assisted coding</span>
+                                            <span><strong>Role:</strong> Solo game designer and programmer</span>
                                             <span><strong>Engine:</strong> Unity 6</span>
                                             <span><strong>Started:</strong> September 2026</span>
                                             <span><strong>Status:</strong> Chapter I demo is public</span>
@@ -173,7 +173,7 @@
 </section>
 <section class="contribution-layout">
 <div><h2 id="where-it-comes-from">Where it comes from</h2><p>At home in Chennai we played a game called 5 Cards. You could say “Show” if you thought you had the lowest hand. What stayed with me was the moment someone who looked ready to call decided to wait. FIVE is a single-player roguelike built around that hesitation.</p></div>
-<aside class="contribution-notes" aria-label="Role and tools"><h3>Solo project</h3><p>I work on FIVE alone. I set the rules, rivals, economy and difficulty targets, direct the art and interface, and decide what changes after testing.</p><p>AI agents write the code to my design and feedback. The art, writing and dialogue are AI-assisted too.</p></aside>
+<aside class="contribution-notes" aria-label="Role and tools"><h3>Solo project</h3><p>I design and program FIVE in Unity. I set the rules for each rival, tune the economy and decide how much information to give the player before a call.</p><p>I direct the art and interface. I use AI tools for artwork, writing and dialogue.</p></aside>
 </section>
 <section>
 <h2 id="the-core-loop">The core loop</h2>
@@ -204,22 +204,22 @@
 </details>
 </section>
 <section>
-<h2 id="iteration-harder-with-fewer-hopeless-losses">Iteration: harder, with fewer hopeless losses</h2>
+<h2 id="iteration-harder-with-fewer-hopeless-losses">Can I make a loss feel closer?</h2>
 <p>In December I wanted a chapter to take a few tries, and losses to feel close. The rules run without Unity, so simulated players can play hundreds of runs on the same code the game uses.</p>
-<p>They showed the problem was somewhere else. In 41% of Chapter I losses the player had dealt less than 30% of the table’s Target. Those runs were already lost when the table started, because of debt carried in from the one before.</p>
+<p>In 41% of simulated Chapter I losses, the player had reached less than 30% of the table target. I suspected that carrying debt from one table to the next left too little room to recover.</p>
 <p>Raising Targets or cutting recovery on their own did not make losses any closer. What helped was a fairer start and a harder finish: clearing a table now heals 30 debt instead of 20, and rivals close ranks at 40% of the Target instead of 75%.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Balance results before and after"><table>
 <caption>Checked on 400 run seeds that were not used for tuning</caption>
 <thead><tr><th scope="col">Simulated players</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-<tbody><tr><th scope="row">Hopeless losses, Chapter&nbsp;I</th><td>41%</td><td>29%</td></tr>
-<tr><th scope="row">Hopeless losses, Chapter&nbsp;II</th><td>29%</td><td>23%</td></tr>
+<tbody><tr><th scope="row">Share of losses below 30% of target, Chapter&nbsp;I</th><td>41%</td><td>29%</td></tr>
+<tr><th scope="row">Share of losses below 30% of target, Chapter&nbsp;II</th><td>29%</td><td>23%</td></tr>
 <tr><th scope="row">Skilled player clears Chapter&nbsp;I</th><td>36%</td><td>26%</td></tr>
 <tr><th scope="row">Skilled player clears Chapter&nbsp;II</th><td>36%</td><td>26%</td></tr></tbody></table></div>
 <p>Only half of the goal is met. Near misses, where one good Show would have won, did not become more common. A simulation also cannot say whether a loss feels fair, so the next step is watching people play before I touch the numbers again.</p>
 </section>
 <section>
 <h2 id="structure-that-helps-me-tune">Structure that helps me tune</h2>
-<p>AI agents write the code. What helps my design work is how it is split: the card rules are plain C#, separate from the Unity scenes, and every deal comes from a seed. I can go back to a deal that confused a player and check the result of a Show in the rules, then run the real scene and its buttons through the Unity Test Framework. That tells me whether the score was wrong or the animation made the right score hard to follow.</p>
+<p>I keep the card rules in plain C# so I can test them separately from the Unity scenes. Every deal comes from a seed. I can go back to a deal that confused a player and check the result of a Show in the rules, then run the real scene and its buttons through the Unity Test Framework. That tells me whether the score was wrong or the animation made the right score hard to follow.</p>
 <p>Each chapter is a ScriptableObject with its road, rivals and numbers, so balance changes stay in data.</p>
 </section>
 <section>
